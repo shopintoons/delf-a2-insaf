@@ -1,0 +1,1656 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mon Français A2 — Préparer le DELF A2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light;
+  --bg:#faf7f2; --card:#ffffff; --ink:#1f2a2e; --muted:#5d6b70;
+  --teal:#0f6e6e; --teal-l:#e3f1ef; --terra:#c4572f; --terra-l:#fbe9e2;
+  --gold:#d9a321; --ok:#2e8b57; --ok-l:#e5f4ea; --ko:#c0392b; --ko-l:#fbe5e2;
+  --line:#e7e1d7; --radius:14px;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:'Nunito',system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.55}
+.ar{font-family:'Tajawal',sans-serif;direction:rtl;unicode-bidi:isolate;color:var(--teal);font-size:1.02em}
+body.hide-ar .ar{display:none!important}
+header{background:var(--teal);color:#fff;position:sticky;top:0;z-index:10;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.top{max-width:980px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.2rem;display:flex;align-items:center;gap:8px;white-space:nowrap}
+.logo .star{width:26px;height:26px}
+nav{display:flex;gap:4px;flex-wrap:wrap;flex:1}
+nav a{color:#fff;text-decoration:none;padding:6px 11px;border-radius:999px;font-weight:700;font-size:.92rem;opacity:.9}
+nav a:hover{background:rgba(255,255,255,.15)}
+nav a.active{background:#fff;color:var(--teal);opacity:1}
+.tools{display:flex;gap:8px;align-items:center;font-size:.85rem}
+.toggle{background:rgba(255,255,255,.15);border:0;color:#fff;border-radius:999px;padding:6px 10px;font:inherit;font-weight:700;cursor:pointer}
+main{max-width:980px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:1.7rem;margin:.2em 0 .3em;line-height:1.2}
+h2{font-size:1.3rem;margin:1.4em 0 .5em;color:var(--teal)}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin:14px 0}
+.hero{background:linear-gradient(135deg,var(--teal) 0%,#13807c 60%,#1b8f87 100%);color:#fff;border:0;position:relative;overflow:hidden}
+.hero h1{color:#fff}
+.hero .ar{color:#d6f1ec}
+.hero p{margin:.4em 0}
+.zellige{position:absolute;right:-30px;top:-30px;width:180px;opacity:.13}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;text-decoration:none;color:inherit;display:block;transition:transform .12s, box-shadow .12s;position:relative}
+.tile:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.07)}
+.tile .ico{font-size:1.8rem}
+.tile .t{font-weight:800;margin-top:6px}
+.tile .n{color:var(--muted);font-size:.85rem;font-weight:700}
+.tile .done{position:absolute;top:10px;right:12px;background:var(--ok);color:#fff;border-radius:999px;font-size:.75rem;padding:2px 8px;font-weight:800}
+.progress{height:12px;background:#e9e3d8;border-radius:999px;overflow:hidden;margin:8px 0}
+.progress>div{height:100%;background:var(--gold);border-radius:999px;transition:width .4s}
+.hero .progress{background:rgba(255,255,255,.25)}
+.btn{display:inline-flex;align-items:center;gap:6px;border:0;border-radius:999px;padding:9px 16px;font:inherit;font-weight:800;cursor:pointer;background:var(--teal);color:#fff;text-decoration:none}
+.btn:hover{filter:brightness(1.08)}
+.btn.sec{background:var(--teal-l);color:var(--teal)}
+.btn.terra{background:var(--terra);color:#fff}
+.btn.small{padding:5px 11px;font-size:.88rem}
+.say{border:0;background:var(--terra-l);color:var(--terra);border-radius:999px;width:34px;height:34px;min-width:34px;cursor:pointer;font-size:1rem;display:inline-flex;align-items:center;justify-content:center}
+.say:hover{background:var(--terra);color:#fff}
+.vocab{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px}
+.vrow{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 10px}
+.vrow .fr{font-weight:700}
+.vrow .txt{display:flex;flex-direction:column;flex:1}
+.phrase{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px dashed var(--line)}
+.phrase:last-child{border-bottom:0}
+.phrase .txt{flex:1}
+.dialog p{margin:.25em 0}
+.tip{background:var(--terra-l);border-left:5px solid var(--terra);border-radius:10px;padding:12px 14px;margin:12px 0}
+.info{background:var(--teal-l);border-left:5px solid var(--teal);border-radius:10px;padding:12px 14px;margin:12px 0}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--teal-l);color:var(--teal)}
+.quiz .q{font-weight:800;margin:6px 0 10px}
+.opts{display:grid;gap:8px}
+.opt{border:2px solid var(--line);background:#fff;border-radius:12px;padding:10px 14px;text-align:left;font:inherit;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--teal)}
+.opt.good{border-color:var(--ok);background:var(--ok-l)}
+.opt.bad{border-color:var(--ko);background:var(--ko-l)}
+.qhead{display:flex;justify-content:space-between;color:var(--muted);font-weight:700;font-size:.85rem}
+.feedback{margin-top:10px;font-weight:700}
+.score{font-size:1.4rem;font-weight:800;text-align:center;margin:10px 0}
+.hidden{display:none}
+.textbox{background:#fffdf8;border:1px dashed var(--line);border-radius:10px;padding:12px 14px;margin:10px 0}
+textarea{width:100%;min-height:180px;border:2px solid var(--line);border-radius:12px;padding:12px;font:inherit;resize:vertical}
+textarea:focus{outline:none;border-color:var(--teal)}
+.wc{font-weight:800}
+.wc.ok{color:var(--ok)} .wc.ko{color:var(--terra)}
+.week{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line)}
+.week:last-child{border-bottom:0}
+.week input{width:20px;height:20px;margin-top:3px;accent-color:var(--teal)}
+.week .wn{font-weight:800;color:var(--terra);min-width:82px}
+.week.checked .wtxt{color:var(--muted);text-decoration:line-through}
+.pill{display:inline-block;background:var(--teal-l);color:var(--teal);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:800;margin:2px}
+.back{display:inline-block;margin-bottom:6px;color:var(--teal);font-weight:800;text-decoration:none}
+.pairs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.pair{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px}
+.pair .w{display:flex;align-items:center;gap:8px;margin:4px 0;font-weight:700}
+.speedbar{display:flex;align-items:center;gap:8px;font-size:.85rem}
+.speedbar input{width:80px;accent-color:#fff}
+.voicesel{max-width:150px;background:rgba(255,255,255,.15);color:#fff;border:0;border-radius:999px;padding:5px 8px;font:inherit;font-size:.8rem;font-weight:700}
+.voicesel option{color:#1f2a2e}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.tabs button{border:2px solid var(--teal);background:#fff;color:var(--teal);border-radius:999px;padding:6px 14px;font:inherit;font-weight:800;cursor:pointer}
+.tabs button.on{background:var(--teal);color:#fff}
+.timer{font-weight:800;font-size:1.2rem;color:var(--terra)}
+.foot{color:var(--muted);font-size:.85rem;text-align:center;margin-top:40px}
+.flex{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+
+/* ---- couleurs & décor ---- */
+body{background:#fdf8f0 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cpath d='M40 6l8 18 18-8-8 18 18 8-18 8 8 18-18-8-8 18-8-18-18 8 8-18-18-8 18-8-8-18 18 8z' fill='none' stroke='%23e9dcc6' stroke-width='1.2'/%3E%3C/svg%3E")}
+header{background:linear-gradient(90deg,#0f6e6e,#13807c 50%,#c4572f)}
+nav{overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{white-space:nowrap}
+.deco{position:fixed;top:90px;width:120px;pointer-events:none;z-index:0;display:none}
+.deco-l{left:12px}.deco-r{right:12px}
+.deco-l svg:first-child{margin-top:16px}
+.deco svg{width:100%;display:block;margin-bottom:26px;filter:drop-shadow(0 4px 6px rgba(0,0,0,.08))}
+@media (min-width:1260px){.deco{display:block}}
+@media (min-width:760px){nav{flex-wrap:wrap;overflow:visible}}
+main{position:relative;z-index:1}
+.c1{--c:#e3f1ef;--d:#0f6e6e}.c2{--c:#fbe9e2;--d:#c4572f}.c3{--c:#fdf2d6;--d:#a77a0c}.c4{--c:#ebe6fb;--d:#6a4fc4}.c5{--c:#e2f0fb;--d:#2a6fa8}.c6{--c:#fbe3ee;--d:#b83f78}
+.tile.col{background:var(--c);border-color:transparent}
+.tile.col .t{color:var(--d)}
+.sechead{display:flex;align-items:center;gap:14px;background:var(--c);border-radius:var(--radius);padding:14px 18px;margin-bottom:10px}
+.sechead svg{width:70px;height:70px;flex:none}
+.sechead h1{margin:0;color:var(--d)}
+.minideco{display:flex;gap:10px;justify-content:center;margin:6px 0}
+.minideco svg{width:44px;height:44px}
+.story{background:#fff;border-radius:var(--radius);border:1px solid var(--line);overflow:hidden;margin:14px 0}
+.story .sh{background:var(--c);padding:14px 18px;display:flex;align-items:center;gap:12px}
+.story .sh .em{font-size:2.2rem}
+.story .sh h2{margin:0;color:var(--d)}
+.story .sb{padding:16px 18px}
+.story p.l{display:flex;gap:8px;align-items:flex-start;margin:.35em 0}
+.family{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:10px 0}
+.family div{text-align:center;font-weight:800;font-size:.85rem}
+.family svg{width:64px;height:64px;display:block;margin:0 auto 4px}
+/* jeux */
+.gameopts{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.chip{border:2px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;font:inherit;font-weight:700;cursor:pointer}
+.chip:hover:not(:disabled){border-color:var(--teal)}
+.chip.sel{background:var(--teal);color:#fff;border-color:var(--teal)}
+.chip.used{opacity:.3}
+.chip.good{background:var(--ok-l);border-color:var(--ok);color:var(--ok)}
+.chip.bad{background:var(--ko-l);border-color:var(--ko)}
+.answerline{min-height:52px;border:2px dashed var(--line);border-radius:12px;padding:8px;display:flex;gap:6px;flex-wrap:wrap;align-items:center;background:#fffdf8}
+.inp{border:2px solid var(--line);border-radius:10px;padding:9px 12px;font:inherit;width:100%;max-width:360px}
+.inp:focus{outline:none;border-color:var(--teal)}
+.match{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.match .chip{border-radius:12px;text-align:center}
+.flash{perspective:900px;max-width:420px;margin:10px auto;cursor:pointer}
+.flash .inner{position:relative;height:190px;transition:transform .5s;transform-style:preserve-3d}
+.flash.flip .inner{transform:rotateY(180deg)}
+.flash .face{position:absolute;inset:0;backface-visibility:hidden;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:1.5rem;font-weight:800;padding:14px;text-align:center}
+.flash .front{background:linear-gradient(135deg,#0f6e6e,#1b8f87);color:#fff}
+.flash .back{background:linear-gradient(135deg,#c4572f,#d9a321);color:#fff;transform:rotateY(180deg)}
+.flash .back .ar{color:#fff;font-size:1.3rem}
+.stars{font-size:1.6rem;text-align:center}
+.savebox{font-family:monospace;font-size:.8rem;word-break:break-all;min-height:80px}
+
+@media (max-width:640px){
+  body{font-size:16px}
+  h1{font-size:1.4rem}
+  .top{padding:8px 12px}
+  nav a{padding:5px 9px;font-size:.85rem}
+}
+
+button,input,textarea,select{color:var(--ink)}
+.opt,.chip,.tabs button{color:var(--ink)}
+.tabs button{color:var(--teal)}
+.chip.sel,.btn,.toggle{color:#fff}
+.btn.sec{color:var(--teal)}
+.chip.good{color:var(--ok)}
+.say{color:var(--terra)}
+.say:hover{color:#fff}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <div class="logo">
+      <svg class="star" viewBox="0 0 100 100"><polygon fill="#d9a321" points="50,4 61,30 89,22 74,47 96,66 67,69 64,97 50,74 36,97 33,69 4,66 26,47 11,22 39,30"/><circle cx="50" cy="50" r="13" fill="#0f6e6e"/></svg>
+      Mon Français A2
+    </div>
+    <nav id="nav">
+      <a href="#accueil" data-v="accueil">Accueil</a>
+      <a href="#programme" data-v="programme">⭐ Mon programme</a>
+      <a href="#revision" data-v="revision">Révision A1</a>
+      <a href="#lecons" data-v="lecons">Leçons A2</a>
+      <a href="#jeux" data-v="jeux">Jeux</a>
+      <a href="#histoires" data-v="histoires">Histoires</a>
+      <a href="#grammaire" data-v="grammaire">Grammaire</a>
+      <a href="#prononciation" data-v="prononciation">Prononciation</a>
+      <a href="#examen" data-v="examen">L'examen</a>
+      <a href="#suivi" data-v="suivi">📊 Suivi</a>
+    </nav>
+    <div class="tools">
+      <button class="toggle" id="loginBtn">👤 Se connecter</button>
+      <button class="toggle" id="arToggle">ع Arabe : oui</button>
+      <select id="voiceSel" class="voicesel" aria-label="Choisir la voix" title="Choisir la voix"></select><span class="speedbar">🔊 <input type="range" id="rate" min="0.5" max="1.1" step="0.05" value="0.8" aria-label="Vitesse de la voix"></span>
+    </div>
+  </div>
+</header>
+<div class="deco deco-l" id="decoL"></div><div class="deco deco-r" id="decoR"></div>
+<main id="app"></main>
+
+<script>
+/* =========================================================
+   DONNÉES — LEÇONS
+   ========================================================= */
+const LESSONS = [
+{id:1, icon:"👋", t:"Se présenter et la famille", ar:"التعريف بالنفس والعائلة", g:"etre-avoir",
+ v:[["le mari","الزوج"],["la femme / l'épouse","الزوجة"],["les enfants","الأطفال"],["le frère","الأخ"],["la sœur","الأخت"],["les parents","الوالدان"],["l'oncle / la tante","العم/الخال — العمة/الخالة"],["le prénom","الاسم الشخصي"],["le nom de famille","اسم العائلة"],["la nationalité","الجنسية"],["marié(e)","متزوج(ة)"],["habiter","يسكن"]],
+ p:[["Je m'appelle Insaf.","اسمي إنصاف."],["J'ai trente ans.","عمري ثلاثون سنة."],["Je suis marocaine. Je viens de Casablanca.","أنا مغربية. أنا من الدار البيضاء."],["J'habite à Lyon avec mon mari depuis deux ans.","أسكن في ليون مع زوجي منذ سنتين."],["Je parle arabe et un peu français.","أتكلم العربية وقليلا من الفرنسية."]],
+ d:{title:"Dialogue : à l'association",lines:["— Bonjour madame, comment vous appelez-vous ?","— Je m'appelle Insaf Ali.","— Vous êtes de quelle nationalité ?","— Je suis marocaine. Je viens de Casablanca.","— Vous habitez en France depuis combien de temps ?","— Depuis deux ans. J'habite à Lyon avec mon mari.","— Vous avez des enfants ?","— Oui, j'ai trois garçons : Amir, Ilyas et Nassim."]},
+ tip:"En français, « avoir » sert pour l'âge : on dit « J'ai 30 ans » et pas « Je suis 30 ans ». <span class='ar'>في الفرنسية نستعمل فعل avoir للعمر: J'ai 30 ans.</span>",
+ q:[{q:"Je ___ marocaine.",o:["suis","ai","es"],a:0},{q:"J'___ trente ans.",o:["ai","suis","a"],a:0},{q:"La sœur de ma mère, c'est ma…",o:["tante","cousine","nièce"],a:0},{q:"Dans le dialogue, Insaf habite en France depuis…",o:["deux ans","dix ans","deux mois"],a:0}]},
+
+{id:2, icon:"🏠", t:"Le logement", ar:"السكن", g:"prepositions",
+ v:[["l'appartement","الشقة"],["la cuisine","المطبخ"],["la chambre","غرفة النوم"],["la salle de bains","الحمام"],["le salon","غرفة الجلوس"],["le loyer","الإيجار"],["le propriétaire","المالك"],["le voisin / la voisine","الجار / الجارة"],["l'étage","الطابق"],["meublé","مفروش"],["louer","يستأجر"],["déménager","ينتقل إلى سكن آخر"]],
+ p:[["J'habite au troisième étage.","أسكن في الطابق الثالث."],["Le loyer est de sept cents euros par mois.","الإيجار سبعمئة يورو في الشهر."],["Il y a deux chambres et un grand salon.","توجد غرفتا نوم وصالون كبير."],["Mon appartement est près de la gare.","شقتي قريبة من المحطة."]],
+ d:{title:"Dialogue : au téléphone pour une annonce",lines:["— Allô, bonjour. J'appelle pour l'annonce de l'appartement.","— Oui, bonjour madame. C'est un deux-pièces au deuxième étage.","— Il est meublé ?","— Oui, il est meublé, avec une cuisine équipée.","— Et le loyer, c'est combien ?","— Six cent cinquante euros, charges comprises.","— Je peux le visiter samedi ?","— Bien sûr, samedi à dix heures."]},
+ tip:"« Charges comprises » veut dire que l'eau, le chauffage… sont dans le prix. <span class='ar'>charges comprises = المصاريف (الماء، التدفئة...) داخلة في الثمن.</span>",
+ q:[{q:"On prépare les repas dans…",o:["la cuisine","la chambre","la salle de bains"],a:0},{q:"L'appartement de l'annonce est au…",o:["deuxième étage","troisième étage","rez-de-chaussée"],a:0},{q:"Le loyer, c'est l'argent pour…",o:["habiter dans un logement","acheter à manger","prendre le bus"],a:0},{q:"La visite est…",o:["samedi à 10 h","dimanche à 10 h","samedi à 14 h"],a:0}]},
+
+{id:3, icon:"🛒", t:"Les courses", ar:"التسوق", g:"partitifs",
+ v:[["le marché","السوق"],["la boulangerie","المخبزة"],["le supermarché","المتجر الكبير"],["un kilo de…","كيلو من..."],["un paquet de…","علبة من..."],["une bouteille de…","قنينة من..."],["le prix","الثمن"],["cher","غالٍ"],["pas cher","رخيص"],["payer","يدفع"],["la carte bancaire","البطاقة البنكية"],["la monnaie","الصرف (النقود الصغيرة)"]],
+ p:[["Je voudrais un kilo de tomates, s'il vous plaît.","أريد كيلو طماطم من فضلك."],["Ça coûte combien ?","بكم هذا؟"],["Je peux payer par carte ?","هل يمكنني الدفع بالبطاقة؟"],["Je prends aussi du pain et des œufs.","آخذ أيضا الخبز والبيض."]],
+ d:{title:"Dialogue : au marché",lines:["— Bonjour madame, vous désirez ?","— Bonjour. Je voudrais deux kilos de pommes de terre et un kilo d'oranges.","— Voilà. Et avec ceci ?","— Une botte de menthe, s'il vous plaît.","— C'est tout ?","— Oui, c'est tout. Ça fait combien ?","— Ça fait six euros cinquante.","— Je peux payer par carte ?","— Oui, bien sûr."]},
+ tip:"Après une quantité, on met toujours « de » : un kilo <b>de</b> pommes, beaucoup <b>de</b> sucre. <span class='ar'>بعد الكمية نستعمل دائما de.</span>",
+ q:[{q:"Je voudrais ___ pain.",o:["du","de la","des"],a:0},{q:"Je voudrais un kilo ___ tomates.",o:["de","des","du"],a:0},{q:"« Ça fait combien ? » veut dire…",o:["Quel est le prix ?","Quelle heure est-il ?","Où est le magasin ?"],a:0},{q:"Dans le dialogue, la cliente achète aussi…",o:["de la menthe","de la salade","de la viande"],a:0}]},
+
+{id:4, icon:"🍽️", t:"Le restaurant et les repas", ar:"المطعم والوجبات", g:"negation",
+ v:[["le petit-déjeuner","الفطور"],["le déjeuner","الغداء"],["le dîner","العشاء"],["l'entrée","المقبلات"],["le plat principal","الطبق الرئيسي"],["le dessert","التحلية"],["la carte","قائمة الطعام"],["l'addition","الحساب"],["le serveur / la serveuse","النادل / النادلة"],["réserver","يحجز"],["une boisson","مشروب"],["sans porc","بدون لحم الخنزير"]],
+ p:[["Je voudrais réserver une table pour deux personnes.","أريد حجز طاولة لشخصين."],["Qu'est-ce que vous me conseillez ?","ماذا تنصحني؟"],["Est-ce qu'il y a du porc dans ce plat ?","هل يوجد لحم الخنزير في هذا الطبق؟"],["L'addition, s'il vous plaît.","الحساب من فضلك."]],
+ d:{title:"Dialogue : au restaurant",lines:["— Bonsoir, vous avez réservé ?","— Oui, au nom de Ali, pour deux personnes.","— Très bien, suivez-moi. Voici la carte.","— Merci.","— Vous avez choisi ?","— Oui. Comme entrée, une soupe de légumes, et comme plat, le poulet rôti. Il n'y a pas de porc dans ce plat ?","— Non madame, il n'y a pas de porc.","— Parfait. Et une carafe d'eau, s'il vous plaît."]},
+ tip:"Après une négation, « du / de la / des » devient « de » : il n'y a <b>pas de</b> porc. <span class='ar'>بعد النفي يصبح du/de la/des كلمة de.</span>",
+ q:[{q:"Pour payer, on demande…",o:["l'addition","la carte","le menu"],a:0},{q:"Le repas du soir s'appelle…",o:["le dîner","le déjeuner","le petit-déjeuner"],a:0},{q:"Il n'y a pas ___ porc.",o:["de","du","le"],a:0},{q:"Comme boisson, la cliente prend…",o:["de l'eau","du jus d'orange","du thé"],a:0}]},
+
+{id:5, icon:"🩺", t:"La santé", ar:"الصحة", g:"pc-avoir",
+ v:[["le médecin / le docteur","الطبيب"],["la pharmacie","الصيدلية"],["le rendez-vous","الموعد"],["l'ordonnance","الوصفة الطبية"],["le médicament","الدواء"],["la fièvre","الحمى"],["avoir mal à…","يؤلمني..."],["la tête","الرأس"],["le ventre","البطن"],["la gorge","الحلق"],["tousser","يسعل"],["la carte Vitale","بطاقة التأمين الصحي"]],
+ p:[["J'ai mal à la tête depuis deux jours.","عندي صداع منذ يومين."],["Je voudrais prendre rendez-vous avec le docteur.","أريد أخذ موعد مع الطبيب."],["J'ai de la fièvre.","عندي حمى."],["Je dois le prendre combien de fois par jour ?","كم مرة في اليوم يجب أن آخذه؟"]],
+ d:{title:"Dialogue : chez le médecin",lines:["— Bonjour madame, qu'est-ce qui ne va pas ?","— J'ai mal à la gorge et j'ai de la fièvre depuis hier.","— Vous toussez ?","— Oui, un peu, surtout la nuit.","— Bon, ce n'est pas grave. Je vous fais une ordonnance. Prenez ce médicament trois fois par jour pendant cinq jours.","— Merci docteur. Au revoir."]},
+ tip:"avoir mal <b>au</b> ventre (masculin), <b>à la</b> tête (féminin), <b>aux</b> dents (pluriel). <span class='ar'>au للمذكر، à la للمؤنث، aux للجمع.</span>",
+ q:[{q:"J'ai mal ___ ventre.",o:["au","à la","aux"],a:0},{q:"J'ai mal ___ dents.",o:["aux","au","à la"],a:0},{q:"Pour acheter les médicaments, je vais à…",o:["la pharmacie","la poste","la mairie"],a:0},{q:"La patiente prend le médicament pendant…",o:["cinq jours","trois jours","une semaine"],a:0}]},
+
+{id:6, icon:"🚌", t:"Les transports et la ville", ar:"المواصلات والمدينة", g:"prepositions",
+ v:[["le bus","الحافلة"],["le tramway","الترامواي"],["la gare","محطة القطار"],["l'arrêt (de bus)","موقف الحافلة"],["le billet / le ticket","التذكرة"],["un aller-retour","ذهاب وإياب"],["tout droit","مباشرة إلى الأمام"],["à droite","على اليمين"],["à gauche","على اليسار"],["en face de","مقابل"],["à côté de","بجانب"],["la mairie","البلدية"]],
+ p:[["Excusez-moi, où est la gare, s'il vous plaît ?","عفوا، أين المحطة من فضلك؟"],["Prenez la deuxième rue à droite.","خذ الشارع الثاني على اليمين."],["Un aller-retour pour Paris, s'il vous plaît.","تذكرة ذهاب وإياب إلى باريس من فضلك."],["Le prochain bus passe à quelle heure ?","في أي ساعة تمر الحافلة القادمة؟"]],
+ d:{title:"Dialogue : demander son chemin",lines:["— Excusez-moi madame, je cherche la poste, s'il vous plaît.","— La poste ? C'est facile. Allez tout droit, puis prenez la deuxième rue à gauche.","— La deuxième à gauche…","— Oui. La poste est en face de la pharmacie, à côté de la boulangerie.","— C'est loin ?","— Non, c'est à cinq minutes à pied.","— Merci beaucoup !"]},
+ tip:"On dit : <b>en</b> bus, <b>en</b> voiture, <b>en</b> train… mais <b>à</b> pied et <b>à</b> vélo. <span class='ar'>en للمركبات، à pied مشيا على الأقدام.</span>",
+ q:[{q:"Pour la poste, il faut prendre la deuxième rue à…",o:["gauche","droite","tout droit"],a:0},{q:"La poste est en face de…",o:["la pharmacie","la boulangerie","la gare"],a:0},{q:"Je vais au travail ___ bus.",o:["en","à","par"],a:0},{q:"Je vais au marché ___ pied.",o:["à","en","de"],a:0}]},
+
+{id:7, icon:"💼", t:"Le travail et les études", ar:"العمل والدراسة", g:"pc-etre",
+ v:[["un emploi / un travail","وظيفة / عمل"],["le CV","السيرة الذاتية"],["l'entretien d'embauche","مقابلة العمل"],["le salaire","الراتب"],["le / la collègue","الزميل / الزميلة"],["le patron / la patronne","المدير / المديرة"],["à temps partiel","بدوام جزئي"],["à temps plein","بدوام كامل"],["un cours","درس"],["apprendre","يتعلم"],["une formation","تكوين / تدريب"],["disponible","متاح / متفرغ"]],
+ p:[["Je cherche un travail à temps partiel.","أبحث عن عمل بدوام جزئي."],["J'ai travaillé trois ans comme vendeuse au Maroc.","عملت ثلاث سنوات بائعة في المغرب."],["Je prends des cours de français deux fois par semaine.","آخذ دروسا في الفرنسية مرتين في الأسبوع."],["Je voudrais faire une formation.","أريد أن أقوم بتكوين."]],
+ d:{title:"Dialogue : un entretien d'embauche",lines:["— Bonjour madame Ali, asseyez-vous. Parlez-moi de votre expérience.","— J'ai travaillé trois ans dans un magasin de vêtements à Casablanca. J'étais vendeuse.","— Pourquoi voulez-vous travailler chez nous ?","— J'aime le contact avec les clients et je veux améliorer mon français.","— Vous êtes disponible quand ?","— Je suis disponible le matin, du lundi au vendredi."]},
+ tip:"Pour un métier, on ne met pas d'article : « Je suis vendeuse », pas « Je suis une vendeuse ». <span class='ar'>لا نضع أداة قبل المهنة: Je suis vendeuse.</span>",
+ q:[{q:"J'___ travaillé au Maroc.",o:["ai","suis","as"],a:0},{q:"« À temps partiel » veut dire…",o:["quelques heures, pas toute la journée","toute la journée","le week-end seulement"],a:0},{q:"Au Maroc, Mme Ali était…",o:["vendeuse","serveuse","coiffeuse"],a:0},{q:"Elle est disponible…",o:["le matin","le soir","le week-end"],a:0}]},
+
+{id:8, icon:"🎨", t:"Les loisirs et le week-end", ar:"الهوايات وعطلة نهاية الأسبوع", g:"pc-etre",
+ v:[["le sport","الرياضة"],["la natation","السباحة"],["la marche","المشي"],["la cuisine (cuisiner)","الطبخ"],["la lecture (lire)","القراءة"],["le cinéma","السينما"],["la musique","الموسيقى"],["se promener","يتنزه"],["aimer","يحب"],["adorer","يعشق"],["détester","يكره"],["le temps libre","وقت الفراغ"]],
+ p:[["J'adore cuisiner pour ma famille.","أعشق الطبخ لعائلتي."],["Le week-end, je me promène au parc.","في عطلة نهاية الأسبوع أتنزه في الحديقة."],["Je n'aime pas beaucoup le sport.","لا أحب الرياضة كثيرا."],["Qu'est-ce que tu fais le week-end ?","ماذا تفعل في عطلة نهاية الأسبوع؟"]],
+ d:{title:"Dialogue : entre amies",lines:["— Qu'est-ce que tu as fait ce week-end ?","— Samedi matin, je suis allée au marché avec mon mari. L'après-midi, nous avons fait une promenade au bord du lac.","— Super ! Et dimanche ?","— Dimanche, j'ai invité ma voisine. J'ai préparé un tajine et des msemens.","— Miam ! Tu cuisines bien ?","— J'adore cuisiner !"]},
+ tip:"Après aimer, adorer, détester → verbe à l'infinitif : « J'aime <b>lire</b> ». <span class='ar'>بعد aimer نضع الفعل في المصدر.</span>",
+ q:[{q:"Samedi matin, elle est allée…",o:["au marché","au cinéma","à la piscine"],a:0},{q:"Hier, je ___ suis promenée.",o:["me","se","te"],a:0},{q:"Je n'aime ___ le football.",o:["pas","plus","rien"],a:0},{q:"Dimanche, elle a préparé…",o:["un tajine","un couscous","une pizza"],a:0},{q:"Insaf adore ___ la série « Café salé ». (regarder)",o:["regarder","regarde","regardé"],a:0},{q:"La série « Café salé » passe ___ mardi soir.",o:["le","la","en"],a:0}]},
+
+{id:9, icon:"☀️", t:"La météo et les saisons", ar:"الطقس والفصول", g:"futur-proche",
+ v:[["le printemps","الربيع"],["l'été","الصيف"],["l'automne","الخريف"],["l'hiver","الشتاء"],["il fait beau","الطقس جميل"],["il fait chaud","الجو حار"],["il fait froid","الجو بارد"],["il pleut","إنها تمطر"],["il neige","إنها تثلج"],["le soleil","الشمس"],["le vent","الرياح"],["le nuage","السحابة"]],
+ p:[["Aujourd'hui, il fait beau et chaud.","اليوم الطقس جميل وحار."],["Demain, il va pleuvoir.","غدا ستمطر."],["En hiver, il fait froid en France.","في الشتاء يكون الجو باردا في فرنسا."],["Au Maroc, il fait plus chaud qu'en France.","في المغرب الجو أكثر حرارة من فرنسا."]],
+ d:{title:"Écoute : la météo à la radio",lines:["Bonjour à tous, voici la météo pour demain.","Dans le nord, il va pleuvoir toute la journée et il va faire froid : huit degrés.","Dans le sud, il va faire beau, avec du soleil et vingt degrés.","À l'ouest, attention au vent fort sur la côte."]},
+ tip:"On dit <b>au</b> printemps, mais <b>en</b> été, <b>en</b> automne, <b>en</b> hiver. <span class='ar'>au printemps لكن en été / en automne / en hiver.</span>",
+ q:[{q:"Demain, dans le nord, il va…",o:["pleuvoir","faire beau","neiger"],a:0},{q:"Dans le sud, il va faire…",o:["vingt degrés","huit degrés","douze degrés"],a:0},{q:"Demain, il ___ pleuvoir.",o:["va","vais","vont"],a:0},{q:"Quelle saison vient après l'été ?",o:["l'automne","l'hiver","le printemps"],a:0}]},
+
+{id:10, icon:"✈️", t:"Les vacances et les voyages", ar:"العطل والسفر", g:"imparfait",
+ v:[["les vacances","العطلة"],["le voyage","السفر / الرحلة"],["l'avion","الطائرة"],["l'aéroport","المطار"],["la valise","الحقيبة"],["l'hôtel","الفندق"],["la plage","الشاطئ"],["la montagne","الجبل"],["la campagne","البادية / الريف"],["le passeport","جواز السفر"],["partir","يسافر / يغادر"],["visiter","يزور (مكانا)"]],
+ p:[["L'été dernier, je suis partie au Maroc pour voir ma famille.","الصيف الماضي سافرت إلى المغرب لرؤية عائلتي."],["Nous avons pris l'avion à Marseille.","أخذنا الطائرة من مرسيليا."],["Il faisait très chaud et la mer était belle.","كان الجو حارا جدا وكان البحر جميلا."],["L'année prochaine, je vais visiter Paris.","السنة القادمة سأزور باريس."]],
+ d:{title:"Lecture : mes vacances",lines:["L'été dernier, je suis partie trois semaines au Maroc avec mon mari.","Nous avons pris l'avion à Marseille.","D'abord, nous sommes restés à Casablanca chez mes parents.","Ensuite, nous sommes allés à Agadir.","Il faisait très chaud, alors nous allions à la plage tous les jours.","C'était des vacances magnifiques !"]},
+ tip:"Passé composé = une action (je suis partie). Imparfait = une description (il faisait chaud). <span class='ar'>passé composé للحدث، imparfait للوصف.</span>",
+ q:[{q:"Ils sont partis combien de temps ?",o:["trois semaines","trois jours","un mois"],a:0},{q:"Où ont-ils pris l'avion ?",o:["à Marseille","à Lyon","à Paris"],a:0},{q:"Après Casablanca, ils sont allés à…",o:["Agadir","Marrakech","Tanger"],a:0},{q:"Il ___ très chaud. (description)",o:["faisait","a fait","fait"],a:0}]},
+
+{id:11, icon:"📮", t:"Les démarches (poste, mairie…)", ar:"الإجراءات الإدارية", g:"cod",
+ v:[["la poste","البريد"],["un colis","طرد"],["une lettre recommandée","رسالة مضمونة"],["la préfecture","العمالة / الولاية"],["un formulaire","استمارة"],["remplir","يملأ"],["signer","يوقع"],["un justificatif de domicile","وثيقة إثبات السكن"],["une pièce d'identité","وثيقة الهوية"],["le guichet","الشباك"],["les horaires d'ouverture","أوقات العمل"],["le destinataire","المرسل إليه"]],
+ p:[["Je voudrais envoyer ce colis au Maroc.","أريد إرسال هذا الطرد إلى المغرب."],["Quels documents faut-il apporter ?","ما هي الوثائق التي يجب إحضارها؟"],["Vous pouvez m'aider à remplir ce formulaire ?","هل يمكنك مساعدتي في ملء هذه الاستمارة؟"],["Le bureau ouvre à quelle heure ?","في أي ساعة يفتح المكتب؟"]],
+ d:{title:"Dialogue : à la poste",lines:["— Bonjour, je voudrais envoyer ce colis à Rabat, au Maroc.","— Bonjour. Vous voulez un envoi normal ou rapide ?","— Normal. Il arrive quand ?","— Dans huit à dix jours. Remplissez ce formulaire, s'il vous plaît : le nom et l'adresse du destinataire.","— D'accord. Ça coûte combien ?","— Vingt-trois euros."]},
+ tip:"Le formulaire : je <b>le</b> remplis, je <b>le</b> signe. « le » remplace « le formulaire ». <span class='ar'>le تعوض الاسم المذكر لتجنب التكرار.</span>",
+ q:[{q:"Le colis arrive dans…",o:["8 à 10 jours","2 à 3 jours","un mois"],a:0},{q:"Le prix de l'envoi est…",o:["23 €","13 €","32 €"],a:0},{q:"Le destinataire, c'est…",o:["la personne qui reçoit","la personne qui envoie","le facteur"],a:0},{q:"Cette lettre, je ___ envoie demain.",o:["l'","la","les"],a:0}]},
+
+{id:12, icon:"💌", t:"Inviter, accepter, refuser", ar:"الدعوة والقبول والرفض", g:"comparatif",
+ v:[["une invitation","دعوة"],["inviter","يدعو"],["accepter","يقبل"],["refuser","يرفض"],["désolé(e)","آسف(ة)"],["malheureusement","للأسف"],["avec plaisir","بكل سرور"],["être libre","أن يكون متفرغا"],["être occupé(e)","أن يكون مشغولا"],["une fête","حفلة"],["un anniversaire","عيد ميلاد"],["se retrouver","يلتقي"]],
+ p:[["Tu es libre samedi soir ?","هل أنت متفرغة مساء السبت؟"],["Avec plaisir, merci pour l'invitation !","بكل سرور، شكرا على الدعوة!"],["Désolée, je ne peux pas, je travaille ce jour-là.","آسفة، لا أستطيع، أعمل ذلك اليوم."],["On se retrouve à quelle heure ?","في أي ساعة نلتقي؟"]],
+ d:{title:"Lecture : un message de Claire",lines:["Salut Insaf !","Samedi prochain, c'est l'anniversaire de mon fils Léo.","On organise une petite fête à la maison à partir de quinze heures.","Tu veux venir avec ton mari ?","Réponds-moi avant jeudi !","Bisous, Claire"]},
+ tip:"Pour refuser poliment : 1) remercier, 2) dire non + la raison, 3) proposer autre chose. <span class='ar'>للرفض بأدب: اشكر، ثم اذكر السبب، ثم اقترح بديلا.</span>",
+ q:[{q:"C'est l'anniversaire de…",o:["Léo, le fils de Claire","Claire","Insaf"],a:0},{q:"La fête commence…",o:["samedi à 15 h","dimanche à 15 h","samedi à 5 h"],a:0},{q:"Insaf doit répondre avant…",o:["jeudi","vendredi","samedi"],a:0},{q:"Quelle phrase sert à refuser ?",o:["Désolée, je ne peux pas.","Avec plaisir !","Bonne idée, j'arrive."],a:0}]}
+];
+
+/* =========================================================
+   DONNÉES — GRAMMAIRE
+   ========================================================= */
+const GRAMMAR = [
+{id:"etre-avoir", t:"Être, avoir, aller, faire (présent)", ar:"الأفعال الأساسية في المضارع",
+ html:`<p>Ce sont les 4 verbes les plus importants. Il faut les connaître par cœur.</p>
+ <span class="ar">هذه أهم 4 أفعال، يجب حفظها عن ظهر قلب.</span>
+ <table><tr><th></th><th>être</th><th>avoir</th><th>aller</th><th>faire</th></tr>
+ <tr><td>je / j'</td><td>suis</td><td>ai</td><td>vais</td><td>fais</td></tr>
+ <tr><td>tu</td><td>es</td><td>as</td><td>vas</td><td>fais</td></tr>
+ <tr><td>il / elle / on</td><td>est</td><td>a</td><td>va</td><td>fait</td></tr>
+ <tr><td>nous</td><td>sommes</td><td>avons</td><td>allons</td><td>faisons</td></tr>
+ <tr><td>vous</td><td>êtes</td><td>avez</td><td>allez</td><td>faites</td></tr>
+ <tr><td>ils / elles</td><td>sont</td><td>ont</td><td>vont</td><td>font</td></tr></table>`,
+ ex:["Je suis fatiguée.","Nous avons deux enfants.","Elle va au travail.","Vous faites les courses ?"],
+ q:[{q:"Nous ___ marocains.",o:["sommes","avons","êtes"],a:0},{q:"Ils ___ une voiture.",o:["ont","sont","vont"],a:0},{q:"Tu ___ à la pharmacie ?",o:["vas","va","vais"],a:0},{q:"Vous ___ du sport ?",o:["faites","faisez","font"],a:0}]},
+
+{id:"pc-avoir", t:"Le passé composé avec AVOIR", ar:"الماضي المركب مع avoir",
+ html:`<p>Pour parler d'une action finie dans le passé : <b>avoir</b> (au présent) + <b>participe passé</b>.</p>
+ <span class="ar">للتعبير عن حدث انتهى في الماضي: فعل avoir في المضارع + اسم المفعول.</span>
+ <table><tr><th>Verbe</th><th>Participe passé</th><th>Exemple</th></tr>
+ <tr><td>manger (-er)</td><td>mangé</td><td>J'ai mangé.</td></tr>
+ <tr><td>finir (-ir)</td><td>fini</td><td>Tu as fini.</td></tr>
+ <tr><td>prendre</td><td>pris</td><td>Il a pris le bus.</td></tr>
+ <tr><td>faire</td><td>fait</td><td>Nous avons fait les courses.</td></tr>
+ <tr><td>voir</td><td>vu</td><td>Vous avez vu le film ?</td></tr>
+ <tr><td>avoir / être</td><td>eu / été</td><td>Elles ont eu de la chance.</td></tr>
+ <tr><td>boire / lire</td><td>bu / lu</td><td>J'ai lu un livre.</td></tr></table>
+ <p>Négation : je <b>n'</b>ai <b>pas</b> mangé.</p>`,
+ ex:["Hier, j'ai travaillé jusqu'à 18 heures.","Nous avons pris le train.","Elle n'a pas fini ses devoirs."],
+ q:[{q:"Hier, j'___ mangé un couscous.",o:["ai","suis","a"],a:0},{q:"Nous avons ___ le bus.",o:["pris","prendu","prené"],a:0},{q:"Tu as ___ ce film ?",o:["vu","voi","voyé"],a:0},{q:"Elle ___ pas fini.",o:["n'a","n'est","ne a"],a:0}]},
+
+{id:"pc-etre", t:"Le passé composé avec ÊTRE", ar:"الماضي المركب مع être",
+ html:`<p>Certains verbes (surtout de <b>mouvement</b>) utilisent <b>être</b> : aller, venir, partir, arriver, entrer, sortir, monter, descendre, rester, tomber, naître, mourir, retourner… et tous les verbes avec « se » (se lever, se promener…).</p>
+ <span class="ar">أفعال الحركة والأفعال الضميرية (se) تستعمل être. ويتطابق اسم المفعول مع الفاعل: نضيف e للمؤنث و s للجمع.</span>
+ <p><b>Attention : accord !</b> Avec être, le participe s'accorde comme un adjectif.</p>
+ <table><tr><th>Masculin</th><th>Féminin</th></tr>
+ <tr><td>Il est allé</td><td>Elle est allé<b>e</b></td></tr>
+ <tr><td>Ils sont parti<b>s</b></td><td>Elles sont parti<b>es</b></td></tr>
+ <tr><td>Je me suis levé</td><td>Je me suis levé<b>e</b></td></tr></table>`,
+ ex:["Je suis allée au marché. (Insaf parle)","Nous sommes arrivés à 8 heures.","Elle s'est promenée au parc."],
+ q:[{q:"Insaf ___ partie en vacances.",o:["est","a","ai"],a:0},{q:"Elle est ___ au Maroc.",o:["allée","allé","allés"],a:0},{q:"Nous ___ restés à la maison.",o:["sommes","avons","êtes"],a:0},{q:"Ce matin, je ___ levée à 7 h.",o:["me suis","m'ai","suis"],a:0}]},
+
+{id:"imparfait", t:"L'imparfait (description, habitude)", ar:"الماضي الناقص (الوصف والعادة)",
+ html:`<p>On l'utilise pour <b>décrire</b> dans le passé (le temps, les gens, les lieux) et pour les <b>habitudes</b>.</p>
+ <span class="ar">نستعمله للوصف في الماضي وللعادات (كنت أفعل...).</span>
+ <p>Formation : radical de « nous » au présent (nous <b>pren</b>ons) + terminaisons : <b>-ais, -ais, -ait, -ions, -iez, -aient</b>.</p>
+ <table><tr><th>je</th><th>tu</th><th>il/elle</th><th>nous</th><th>vous</th><th>ils/elles</th></tr>
+ <tr><td>prenais</td><td>prenais</td><td>prenait</td><td>prenions</td><td>preniez</td><td>prenaient</td></tr></table>
+ <p>Exception : être → j'<b>étais</b>, c'<b>était</b>.</p>`,
+ ex:["Quand j'étais petite, j'habitais à Casablanca.","Il faisait beau et la mer était calme.","Tous les jours, nous allions à la plage."],
+ q:[{q:"Quand j'___ petite, j'habitais au Maroc.",o:["étais","ai été","suis"],a:0},{q:"Hier, il ___ froid.",o:["faisait","faisais","faisaient"],a:0},{q:"Avant, nous ___ à la plage tous les jours.",o:["allions","sommes allés","allons"],a:0},{q:"C'___ une belle journée.",o:["était","étais","été"],a:0}]},
+
+{id:"futur-proche", t:"Le futur proche", ar:"المستقبل القريب",
+ html:`<p>Pour parler du futur : <b>aller</b> (au présent) + <b>verbe à l'infinitif</b>.</p>
+ <span class="ar">للتعبير عن المستقبل: فعل aller في المضارع + الفعل في المصدر (سوف...).</span>
+ <table><tr><td>Je vais partir</td><td>Nous allons manger</td></tr><tr><td>Tu vas voir</td><td>Vous allez visiter</td></tr><tr><td>Il va pleuvoir</td><td>Ils vont venir</td></tr></table>
+ <p>Négation : je <b>ne</b> vais <b>pas</b> venir.</p>`,
+ ex:["Demain, je vais passer l'examen.","Ce soir, nous allons dîner chez mes parents.","Il ne va pas pleuvoir."],
+ q:[{q:"Demain, je ___ travailler.",o:["vais","va","vas"],a:0},{q:"Nous allons ___ Paris.",o:["visiter","visitons","visité"],a:0},{q:"Ils ___ arriver ce soir.",o:["vont","va","allons"],a:0},{q:"Je ___ venir. (négation)",o:["ne vais pas","vais ne pas","ne pas vais"],a:0}]},
+
+{id:"negation", t:"La négation", ar:"النفي",
+ html:`<p>La négation entoure le verbe : <b>ne</b> + verbe + <b>pas</b>. Devant une voyelle : <b>n'</b>.</p>
+ <span class="ar">النفي يحيط بالفعل: ne قبله و pas بعده.</span>
+ <table><tr><th>Forme</th><th>Sens</th><th>Exemple</th></tr>
+ <tr><td>ne… pas</td><td><span class="ar">لا</span></td><td>Je ne travaille pas.</td></tr>
+ <tr><td>ne… jamais</td><td><span class="ar">أبدا</span></td><td>Il ne mange jamais de porc.</td></tr>
+ <tr><td>ne… plus</td><td><span class="ar">لم يعد</span></td><td>Je n'habite plus au Maroc.</td></tr>
+ <tr><td>ne… rien</td><td><span class="ar">لا شيء</span></td><td>Je ne comprends rien.</td></tr>
+ <tr><td>ne… personne</td><td><span class="ar">لا أحد</span></td><td>Je ne connais personne.</td></tr></table>`,
+ ex:["Je n'aime pas le café.","Nous ne sortons jamais le soir.","Elle n'a rien acheté."],
+ q:[{q:"Je ___ aime ___ le froid.",o:["n' / pas","ne / jamais pas","pas / ne"],a:0},{q:"J'habitais à Rabat, mais je n'y habite ___.",o:["plus","rien","personne"],a:0},{q:"Il ne mange ___ de porc. (0 fois)",o:["jamais","rien","personne"],a:0},{q:"Je ne vois ___ dans la rue. (0 personne)",o:["personne","rien","plus"],a:0}]},
+
+{id:"cod", t:"Les pronoms COD (le, la, les)", ar:"ضمائر المفعول به",
+ html:`<p>Pour ne pas répéter un nom, on le remplace par <b>le</b> (masculin), <b>la</b> (féminin), <b>l'</b> (devant voyelle), <b>les</b> (pluriel). Le pronom se place <b>avant</b> le verbe.</p>
+ <span class="ar">لتجنب التكرار نعوض الاسم بـ le أو la أو les، ونضعه قبل الفعل.</span>
+ <table><tr><td>Tu vois <b>le bus</b> ? → Oui, je <b>le</b> vois.</td></tr>
+ <tr><td>Tu aimes <b>la musique</b> ? → Oui, je <b>l'</b>aime.</td></tr>
+ <tr><td>Tu prends <b>les billets</b> ? → Oui, je <b>les</b> prends.</td></tr></table>`,
+ ex:["Le pain ? Je le prends à la boulangerie.","Mes parents ? Je les appelle tous les dimanches."],
+ q:[{q:"Tu prends le train ? — Oui, je ___ prends.",o:["le","la","les"],a:0},{q:"Tu connais Claire ? — Oui, je ___ connais.",o:["la","le","les"],a:0},{q:"Tu as les clés ? — Oui, je ___ ai.",o:["les","le","la"],a:0},{q:"Tu aimes cette robe ? — Oui, je ___ aime.",o:["l'","le","les"],a:0}]},
+
+{id:"comparatif", t:"Le comparatif", ar:"المقارنة",
+ html:`<p>Pour comparer : <b>plus</b> (+), <b>moins</b> (–), <b>aussi</b> (=) + adjectif + <b>que</b>.</p>
+ <span class="ar">للمقارنة: plus (أكثر)، moins (أقل)، aussi (مثل) + صفة + que.</span>
+ <table><tr><td>Casablanca est <b>plus</b> grande <b>que</b> Lyon.</td></tr>
+ <tr><td>Le bus est <b>moins</b> cher <b>que</b> le taxi.</td></tr>
+ <tr><td>Ma sœur est <b>aussi</b> grande <b>que</b> moi.</td></tr></table>
+ <p>Attention : bon → <b>meilleur</b> (pas « plus bon »).</p>`,
+ ex:["Au Maroc, il fait plus chaud qu'en France.","Le tajine de ma mère est meilleur que le mien."],
+ q:[{q:"Le train est ___ rapide que le bus. (+)",o:["plus","moins","aussi"],a:0},{q:"Ce gâteau est ___ que l'autre. (bon +)",o:["meilleur","plus bon","bonner"],a:0},{q:"Le bus est moins cher ___ le taxi.",o:["que","de","comme"],a:0},{q:"Elle est ___ grande que moi. (=)",o:["aussi","autant","même"],a:0}]},
+
+{id:"partitifs", t:"Les articles partitifs et les quantités", ar:"أدوات التبعيض والكميات",
+ html:`<p>Pour une quantité qu'on ne compte pas : <b>du</b> (masc.), <b>de la</b> (fém.), <b>de l'</b> (voyelle), <b>des</b> (pluriel).</p>
+ <span class="ar">نستعملها لكمية غير محددة (بعض...). بعد النفي أو بعد كمية محددة نستعمل de فقط.</span>
+ <table><tr><td>Je mange <b>du</b> pain, <b>de la</b> soupe, <b>de l'</b>eau, <b>des</b> fruits.</td></tr>
+ <tr><td>Négation → <b>de</b> : Je ne mange pas <b>de</b> pain.</td></tr>
+ <tr><td>Quantité → <b>de</b> : un kilo <b>de</b> pommes, beaucoup <b>de</b> sucre, un peu <b>de</b> sel.</td></tr></table>`,
+ ex:["Je bois du thé à la menthe.","Je voudrais un paquet de riz.","Il n'y a pas de lait."],
+ q:[{q:"Je bois ___ eau.",o:["de l'","du","de la"],a:0},{q:"Elle achète ___ salade.",o:["de la","du","des"],a:0},{q:"Je ne prends pas ___ sucre.",o:["de","du","le"],a:0},{q:"Beaucoup ___ gens parlent arabe.",o:["de","des","du"],a:0}]},
+
+{id:"prepositions", t:"Les prépositions : villes, pays, lieux", ar:"حروف الجر مع المدن والبلدان والأماكن",
+ html:`<p><b>Villes</b> → <b>à</b> : à Paris, à Rabat.<br><b>Pays féminins</b> (finissent souvent par -e) → <b>en</b> : en France, en Espagne.<br><b>Pays masculins</b> → <b>au</b> : au Maroc, au Canada.<br><b>Pays pluriels</b> → <b>aux</b> : aux États-Unis.</p>
+ <span class="ar">المدن: à — البلدان المؤنثة: en — البلدان المذكرة: au — البلدان الجمع: aux.</span>
+ <p><b>Lieux</b> : à + le = <b>au</b> (au marché), à + la = <b>à la</b> (à la poste), à + les = <b>aux</b>.<br>Position : sur, sous, dans, devant, derrière, à côté de, en face de, près de, loin de.</p>`,
+ ex:["J'habite en France, à Lyon.","Mes parents habitent au Maroc.","Je vais au marché puis à la pharmacie."],
+ q:[{q:"Je suis née ___ Maroc.",o:["au","en","à"],a:0},{q:"J'habite ___ France.",o:["en","au","à"],a:0},{q:"Ma sœur vit ___ Marrakech.",o:["à","en","au"],a:0},{q:"Je vais ___ marché.",o:["au","à le","en"],a:0}]}
+];
+
+/* =========================================================
+   DONNÉES — PRONONCIATION
+   ========================================================= */
+const PRONON = [
+ {t:"u ≠ ou", ar:"صوت u: قولي «i» ثم دوّري شفتيك إلى الأمام. صوت ou مثل «و».", w:[["tu","toi"],["tout",""],["rue",""],["roue",""],["vu",""],["vous",""]]},
+ {t:"u ≠ i", ar:"لا تقولي «ti» بدل «tu»: الشفتان مدورتان في u.", w:[["vu",""],["vie",""],["dur",""],["dire",""],["lu",""],["lit",""]]},
+ {t:"p ≠ b", ar:"صوت p غير موجود في العربية: أغلقي الشفتين بدون اهتزاز الحنجرة.", w:[["pain",""],["bain",""],["poule",""],["boule",""],["pas",""],["bas",""]]},
+ {t:"v ≠ f", ar:"v مثل f لكن مع اهتزاز الحنجرة.", w:[["vous",""],["fou",""],["vin",""],["fin",""],["vent",""],["faim",""]]},
+ {t:"é ≠ è", ar:"é: الفم مغلق قليلا (مبتسم). è: الفم مفتوح أكثر.", w:[["été",""],["fête",""],["café",""],["mère",""],["parler",""],["père",""]]},
+ {t:"Les nasales : an / on / in", ar:"الهواء يخرج من الأنف. لا ننطق حرف n في النهاية.", w:[["vent",""],["vont",""],["vin",""],["banc",""],["bon",""],["bain",""]]},
+ {t:"Le e muet", ar:"الحرف e في آخر الكلمة لا يُنطق غالبا.", w:[["une table",""],["la porte",""],["samedi",""],["je me lève",""],["elle arrive",""],["petite",""]]},
+ {t:"Les liaisons", ar:"نربط الحرف الأخير بالحرف المتحرك الموالي.", w:[["les enfants",""],["vous avez",""],["nous habitons",""],["deux ans",""],["un ami",""],["ils ont",""]]}
+];
+
+/* =========================================================
+   DONNÉES — EXAMEN
+   ========================================================= */
+const CO = [
+ {t:"Annonce à la gare", type:"Annonce", text:"Mesdames et messieurs, le train TER numéro 4512 à destination de Grenoble, prévu à 14 h 20, partira avec un retard d'environ vingt minutes. Il partira voie 3. Nous vous prions de nous excuser.",
+  q:[{q:"Le train va à…",o:["Grenoble","Genève","Marseille"],a:0},{q:"Le retard est de…",o:["20 minutes","14 minutes","3 minutes"],a:0},{q:"Le train part voie…",o:["3","4","2"],a:0}]},
+ {t:"Message sur le répondeur", type:"Message", text:"Bonjour madame Ali, c'est le cabinet du docteur Martin. Votre rendez-vous de mardi à 10 heures est annulé, car le docteur est malade. Nous vous proposons jeudi à 16 heures 30. Merci de nous rappeler au 04 72 15 36 80. Bonne journée.",
+  q:[{q:"Qui appelle ?",o:["le cabinet du médecin","la pharmacie","l'école"],a:0},{q:"Le nouveau rendez-vous est…",o:["jeudi à 16 h 30","mardi à 10 h","jeudi à 10 h"],a:0},{q:"Pourquoi le rendez-vous est annulé ?",o:["Le docteur est malade.","Le cabinet est fermé.","Mme Ali est en retard."],a:0}]},
+ {t:"Dans un magasin", type:"Dialogue", text:"— Bonjour, je cherche un manteau pour l'hiver. — Oui, quelle taille faites-vous ? — Je fais du 38. — Nous avons ce modèle en noir ou en bleu. Il coûte quatre-vingt-dix euros. — Il n'est pas un peu cher ? — Cette semaine, il y a moins trente pour cent. — Ah, très bien ! Je prends le bleu.",
+  q:[{q:"La cliente cherche…",o:["un manteau","une robe","des chaussures"],a:0},{q:"Elle fait du…",o:["38","36","40"],a:0},{q:"Elle choisit la couleur…",o:["bleue","noire","grise"],a:0}]},
+ {t:"Information à la radio", type:"Radio", text:"Ce week-end, la ville de Lyon organise la fête du quartier de la Croix-Rousse. Samedi, il y a un grand marché avec des produits du monde entier, de neuf heures à dix-huit heures. Dimanche, un concert gratuit est prévu sur la place principale à vingt heures. L'entrée est libre pour tous.",
+  q:[{q:"Le marché a lieu…",o:["samedi","dimanche","vendredi"],a:0},{q:"Le concert commence à…",o:["20 h","18 h","9 h"],a:0},{q:"Le concert est…",o:["gratuit","à 10 euros","réservé aux enfants"],a:0}]}
+];
+
+const CE = [
+ {t:"Une affiche", text:`<b>MÉDIATHÈQUE MUNICIPALE</b><br>Atelier de conversation en français — niveau débutant<br>📅 Tous les mercredis de 14 h à 16 h<br>📍 Salle 2, 1er étage<br>Gratuit — inscription obligatoire à l'accueil<br>Apportez une pièce d'identité.`,
+  q:[{q:"L'atelier a lieu…",o:["le mercredi","le samedi","tous les jours"],a:0},{q:"Pour participer, il faut…",o:["s'inscrire à l'accueil","payer 10 €","téléphoner"],a:0},{q:"Il faut apporter…",o:["une pièce d'identité","un dictionnaire","un stylo rouge"],a:0}]},
+ {t:"Un courriel", text:`<b>De :</b> sophie.durand@mail.fr<br><b>Objet :</b> Pique-nique dimanche<br><br>Bonjour Insaf,<br>Avec les voisines, on organise un pique-nique au parc de la Tête d'Or dimanche midi. Chacune apporte un plat. Moi, je fais une salade. Est-ce que tu peux apporter un dessert ? S'il pleut, on mange chez moi, au 2e étage.<br>Rendez-vous à 12 h devant l'entrée principale.<br>À dimanche !<br>Sophie`,
+  q:[{q:"Le pique-nique est…",o:["dimanche midi","samedi soir","dimanche soir"],a:0},{q:"Sophie demande à Insaf d'apporter…",o:["un dessert","une salade","des boissons"],a:0},{q:"S'il pleut, elles vont…",o:["chez Sophie","au restaurant","annuler"],a:0}]},
+ {t:"Une annonce", text:`<b>CHERCHE GARDE D'ENFANTS</b><br>Famille cherche une personne sérieuse pour garder deux enfants (5 et 8 ans) après l'école, du lundi au vendredi, de 16 h 30 à 18 h 30. Aller chercher les enfants à l'école, préparer le goûter, aider aux devoirs.<br>Expérience souhaitée. 12 € de l'heure.<br>Contact : 06 12 34 56 78 (après 19 h).`,
+  q:[{q:"Combien d'enfants faut-il garder ?",o:["deux","trois","un"],a:0},{q:"Le travail est…",o:["en fin d'après-midi","le matin","le week-end"],a:0},{q:"Quand peut-on téléphoner ?",o:["après 19 h","avant 16 h","à midi"],a:0}]}
+];
+
+const PE = [
+ {t:"Exercice 1 — Raconter un événement", sujet:"Vous avez passé un bon week-end. Vous écrivez à un(e) ami(e) pour raconter ce que vous avez fait (lieu, activités, personnes, vos impressions). <b>60 mots minimum.</b>",
+  ar:"اكتبي لصديقة عن عطلة نهاية أسبوع جميلة: أين، ماذا فعلتِ، مع من، ورأيك. 60 كلمة على الأقل.",
+  model:"Salut Julie,<br>Comment vas-tu ? Moi, j'ai passé un très bon week-end ! Samedi, je suis allée à Annecy avec mon mari. Il faisait beau et chaud. Nous avons fait le tour du lac à pied et nous avons mangé dans un petit restaurant. Le soir, nous sommes rentrés à Lyon. Dimanche, je me suis reposée à la maison. C'était génial ! Et toi, qu'est-ce que tu as fait ?<br>Bises,<br>Insaf"},
+ {t:"Exercice 2 — Répondre à une invitation", sujet:"Votre amie Claire vous invite à l'anniversaire de son fils samedi à 15 h. Vous ne pouvez pas venir. Vous lui répondez : vous la remerciez, vous expliquez pourquoi vous ne pouvez pas venir et vous proposez une autre date. <b>60 mots minimum.</b>",
+  ar:"صديقتك تدعوك لعيد ميلاد ابنها ولا يمكنك الحضور: اشكريها، اشرحي السبب، واقترحي موعدا آخر. 60 كلمة على الأقل.",
+  model:"Chère Claire,<br>Merci beaucoup pour ton invitation, c'est très gentil ! Malheureusement, je ne peux pas venir samedi, parce que je travaille toute la journée au magasin. Je suis vraiment désolée. Est-ce que je peux passer chez toi dimanche après-midi pour apporter un cadeau à Léo ? Je vais préparer des cornes de gazelle, il va adorer !<br>Dis-moi si c'est possible.<br>Bisous,<br>Insaf"},
+ {t:"Exercice 1 — Décrire une expérience", sujet:"Vous êtes arrivé(e) dans une nouvelle ville. Vous écrivez sur votre blog : vous décrivez la ville, votre logement et vos premières impressions. <b>60 mots minimum.</b>",
+  ar:"اكتبي في مدونتك عن مدينتك الجديدة: وصف المدينة، السكن، وانطباعاتك الأولى.",
+  model:"Bonjour à tous !<br>Depuis un mois, j'habite à Grenoble. C'est une ville moyenne entre les montagnes. Elle est très jolie et les gens sont sympathiques. Mon appartement est petit mais lumineux, au quatrième étage, près du tramway. Au début, c'était difficile parce que je ne connaissais personne et il faisait froid. Maintenant, je vais à la médiathèque et je me suis fait des amies. J'aime beaucoup ma nouvelle vie !"},
+ {t:"Exercice 2 — S'excuser", sujet:"Vous aviez rendez-vous avec une amie hier pour aller au cinéma, mais vous n'êtes pas venu(e). Vous lui écrivez pour vous excuser, expliquer ce qui s'est passé et proposer un nouveau rendez-vous. <b>60 mots minimum.</b>",
+  ar:"لم تذهبي إلى موعد السينما مع صديقتك: اعتذري، اشرحي ما حدث، واقترحي موعدا جديدا.",
+  model:"Salut Sophie,<br>Je suis vraiment désolée pour hier soir ! Je n'ai pas pu venir au cinéma parce que mon mari était malade. Il avait beaucoup de fièvre et je suis restée avec lui. Mon téléphone n'avait plus de batterie, alors je n'ai pas pu t'appeler. Pardon ! Est-ce que tu es libre samedi prochain ? On peut aller voir le film ensemble et je t'invite au café après.<br>Bisous,<br>Insaf"}
+];
+
+const PO = {
+ entretien:{t:"1. Entretien dirigé (1 min 30, sans préparation)", ar:"الجزء الأول: محادثة موجهة. الممتحن يسألك عن نفسك. لا يوجد وقت للتحضير.",
+  qs:[["Comment vous appelez-vous ?","Je m'appelle Insaf Ali."],["D'où venez-vous ?","Je viens du Maroc, de Casablanca."],["Depuis quand habitez-vous en France ?","J'habite en France depuis deux ans, à Lyon."],["Qu'est-ce que vous faites dans la vie ?","Pour le moment, je ne travaille pas. J'apprends le français et je cherche un travail."],["Parlez-moi de votre famille.","Je suis mariée et j'ai trois garçons : Amir, Ilyas et Nassim. Mes parents habitent au Maroc."],["Qu'est-ce que vous aimez faire le week-end ?","J'aime cuisiner, me promener au parc et voir mes amies."],["Vous regardez la télévision ?","Oui, je regarde une série turque, « Café salé ». C'est une comédie familiale sur deux familles et un couple, Derin et Mehmet. Elle passe le mardi soir. J'aime cette série parce qu'elle est drôle."],["Pourquoi apprenez-vous le français ?","Parce que j'habite en France et je veux travailler et parler avec tout le monde."]]},
+ monologue:{t:"2. Monologue suivi (2 min, après 10 min de préparation)", ar:"الجزء الثاني: تتكلمين وحدك دقيقتين حول موضوع تختارينه. استعملي: d'abord, ensuite, enfin, parce que.",
+  qs:[["Parlez de votre ville d'origine.","Je viens de Casablanca. C'est une grande ville au bord de la mer. Il y a beaucoup de monde et de voitures. J'aime la corniche et la mosquée Hassan II. Il fait chaud en été. Ma famille habite là-bas, donc j'y vais chaque été."],["Racontez votre dernière fête de famille.","La dernière fête, c'était l'Aïd. Toute la famille est venue chez nous. Nous avons préparé beaucoup de plats. D'abord, nous avons fait la prière, ensuite nous avons mangé ensemble. Les enfants ont reçu des cadeaux. C'était une très belle journée."],["Décrivez une journée habituelle.","Le matin, je me lève à 7 heures. Je prends le petit-déjeuner avec mon mari. Ensuite, je vais à mon cours de français. L'après-midi, je fais les courses et le ménage. Le soir, je prépare le dîner et je regarde la télévision."],["Parlez de votre plat préféré.","Mon plat préféré, c'est le couscous de ma mère. On le mange le vendredi au Maroc. Il y a de la semoule, des légumes et de la viande. Je le prépare aussi en France pour mes amies françaises. Elles adorent !"]]},
+ interaction:{t:"3. Exercice en interaction (3–4 min)", ar:"الجزء الثالث: لعب أدوار مع الممتحن (شراء، حجز، طلب معلومة...). يجب أن تسألي وتجيبي.",
+  qs:[["Vous voulez vous inscrire à un club de sport. Vous posez des questions (horaires, prix, activités).","Bonjour, je voudrais des informations sur le club. Quels sont les horaires ? C'est combien par mois ? Il y a des cours de natation pour les femmes ? Je dois apporter quoi pour l'inscription ?"],["Vous achetez un cadeau pour l'anniversaire d'une amie. Vous demandez conseil au vendeur.","Bonjour, je cherche un cadeau pour une amie. Elle a trente ans. Qu'est-ce que vous me conseillez ? Ça coûte combien ? Vous avez d'autres couleurs ? Vous pouvez faire un paquet cadeau ?"],["Vous organisez une sortie avec un(e) ami(e). Vous choisissez ensemble le jour, le lieu et l'activité.","Tu es libre samedi ? On peut aller au cinéma ou au parc. Tu préfères quoi ? On se retrouve à quelle heure ? Où ? D'accord, à samedi !"]]}
+};
+
+const LINKS = [
+ {ico:"📝", t:"Vrais sujets d'examen DELF A2 (officiels)", d:"2 sujets complets avec les audios, à faire en conditions réelles et chronométrés.", ar:"امتحانات حقيقية مع التسجيلات الصوتية", u:"https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2/exemples-sujets"},
+ {ico:"🎧", t:"Exercices d'entraînement officiels A2", d:"Des exercices audio et écrits pour chaque partie de l'examen, avec des conseils.", ar:"تمارين رسمية للتدرب على كل جزء", u:"https://france-education-international.fr/en/node/134"},
+ {ico:"ℹ️", t:"Tout sur le DELF A2 (site officiel)", d:"Les épreuves, la durée, les points, le manuel du candidat.", ar:"كل المعلومات الرسمية عن الامتحان", u:"https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2"},
+ {ico:"📻", t:"RFI — Journal en français facile", d:"Un vrai journal de 10 minutes chaque jour, avec le texte à lire en même temps.", ar:"نشرة أخبار يومية بفرنسية سهلة مع النص", u:"https://francaisfacile.rfi.fr/fr"},
+ {ico:"📺", t:"TV5Monde — Apprendre le français", d:"Des vidéos courtes avec exercices. Choisir le niveau A2.", ar:"فيديوهات قصيرة مع تمارين (اختاري A2)", u:"https://apprendre.tv5monde.com"}
+];
+const OFF_SUJETS="https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2/exemples-sujets";
+const OFF_CONSEILS="https://france-education-international.fr/en/node/134";
+const L_TV5="https://apprendre.tv5monde.com", L_RFI="https://francaisfacile.rfi.fr/fr";
+const EXAM_LINKS={
+ co:[["📝","Écoute officielle : vrais sujets A2 avec les audios",OFF_SUJETS],["🎧","Exercices officiels d'écoute et conseils",OFF_CONSEILS],["📻","Écouter le journal en français facile (RFI)",L_RFI]],
+ ce:[["📝","Lecture officielle : vrais sujets A2",OFF_SUJETS],["💡","Conseils officiels pour la lecture",OFF_CONSEILS]],
+ pe:[["📝","Écrit officiel : vrais sujets A2 et la grille de correction",OFF_SUJETS],["💡","Conseils officiels pour l'écrit",OFF_CONSEILS]],
+ po:[["📝","Oral officiel : épreuve individuelle et la grille de l'examinateur",OFF_SUJETS],["💡","Conseils officiels pour l'oral",OFF_CONSEILS]],
+ format:[["ℹ️","Tout sur le DELF A2 (site officiel)","https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2"],["📝","Les vrais sujets officiels",OFF_SUJETS]]
+};
+function linkRow(list){ return `<div class="card" style="background:var(--teal-l);border:0"><b>🔗 Sur le site officiel <span class="ar">في الموقع الرسمي</span></b><div class="flex" style="margin-top:8px">${list.map(([i,t,u])=>`<a class="btn sec small" href="${u}" target="_blank" rel="noopener">${i} ${t}</a>`).join("")}</div></div>`; }
+function linksForTheme(th){
+  th=String(th||"");
+  if(/Écouter|Dictée/.test(th)) return [["🎧","Exercices officiels d'écoute",OFF_CONSEILS],["📻","Journal en français facile (RFI)",L_RFI]];
+  if(/Lire/.test(th)) return [["📝","Lecture : vrais sujets officiels",OFF_SUJETS]];
+  return [["📺","Revoir ce point en vidéo (TV5Monde, niveau A2)",L_TV5],["💡","Conseils officiels DELF A2",OFF_CONSEILS]];
+}
+function linksHTML(title){ return `<h2>${title||"🔗 S'entraîner avec de vrais documents"} <span class="ar">التدرب بوثائق حقيقية</span></h2>
+ <div class="info" style="margin-top:0">Sur ces sites, les enregistrements sont à vitesse normale, avec plusieurs voix, comme à l'examen. <span class="ar">التسجيلات هنا بسرعة عادية وبعدة أصوات، كما في الامتحان.</span></div>
+ <div class="grid">${LINKS.map(l=>`<a class="tile" href="${l.u}" target="_blank" rel="noopener"><div class="ico">${l.ico}</div><div class="t">${l.t}</div><div class="n">${l.d}</div><div class="ar">${l.ar}</div></a>`).join("")}</div>`; }
+/* =========================================================
+   PLAN D'ÉTUDE
+   ========================================================= */
+const PLAN = [
+ "Leçon 1 (se présenter) + grammaire : être / avoir / aller / faire",
+ "Leçon 2 (logement) + prononciation : u / ou / i",
+ "Leçon 3 (courses) + grammaire : partitifs",
+ "Leçon 4 (restaurant) + grammaire : négation",
+ "Leçon 5 (santé) + grammaire : passé composé avec avoir",
+ "Leçon 6 (transports) + grammaire : prépositions",
+ "Leçon 7 (travail) + grammaire : passé composé avec être",
+ "Leçon 8 (loisirs) + révision des leçons 1 à 8",
+ "Leçon 9 (météo) + grammaire : futur proche et comparatif",
+ "Leçon 10 (vacances) + grammaire : imparfait",
+ "Leçon 11 (démarches) + grammaire : pronoms le / la / les",
+ "Leçon 12 (invitations) + révision de toute la grammaire",
+ "Examen : compréhension orale et compréhension écrite",
+ "Examen : production écrite (écrire 2 textes par semaine)",
+ "Examen : production orale (parler à voix haute tous les jours)",
+ "Examen blanc complet + révisions des points difficiles"
+];
+
+/* =========================================================
+   STOCKAGE (progression)
+   ========================================================= */
+const store = {
+  get(k, d){ try{ const v = localStorage.getItem("fa2_"+k); return v===null? d : JSON.parse(v);}catch(e){return d;} },
+  set(k, v){ try{ localStorage.setItem("fa2_"+k, JSON.stringify(v)); }catch(e){} }
+};
+
+/* =========================================================
+   VOIX (synthèse vocale)
+   ========================================================= */
+let frVoice = null;
+const FEM = /denise|vivienne|eloise|éloïse|brigitte|coralie|jacqueline|josephine|yvette|celeste|amélie|amelie|audrey|aurélie|aurelie|marie|julie|hortense|virginie|sylvie|chantal|céline|celine|léa|lea|sabine|caroline|ariane|sylvia|google français/i;
+const MALE = /thomas|henri|remy|rémy|alain|claude|jérôme|jerome|yves|paul|antoine|jean|fabrice|daniel|nicolas|mathieu|guillaume|gérard|gerard|maurice|lucien|male|homme/i;
+function voiceScore(v){
+  let sc=0; const n=v.name||"";
+  if(/natural|neural|online|premium|enhanced|amélioré|wavenet/i.test(n)) sc+=100;
+  if(FEM.test(n)) sc+=50; if(MALE.test(n)) sc-=200;
+  if(v.lang==="fr-FR") sc+=10; else if(/^fr/i.test(v.lang)) sc+=3;
+  if(/google/i.test(n)) sc+=20;
+  return sc;
+}
+function frVoices(){ try{ return speechSynthesis.getVoices().filter(v=>/^fr/i.test(v.lang)).sort((x,y)=>voiceScore(y)-voiceScore(x)); }catch(e){ return []; } }
+function pickVoice(){
+  try{
+    const vs = frVoices(); const saved = store.get("voice","");
+    frVoice = vs.find(v=>v.name===saved) || vs[0] || null;
+    const site = saved==="__site" || !saved;
+    const sel = document.getElementById("voiceSel");
+    if(sel){
+      sel.innerHTML = `<option value="__site" ${site?"selected":""}>🎙️ Voix du site ⭐</option>` + (vs.length ? vs.map(v=>`<option value="${esc(v.name)}" ${!site&&frVoice&&v.name===frVoice.name?"selected":""}>${esc(v.name.replace(/Microsoft |Google | Online \(Natural\)| - .*$/g,"").slice(0,28))}${/natural|premium|enhanced/i.test(v.name)?" ⭐":""}</option>`).join("") : "");
+    }
+  }catch(e){}
+}
+try{ speechSynthesis.onvoiceschanged = pickVoice; setTimeout(pickVoice,300); setTimeout(pickVoice,1500); }catch(e){}
+const AUDIO_MAP = {"bonjour":1,"bonsoir":2,"salut":3,"au revoir":4,"à bientôt":5,"merci beaucoup":6,"de rien":7,"s'il vous plaît":8,"s'il te plaît":9,"pardon / excusez-moi":10,"comment ça va ?":11,"ça va bien, merci.":12,"zéro":13,"un":14,"deux":15,"trois":16,"quatre":17,"cinq":18,"six":19,"sept":20,"huit":21,"neuf":22,"dix":23,"onze":24,"douze":25,"treize":26,"quatorze":27,"quinze":28,"seize":29,"dix-sept":30,"vingt":31,"vingt et un":32,"trente":33,"quarante":34,"cinquante":35,"soixante":36,"soixante-dix":37,"quatre-vingts":38,"quatre-vingt-dix":39,"cent":40,"lundi":41,"mardi":42,"mercredi":43,"jeudi":44,"vendredi":45,"samedi":46,"dimanche":47,"janvier":48,"février":49,"mars":50,"avril":51,"mai":52,"juin":53,"juillet":54,"août":55,"septembre":56,"octobre":57,"novembre":58,"décembre":59,"quelle heure est-il ?":60,"il est huit heures.":61,"il est huit heures et quart.":62,"il est huit heures et demie.":63,"il est neuf heures moins le quart.":64,"il est midi.":65,"il est minuit.":66,"il est quatorze heures.":67,"rouge":68,"bleu / bleue":69,"vert / verte":70,"jaune":71,"noir / noire":72,"blanc / blanche":73,"gris / grise":74,"rose":75,"orange":76,"marron":77,"violet / violette":78,"le livre (masculin)":79,"la table (féminin)":80,"l'école (voyelle)":81,"les enfants (pluriel)":82,"un garçon":83,"une fille":84,"des amis":85,"mon fils / ma fille / mes enfants":86,"ton frère / ta sœur / tes parents":87,"son mari / sa maison / ses clés":88,"notre famille / nos enfants":89,"votre nom / vos papiers":90,"leur voiture / leurs enfants":91,"je parle":92,"tu parles":93,"il / elle parle":94,"nous parlons":95,"vous parlez":96,"ils / elles parlent":97,"qui ?":98,"quoi ? / qu'est-ce que… ?":99,"où ?":100,"quand ?":101,"comment ?":102,"combien ?":103,"pourquoi ? parce que…":104,"quel / quelle ?":105,"le mari":106,"la femme / l'épouse":107,"les enfants":108,"le frère":109,"la sœur":110,"les parents":111,"l'oncle / la tante":112,"le prénom":113,"le nom de famille":114,"la nationalité":115,"marié(e)":116,"habiter":117,"je m'appelle insaf.":118,"j'ai trente ans.":119,"je suis marocaine. je viens de casablanca.":120,"j'habite à lyon avec mon mari depuis deux ans.":121,"je parle arabe et un peu français.":122,"bonjour madame, comment vous appelez-vous ?":123,"je m'appelle insaf ali.":124,"vous êtes de quelle nationalité ?":125,"vous habitez en france depuis combien de temps ?":126,"depuis deux ans. j'habite à lyon avec mon mari.":127,"vous avez des enfants ?":128,"oui, j'ai trois garçons : amir, ilyas et nassim.":129,"l'appartement":130,"la cuisine":131,"la chambre":132,"la salle de bains":133,"le salon":134,"le loyer":135,"le propriétaire":136,"le voisin / la voisine":137,"l'étage":138,"meublé":139,"louer":140,"déménager":141,"j'habite au troisième étage.":142,"le loyer est de sept cents euros par mois.":143,"il y a deux chambres et un grand salon.":144,"mon appartement est près de la gare.":145,"allô, bonjour. j'appelle pour l'annonce de l'appartement.":146,"oui, bonjour madame. c'est un deux-pièces au deuxième étage.":147,"il est meublé ?":148,"oui, il est meublé, avec une cuisine équipée.":149,"et le loyer, c'est combien ?":150,"six cent cinquante euros, charges comprises.":151,"je peux le visiter samedi ?":152,"bien sûr, samedi à dix heures.":153,"le marché":154,"la boulangerie":155,"le supermarché":156,"un kilo de…":157,"un paquet de…":158,"une bouteille de…":159,"le prix":160,"cher":161,"pas cher":162,"payer":163,"la carte bancaire":164,"la monnaie":165,"je voudrais un kilo de tomates, s'il vous plaît.":166,"ça coûte combien ?":167,"je peux payer par carte ?":168,"je prends aussi du pain et des œufs.":169,"bonjour madame, vous désirez ?":170,"bonjour. je voudrais deux kilos de pommes de terre et un kilo d'oranges.":171,"voilà. et avec ceci ?":172,"une botte de menthe, s'il vous plaît.":173,"c'est tout ?":174,"oui, c'est tout. ça fait combien ?":175,"ça fait six euros cinquante.":176,"oui, bien sûr.":177,"le petit-déjeuner":178,"le déjeuner":179,"le dîner":180,"l'entrée":181,"le plat principal":182,"le dessert":183,"la carte":184,"l'addition":185,"le serveur / la serveuse":186,"réserver":187,"une boisson":188,"sans porc":189,"je voudrais réserver une table pour deux personnes.":190,"qu'est-ce que vous me conseillez ?":191,"est-ce qu'il y a du porc dans ce plat ?":192,"l'addition, s'il vous plaît.":193,"bonsoir, vous avez réservé ?":194,"oui, au nom de ali, pour deux personnes.":195,"très bien, suivez-moi. voici la carte.":196,"merci.":197,"vous avez choisi ?":198,"oui. comme entrée, une soupe de légumes, et comme plat, le poulet rôti. il n'y a pas de porc dans ce plat ?":199,"non madame, il n'y a pas de porc.":200,"parfait. et une carafe d'eau, s'il vous plaît.":201,"le médecin / le docteur":202,"la pharmacie":203,"le rendez-vous":204,"l'ordonnance":205,"le médicament":206,"la fièvre":207,"avoir mal à…":208,"la tête":209,"le ventre":210,"la gorge":211,"tousser":212,"la carte vitale":213,"j'ai mal à la tête depuis deux jours.":214,"je voudrais prendre rendez-vous avec le docteur.":215,"j'ai de la fièvre.":216,"je dois le prendre combien de fois par jour ?":217,"bonjour madame, qu'est-ce qui ne va pas ?":218,"j'ai mal à la gorge et j'ai de la fièvre depuis hier.":219,"vous toussez ?":220,"oui, un peu, surtout la nuit.":221,"bon, ce n'est pas grave. je vous fais une ordonnance. prenez ce médicament trois fois par jour pendant cinq jours.":222,"merci docteur. au revoir.":223,"le bus":224,"le tramway":225,"la gare":226,"l'arrêt (de bus)":227,"le billet / le ticket":228,"un aller-retour":229,"tout droit":230,"à droite":231,"à gauche":232,"en face de":233,"à côté de":234,"la mairie":235,"excusez-moi, où est la gare, s'il vous plaît ?":236,"prenez la deuxième rue à droite.":237,"un aller-retour pour paris, s'il vous plaît.":238,"le prochain bus passe à quelle heure ?":239,"excusez-moi madame, je cherche la poste, s'il vous plaît.":240,"la poste ? c'est facile. allez tout droit, puis prenez la deuxième rue à gauche.":241,"la deuxième à gauche…":242,"oui. la poste est en face de la pharmacie, à côté de la boulangerie.":243,"c'est loin ?":244,"non, c'est à cinq minutes à pied.":245,"merci beaucoup !":246,"un emploi / un travail":247,"le cv":248,"l'entretien d'embauche":249,"le salaire":250,"le / la collègue":251,"le patron / la patronne":252,"à temps partiel":253,"à temps plein":254,"un cours":255,"apprendre":256,"une formation":257,"disponible":258,"je cherche un travail à temps partiel.":259,"j'ai travaillé trois ans comme vendeuse au maroc.":260,"je prends des cours de français deux fois par semaine.":261,"je voudrais faire une formation.":262,"bonjour madame ali, asseyez-vous. parlez-moi de votre expérience.":263,"j'ai travaillé trois ans dans un magasin de vêtements à casablanca. j'étais vendeuse.":264,"pourquoi voulez-vous travailler chez nous ?":265,"j'aime le contact avec les clients et je veux améliorer mon français.":266,"vous êtes disponible quand ?":267,"je suis disponible le matin, du lundi au vendredi.":268,"le sport":269,"la natation":270,"la marche":271,"la cuisine (cuisiner)":272,"la lecture (lire)":273,"le cinéma":274,"la musique":275,"se promener":276,"aimer":277,"adorer":278,"détester":279,"le temps libre":280,"j'adore cuisiner pour ma famille.":281,"le week-end, je me promène au parc.":282,"je n'aime pas beaucoup le sport.":283,"qu'est-ce que tu fais le week-end ?":284,"qu'est-ce que tu as fait ce week-end ?":285,"samedi matin, je suis allée au marché avec mon mari. l'après-midi, nous avons fait une promenade au bord du lac.":286,"super ! et dimanche ?":287,"dimanche, j'ai invité ma voisine. j'ai préparé un tajine et des msemens.":288,"miam ! tu cuisines bien ?":289,"j'adore cuisiner !":290,"le printemps":291,"l'été":292,"l'automne":293,"l'hiver":294,"il fait beau":295,"il fait chaud":296,"il fait froid":297,"il pleut":298,"il neige":299,"le soleil":300,"le vent":301,"le nuage":302,"aujourd'hui, il fait beau et chaud.":303,"demain, il va pleuvoir.":304,"en hiver, il fait froid en france.":305,"au maroc, il fait plus chaud qu'en france.":306,"bonjour à tous, voici la météo pour demain.":307,"dans le nord, il va pleuvoir toute la journée et il va faire froid : huit degrés.":308,"dans le sud, il va faire beau, avec du soleil et vingt degrés.":309,"à l'ouest, attention au vent fort sur la côte.":310,"les vacances":311,"le voyage":312,"l'avion":313,"l'aéroport":314,"la valise":315,"l'hôtel":316,"la plage":317,"la montagne":318,"la campagne":319,"le passeport":320,"partir":321,"visiter":322,"l'été dernier, je suis partie au maroc pour voir ma famille.":323,"nous avons pris l'avion à marseille.":324,"il faisait très chaud et la mer était belle.":325,"l'année prochaine, je vais visiter paris.":326,"l'été dernier, je suis partie trois semaines au maroc avec mon mari.":327,"d'abord, nous sommes restés à casablanca chez mes parents.":328,"ensuite, nous sommes allés à agadir.":329,"il faisait très chaud, alors nous allions à la plage tous les jours.":330,"c'était des vacances magnifiques !":331,"la poste":332,"un colis":333,"une lettre recommandée":334,"la préfecture":335,"un formulaire":336,"remplir":337,"signer":338,"un justificatif de domicile":339,"une pièce d'identité":340,"le guichet":341,"les horaires d'ouverture":342,"le destinataire":343,"je voudrais envoyer ce colis au maroc.":344,"quels documents faut-il apporter ?":345,"vous pouvez m'aider à remplir ce formulaire ?":346,"le bureau ouvre à quelle heure ?":347,"bonjour, je voudrais envoyer ce colis à rabat, au maroc.":348,"bonjour. vous voulez un envoi normal ou rapide ?":349,"normal. il arrive quand ?":350,"dans huit à dix jours. remplissez ce formulaire, s'il vous plaît : le nom et l'adresse du destinataire.":351,"d'accord. ça coûte combien ?":352,"vingt-trois euros.":353,"une invitation":354,"inviter":355,"accepter":356,"refuser":357,"désolé(e)":358,"malheureusement":359,"avec plaisir":360,"être libre":361,"être occupé(e)":362,"une fête":363,"un anniversaire":364,"se retrouver":365,"tu es libre samedi soir ?":366,"avec plaisir, merci pour l'invitation !":367,"désolée, je ne peux pas, je travaille ce jour-là.":368,"on se retrouve à quelle heure ?":369,"salut insaf !":370,"samedi prochain, c'est l'anniversaire de mon fils léo.":371,"on organise une petite fête à la maison à partir de quinze heures.":372,"tu veux venir avec ton mari ?":373,"réponds-moi avant jeudi !":374,"bisous, claire":375,"je suis fatiguée.":376,"nous avons deux enfants.":377,"elle va au travail.":378,"vous faites les courses ?":379,"hier, j'ai travaillé jusqu'à 18 heures.":380,"nous avons pris le train.":381,"elle n'a pas fini ses devoirs.":382,"je suis allée au marché. (insaf parle)":383,"nous sommes arrivés à 8 heures.":384,"elle s'est promenée au parc.":385,"quand j'étais petite, j'habitais à casablanca.":386,"il faisait beau et la mer était calme.":387,"tous les jours, nous allions à la plage.":388,"demain, je vais passer l'examen.":389,"ce soir, nous allons dîner chez mes parents.":390,"il ne va pas pleuvoir.":391,"je n'aime pas le café.":392,"nous ne sortons jamais le soir.":393,"elle n'a rien acheté.":394,"le pain ? je le prends à la boulangerie.":395,"mes parents ? je les appelle tous les dimanches.":396,"le tajine de ma mère est meilleur que le mien.":397,"je bois du thé à la menthe.":398,"je voudrais un paquet de riz.":399,"il n'y a pas de lait.":400,"j'habite en france, à lyon.":401,"mes parents habitent au maroc.":402,"je vais au marché puis à la pharmacie.":403,"tu":404,"tout":405,"rue":406,"roue":407,"vu":408,"vous":409,"vie":410,"dur":411,"dire":412,"lu":413,"lit":414,"pain":415,"bain":416,"poule":417,"boule":418,"pas":419,"bas":420,"fou":421,"vin":422,"fin":423,"vent":424,"faim":425,"été":426,"fête":427,"café":428,"mère":429,"parler":430,"père":431,"vont":432,"banc":433,"bon":434,"une table":435,"la porte":436,"je me lève":437,"elle arrive":438,"petite":439,"vous avez":440,"nous habitons":441,"deux ans":442,"un ami":443,"ils ont":444,"mesdames et messieurs, le train ter numéro 4512 à destination de grenoble, prévu à 14 h 20, partira avec un retard d'environ vingt minutes. il partira voie 3. nous vous prions de nous excuser.":445,"bonjour madame ali, c'est le cabinet du docteur martin. votre rendez-vous de mardi à 10 heures est annulé, car le docteur est malade. nous vous proposons jeudi à 16 heures 30. merci de nous rappeler au 04 72 15 36 80. bonne journée.":446,"bonjour, je cherche un manteau pour l'hiver.":447,"oui, quelle taille faites-vous ?":448,"je fais du 38.":449,"nous avons ce modèle en noir ou en bleu. il coûte quatre-vingt-dix euros.":450,"il n'est pas un peu cher ?":451,"cette semaine, il y a moins trente pour cent.":452,"ah, très bien ! je prends le bleu.":453,"ce week-end, la ville de lyon organise la fête du quartier de la croix-rousse. samedi, il y a un grand marché avec des produits du monde entier, de neuf heures à dix-huit heures. dimanche, un concert gratuit est prévu sur la place principale à vingt heures. l'entrée est libre pour tous.":454,"comment vous appelez-vous ?":455,"d'où venez-vous ?":456,"je viens du maroc, de casablanca.":457,"depuis quand habitez-vous en france ?":458,"j'habite en france depuis deux ans, à lyon.":459,"qu'est-ce que vous faites dans la vie ?":460,"pour le moment, je ne travaille pas. j'apprends le français et je cherche un travail.":461,"parlez-moi de votre famille.":462,"je suis mariée et j'ai trois garçons : amir, ilyas et nassim. mes parents habitent au maroc.":463,"qu'est-ce que vous aimez faire le week-end ?":464,"j'aime cuisiner, me promener au parc et voir mes amies.":465,"vous regardez la télévision ?":466,"oui, je regarde une série turque, « café salé ». c'est une comédie familiale sur deux familles et un couple, derin et mehmet. elle passe le mardi soir. j'aime cette série parce qu'elle est drôle.":467,"pourquoi apprenez-vous le français ?":468,"parce que j'habite en france et je veux travailler et parler avec tout le monde.":469,"parlez de votre ville d'origine.":470,"je viens de casablanca. c'est une grande ville au bord de la mer. il y a beaucoup de monde et de voitures. j'aime la corniche et la mosquée hassan ii. il fait chaud en été. ma famille habite là-bas, donc j'y vais chaque été.":471,"racontez votre dernière fête de famille.":472,"la dernière fête, c'était l'aïd. toute la famille est venue chez nous. nous avons préparé beaucoup de plats. d'abord, nous avons fait la prière, ensuite nous avons mangé ensemble. les enfants ont reçu des cadeaux. c'était une très belle journée.":473,"décrivez une journée habituelle.":474,"le matin, je me lève à 7 heures. je prends le petit-déjeuner avec mon mari. ensuite, je vais à mon cours de français. l'après-midi, je fais les courses et le ménage. le soir, je prépare le dîner et je regarde la télévision.":475,"parlez de votre plat préféré.":476,"mon plat préféré, c'est le couscous de ma mère. on le mange le vendredi au maroc. il y a de la semoule, des légumes et de la viande. je le prépare aussi en france pour mes amies françaises. elles adorent !":477,"vous voulez vous inscrire à un club de sport. vous posez des questions (horaires, prix, activités).":478,"bonjour, je voudrais des informations sur le club. quels sont les horaires ? c'est combien par mois ? il y a des cours de natation pour les femmes ? je dois apporter quoi pour l'inscription ?":479,"vous achetez un cadeau pour l'anniversaire d'une amie. vous demandez conseil au vendeur.":480,"bonjour, je cherche un cadeau pour une amie. elle a trente ans. qu'est-ce que vous me conseillez ? ça coûte combien ? vous avez d'autres couleurs ? vous pouvez faire un paquet cadeau ?":481,"vous organisez une sortie avec un(e) ami(e). vous choisissez ensemble le jour, le lieu et l'activité.":482,"tu es libre samedi ? on peut aller au cinéma ou au parc. tu préfères quoi ? on se retrouve à quelle heure ? où ? d'accord, à samedi !":483,"pouvez-vous répéter, s'il vous plaît ?":484,"alors… je pense que… pour moi… je ne connais pas le mot, mais…":485,"lundi matin, c'était la panique à la maison. insaf a crié : « les garçons, on part dans cinq minutes ! »":486,"amir était prêt. ilyas cherchait son cartable. et nassim ? il cherchait sa chaussure droite.":487,"tout le monde a cherché : sous le lit, dans le salon, derrière le canapé… rien !":488,"alors insaf a ouvert le frigo pour prendre le lait… et elle a trouvé la chaussure à côté du beurre !":489,"nassim a dit : « ah oui ! hier soir, j'avais faim, et j'avais ma chaussure dans la main… »":490,"finalement, tout le monde est arrivé à l'école en retard. mais la chaussure était bien fraîche !":491,"samedi, insaf a préparé des cornes de gazelle pour les invités. elle les a mises sur une belle assiette, dans la cuisine.":492,"puis elle est allée se changer.":493,"quand elle est revenue, l'assiette était presque vide ! il restait seulement deux gâteaux.":494,"elle a demandé : « qui a mangé les gâteaux ? »":495,"amir a dit : « pas moi ! » ilyas a dit : « pas moi ! » nassim a dit : « pas moi ! »":496,"mais les trois garçons avaient du sucre glace sur le nez…":497,"insaf a ri : « d'accord, les détectives. maintenant, vous allez m'aider à en refaire ! »":498,"dimanche, insaf était fatiguée. nadir a dit : « repose-toi, je vais faire les courses ! »":499,"insaf lui a donné une liste : du lait, des œufs, de la farine, des tomates et de la menthe.":500,"nadir est parti au supermarché avec les trois garçons.":501,"une heure plus tard, ils sont rentrés avec quatre sacs.":502,"dans les sacs, il y avait des bonbons, des chips, du chocolat, un ballon de foot… et un paquet de menthe.":503,"insaf a demandé : « et le lait ? et les œufs ? » nadir a répondu : « ah… la liste est restée dans ma poche ! »":504,"la prochaine fois, c'est insaf qui va faire les courses !":505,"en janvier, ilyas a regardé par la fenêtre. il y avait un beau soleil.":506,"il a dit : « maman, il fait beau ! on va à la plage ? »":507,"insaf a répondu : « ilyas, nous sommes en hiver ! il fait très froid dehors. »":508,"mais ilyas a mis son maillot de bain, ses lunettes de soleil et son chapeau.":509,"il est sorti dans le jardin… et trente secondes plus tard, il est rentré en courant : « brrr ! il fait moins deux degrés ! »":510,"amir a rigolé : « au maroc, il fait plus chaud, mais ici, c'est la france ! »":511,"l'après-midi, il a commencé à neiger. alors les garçons ont fait un bonhomme de neige… avec les lunettes de soleil d'ilyas !":512,"mercredi matin, nassim est resté dans son lit. il a dit d'une petite voix : « maman, j'ai mal au ventre… et à la tête… et aux pieds. »":513,"insaf a touché son front : il n'avait pas de fièvre.":514,"elle a dit : « bon, alors tu restes au lit toute la journée. pas de télé, pas de tablette. dommage, cet après-midi, papa voulait vous emmener à la piscine… »":515,"une seconde plus tard, nassim était debout : « ah ! ça va beaucoup mieux ! c'est un miracle ! »":516,"insaf a souri : « très bien, alors tu vas aussi à l'école ce matin ! »":517,"un soir, les trois garçons ont décidé d'aider leur maman pour le delf.":518,"amir était l'examinateur. il a mis les lunettes de papa et il a pris une voix très sérieuse :":519,"« bonjour madame. comment vous appelez-vous ? » insaf a répondu : « je m'appelle insaf. »":520,"ilyas a posé la deuxième question : « combien d'enfants avez-vous, et qui est le plus gentil ? »":521,"insaf a dit : « j'ai trois garçons. le plus gentil… c'est celui qui range sa chambre ! »":522,"nassim a demandé : « qu'est-ce qu'on mange ce soir ? » « ce n'est pas une question d'examen ! » a dit amir.":523,"à la fin, les garçons ont donné la note : cent sur vingt-cinq ! « bravo maman, tu as le a2… et même le z2 ! »":524,"le mardi soir, à vingt heures, c'est sacré : insaf regarde sa série turque préférée, « café salé ».":525,"dans la série, derin et mehmet sont amoureux, mais leurs deux familles ne sont pas d'accord. il y a beaucoup de disputes… et beaucoup de rires !":526,"ce soir-là, nadir a demandé : « pourquoi le café est salé ? »":527,"insaf a expliqué : « en turquie, quand un garçon vient demander une fille en mariage, elle lui prépare un café avec du sel. s'il le boit sans rien dire, c'est un bon mari ! »":528,"amir a dit : « papa, tu veux essayer ? » ilyas a déjà mis trois cuillères de sel dans la tasse.":529,"nadir a bu une gorgée… il a fait une grimace terrible, mais il a souri : « délicieux ! »":530,"nassim a rigolé : « bravo papa, tu es un bon mari… mais la prochaine fois, prends du thé à la menthe ! »":531,"bonjour, je m'appelle insaf.":532,"j'ai trois garçons.":533,"il fait beau aujourd'hui.":534,"je vais au marché.":535,"nous habitons à lyon.":536,"où est la gare ?":537,"j'ai mal à la tête.":538,"le train part à dix heures.":539,"je voudrais un café.":540,"elle est partie au maroc.":541,"les enfants sont à l'école.":542,"c'est combien ?":543,"ma série préférée est turque.":544,"le café est trop salé !":545,"je suis allée au marché samedi matin.":546,"nous avons trois garçons très gentils.":547,"le mardi soir, je regarde ma série préférée.":548,"il faisait froid et il neigeait.":549,"demain je vais passer un examen.":550,"est-ce que tu es libre ce soir ?":551,"je voudrais un kilo de tomates.":552,"le bus passe à huit heures et demie.":553,"je n'ai pas compris la question.":554,"mon mari travaille du lundi au vendredi.":555,"les garçons ont mangé tous les gâteaux.":556,"la poste est en face de la pharmacie.":557,"au maroc il fait plus chaud qu'en france.":558,"pouvez-vous répéter s'il vous plaît ?":559,"j'apprends le français depuis un an.":560,"bonjour insaf, je suis ta nouvelle voix.":561};
+const AUDIO_KEYS = Object.keys(AUDIO_MAP).sort((a,b)=>b.length-a.length);
+function akey(t){ return String(t).replace(/<[^>]+>/g," ").replace(/[’]/g,"'").replace(/—/g," ").replace(/\s+/g," ").trim().toLowerCase(); }
+function audioParts(text){
+  const full=akey(text); if(AUDIO_MAP[full]) return [AUDIO_MAP[full]];
+  let rest=full; const parts=[];
+  while(rest.length){
+    const k=AUDIO_KEYS.find(k=>rest.startsWith(k) && (rest.length===k.length || /[\s.!?…]/.test(rest[k.length]) || /[.!?…]$/.test(k)));
+    if(!k) return null;
+    parts.push(AUDIO_MAP[k]); rest=rest.slice(k.length).replace(/^[\s.,;:!?…]+/,"");
+  }
+  return parts.length? parts : null;
+}
+let curAudio=null, audioQueue=[], audioToken=0;
+function useSiteVoice(){ return store.get("voice","__site")==="__site"; }
+function playParts(parts){
+  const tok=++audioToken; audioQueue=parts.slice();
+  const rate=Math.min(1.25,Math.max(0.6,(parseFloat(document.getElementById("rate").value)||0.8)/0.8));
+  const next=()=>{
+    if(tok!==audioToken || !audioQueue.length) return;
+    const n=audioQueue.shift();
+    curAudio=new Audio("audio/"+String(n).padStart(3,"0")+".mp3");
+    curAudio.playbackRate=rate;
+    curAudio.onended=()=>setTimeout(next,350);
+    curAudio.onerror=()=>{ if(tok===audioToken){ audioToken++; ttsSpeak(window._lastText||""); } };
+    curAudio.play().catch(()=>{ if(tok===audioToken){ audioToken++; ttsSpeak(window._lastText||""); } });
+  };
+  next();
+}
+function speak(text){
+  stopSpeak(); window._lastText=text;
+  if(useSiteVoice()){ const parts=audioParts(text); if(parts){ playParts(parts); return; } }
+  ttsSpeak(text);
+}
+function ttsSpeak(text){
+  try{
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text.replace(/—/g,"").replace(/<[^>]+>/g," "));
+    u.lang = "fr-FR";
+    if(frVoice) u.voice = frVoice;
+    u.pitch = 1.05;
+    u.rate = parseFloat(document.getElementById("rate").value) || 0.8;
+    speechSynthesis.speak(u);
+  }catch(e){ showToast("La voix n'est pas disponible sur cet appareil."); }
+}
+function stopSpeak(){ audioToken++; audioQueue=[]; try{ if(curAudio){ curAudio.pause(); curAudio=null; } }catch(e){} try{ speechSynthesis.cancel(); }catch(e){} }
+function sayBtn(text){ return `<button class="say" title="Écouter" data-say="${esc(text)}">🔊</button>`; }
+function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;"); }
+function showToast(msg){
+  let t = document.getElementById("toast");
+  if(!t){ t=document.createElement("div"); t.id="toast"; t.style.cssText="position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#1f2a2e;color:#fff;padding:10px 18px;border-radius:999px;font-weight:700;z-index:99"; document.body.appendChild(t); }
+  t.textContent = msg; t.style.display="block"; clearTimeout(t._h); t._h=setTimeout(()=>t.style.display="none",2600);
+}
+
+/* =========================================================
+   QUIZ
+   ========================================================= */
+function shuffle(a){ a=a.slice(); for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; }
+function mountQuiz(el, questions, key, onDone){
+  let i=0, score=0;
+  const qs = questions.map(q=>({q:q.q, correct:q.o[q.a], opts:shuffle(q.o)}));
+  function render(){
+    if(i>=qs.length){
+      const best = Math.max(store.get("quiz_"+key,0), score);
+      store.set("quiz_"+key, best);
+      const pct = Math.round(score/qs.length*100);
+      el.innerHTML = `<div class="score">${score} / ${qs.length} ${pct===100?"🌟":pct>=75?"👏":"💪"}</div>
+        <p style="text-align:center">${pct===100?"Parfait ! Bravo !":pct>=75?"Très bien ! Continue comme ça.":"Ce n'est pas grave. Relis la leçon et recommence."}</p>
+        <p class="ar" style="text-align:center">${pct===100?"ممتاز! أحسنتِ!":pct>=75?"جيد جدا! واصلي.":"لا بأس. أعيدي قراءة الدرس وحاولي مرة أخرى."}</p>
+        <div style="text-align:center"><button class="btn sec" data-act="redo">Recommencer</button></div>`;
+      el.querySelector("[data-act=redo]").onclick=()=>{i=0;score=0;qs.forEach(q=>q.opts=shuffle(q.opts));render();};
+      if(onDone) onDone(score, qs.length);
+      return;
+    }
+    const q = qs[i];
+    el.innerHTML = `<div class="qhead"><span>Question ${i+1} / ${qs.length}</span><span>Score : ${score}</span></div>
+      <div class="q">${q.q}</div>
+      <div class="opts">${q.opts.map(o=>`<button class="opt">${o}</button>`).join("")}</div>
+      <div class="feedback"></div>`;
+    el.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{
+      const ok = b.textContent===q.correct;
+      if(ok) score++;
+      try{ trackAnswer(themeOf(key), q.q, q.correct, b.textContent, ok); }catch(e){}
+      el.querySelectorAll(".opt").forEach(x=>{ x.disabled=true; if(x.textContent===q.correct) x.classList.add("good"); });
+      if(!ok) b.classList.add("bad");
+      el.querySelector(".feedback").innerHTML = (ok? "✅ Bonne réponse ! <span class='ar'>إجابة صحيحة!</span>" : `❌ La bonne réponse : <b>${q.correct}</b>`) + `<div style="margin-top:8px"><button class="btn small" data-act="next">Suivant →</button></div>`;
+      el.querySelector("[data-act=next]").onclick=()=>{i++;render();};
+    });
+  }
+  render();
+}
+
+/* =========================================================
+   VUES
+   ========================================================= */
+const app = document.getElementById("app");
+
+function viewHome(){
+  const done = store.get("done",[]);
+  const weeks = store.get("weeks",[]);
+  const pct = Math.round(done.length/LESSONS.length*100);
+  app.innerHTML = `
+  <div class="card hero">
+    <svg class="zellige" viewBox="0 0 100 100"><polygon fill="#fff" points="50,0 62,26 90,18 76,44 100,62 70,66 66,96 50,72 34,96 30,66 0,62 24,44 10,18 38,26"/></svg>
+    <h1>Bienvenue Insaf ! Prépare ton DELF A2 🇫🇷</h1>
+    <p class="ar">مرحبا إنصاف! استعدي لامتحان DELF A2 خطوة بخطوة.</p>
+    <p>Tu as le niveau A1. Avec ce site, tu vas apprendre pas à pas pour réussir le A2 dans quelques mois.</p>
+    <p style="margin-top:12px;font-weight:800">Ta progression : ${done.length} / ${LESSONS.length} leçons terminées</p>
+    <div class="progress"><div style="width:${pct}%"></div></div>
+    <div class="flex" style="margin-top:12px">
+      <a class="btn terra" href="#programme">⭐ Mon programme du jour (${trackData().daily[today()]||0}/${DAILY_GOAL})</a>
+      <a class="btn sec" href="#lecon-${nextLesson()}">▶ Leçon ${nextLesson()}</a>
+      <a class="btn sec" href="#examen">Voir l'examen</a>
+    </div>
+  </div>
+
+  <div class="minideco">${ART.croissant}${ART.tea}${ART.eiffel}${ART.lantern}${ART.book}</div>
+  <h2>Que veux-tu faire aujourd'hui ? <span class="ar">ماذا تريدين أن تفعلي اليوم؟</span></h2>
+  <div class="grid">
+    <a class="tile col c3" href="#revision"><div class="ico">📗</div><div class="t">Révision A1</div><div class="n">Revoir les bases</div><div class="ar">مراجعة الأساسيات</div></a>
+    <a class="tile col c1" href="#lecons"><div class="ico">📘</div><div class="t">Leçons A2</div><div class="n">12 thèmes de la vie</div><div class="ar">12 درسا</div></a>
+    <a class="tile col c4" href="#jeux"><div class="ico">🎮</div><div class="t">Jeux</div><div class="n">7 jeux interactifs</div><div class="ar">ألعاب تفاعلية</div></a>
+    <a class="tile col c6" href="#histoires"><div class="ico">😂</div><div class="t">Histoires de la famille</div><div class="n">Avec Amir, Ilyas et Nassim</div><div class="ar">قصص مضحكة عن العائلة</div></a>
+    <a class="tile col c2" href="#examen"><div class="ico">🏅</div><div class="t">L'examen</div><div class="n">S'entraîner pour le DELF</div><div class="ar">التدرب على الامتحان</div></a>
+    <a class="tile col c5" href="#prononciation"><div class="ico">👄</div><div class="t">Prononciation</div><div class="n">Les sons difficiles</div><div class="ar">النطق</div></a>
+  </div>
+  <h2>Comment utiliser ce site <span class="ar">كيف تستعملين الموقع</span></h2>
+  <div class="grid">
+    <div class="tile"><div class="ico">🔊</div><div class="t">Écoute tout</div><div class="n">Appuie sur 🔊 pour entendre chaque mot. Répète à voix haute.</div><div class="ar">اضغطي على 🔊 لسماع الكلمة ثم كرريها بصوت عال.</div></div>
+    <div class="tile"><div class="ico">ع</div><div class="t">Cache l'arabe</div><div class="n">Quand tu connais bien, cache la traduction (bouton en haut).</div><div class="ar">عندما تحفظين، أخفي الترجمة بالزر في الأعلى.</div></div>
+    <div class="tile"><div class="ico">⏱️</div><div class="t">30 minutes par jour</div><div class="n">10 min de mots, 10 min d'exercices, 10 min pour parler.</div><div class="ar">30 دقيقة يوميا أفضل من 3 ساعات مرة في الأسبوع.</div></div>
+    <div class="tile"><div class="ico">📺</div><div class="t">Écoute du français</div><div class="n">Regarde des vidéos faciles et écoute la radio en français.</div><div class="ar">شاهدي فيديوهات سهلة واستمعي للراديو بالفرنسية.</div></div>
+  </div>
+
+  <h2>Ton plan sur 4 mois <span class="ar">برنامجك لمدة 4 أشهر</span></h2>
+  <div class="card">
+    <p style="margin-top:0">Coche chaque semaine quand elle est finie. <span class="ar">ضعي علامة على كل أسبوع عندما تنهينه.</span></p>
+    ${PLAN.map((w,k)=>`<label class="week ${weeks.includes(k)?"checked":""}"><input type="checkbox" data-w="${k}" ${weeks.includes(k)?"checked":""}><span class="wn">Semaine ${k+1}</span><span class="wtxt">${w}</span></label>`).join("")}
+  </div>
+
+  ${linksHTML()}
+  ${saveCardHTML()}`;
+  bindSaveCard();
+  app.querySelectorAll("[data-w]").forEach(c=>c.onchange=()=>{
+    let w = store.get("weeks",[]); const k=+c.dataset.w;
+    w = c.checked ? [...new Set([...w,k])] : w.filter(x=>x!==k);
+    store.set("weeks",w); c.closest(".week").classList.toggle("checked",c.checked);
+  });
+}
+function nextLesson(){ const d=store.get("done",[]); const n=LESSONS.find(l=>!d.includes(l.id)); return n? n.id : 1; }
+
+function viewLessons(){
+  const done = store.get("done",[]);
+  app.innerHTML = secHead("c1","house","Les leçons A2","دروس المستوى A2") + `
+  <p>12 thèmes de la vie quotidienne. Ce sont les thèmes de l'examen A2. <span class="ar">12 موضوعا من الحياة اليومية، وهي مواضيع الامتحان.</span></p>
+  <div class="grid">${LESSONS.map(l=>`<a class="tile col c${(l.id%6)+1}" href="#lecon-${l.id}">${done.includes(l.id)?'<span class="done">✓ Fini</span>':""}<div class="ico">${l.icon}</div><div class="n">Leçon ${l.id}</div><div class="t">${l.t}</div><div class="ar">${l.ar}</div>${store.get("quiz_l"+l.id,null)!==null?`<div class="n" style="margin-top:4px">Meilleur score : ${store.get("quiz_l"+l.id,0)}/${l.q.length}</div>`:""}</a>`).join("")}</div>`;
+}
+
+function viewLesson(id){
+  const l = LESSONS.find(x=>x.id===id); if(!l) return viewLessons();
+  const g = GRAMMAR.find(x=>x.id===l.g);
+  const done = store.get("done",[]);
+  const allText = l.d.lines.join(" ");
+  app.innerHTML = `<a class="back" href="#lecons">← Toutes les leçons</a>
+  <h1>${l.icon} Leçon ${l.id} : ${l.t}</h1><div class="ar" style="font-size:1.15rem">${l.ar}</div>
+
+  <h2>1. Les mots <span class="ar">الكلمات</span></h2>
+  <div class="vocab">${l.v.map(([fr,ar])=>`<div class="vrow">${sayBtn(fr)}<div class="txt"><span class="fr">${fr}</span><span class="ar">${ar}</span></div></div>`).join("")}</div>
+
+  <h2>2. Les phrases utiles <span class="ar">جمل مفيدة</span></h2>
+  <div class="card">${l.p.map(([fr,ar])=>`<div class="phrase">${sayBtn(fr)}<div class="txt"><div><b>${fr}</b></div><div class="ar">${ar}</div></div></div>`).join("")}</div>
+
+  <h2>3. ${l.d.title}</h2>
+  <div class="card dialog">
+    <div class="flex" style="margin-bottom:10px"><button class="btn terra small" data-say="${esc(allText)}">🔊 Écouter tout</button><button class="btn sec small" id="stop">⏹ Stop</button></div>
+    ${l.d.lines.map(line=>`<p class="flex" style="flex-wrap:nowrap">${sayBtn(line)}<span>${line}</span></p>`).join("")}
+  </div>
+  <div class="tip">💡 ${l.tip}</div>
+
+  <h2>4. Grammaire de la leçon</h2>
+  <a class="tile" href="#grammaire-${g.id}"><div class="ico">📘</div><div class="t">${g.t}</div><div class="ar">${g.ar}</div></a>
+
+  ${linkRow([["📺","Vidéos sur ce thème (TV5Monde, niveau A2)",L_TV5],["💡","Conseils officiels DELF A2",OFF_CONSEILS]])}
+  <h2>5. Exercice <span class="ar">تمرين</span></h2>
+  <div class="card quiz" id="quiz"></div>
+
+  <div class="card" style="text-align:center">
+    <label style="font-weight:800;cursor:pointer"><input type="checkbox" id="doneBox" ${done.includes(l.id)?"checked":""} style="width:20px;height:20px;accent-color:var(--teal);vertical-align:middle"> J'ai fini cette leçon <span class="ar">أنهيت هذا الدرس</span></label>
+    <div class="flex" style="justify-content:center;margin-top:12px">
+      ${l.id>1?`<a class="btn sec" href="#lecon-${l.id-1}">← Leçon ${l.id-1}</a>`:""}
+      ${l.id<12?`<a class="btn" href="#lecon-${l.id+1}">Leçon ${l.id+1} →</a>`:`<a class="btn terra" href="#examen">Préparer l'examen →</a>`}
+    </div>
+  </div>`;
+  document.getElementById("stop").onclick=stopSpeak;
+  mountQuiz(document.getElementById("quiz"), l.q, "l"+l.id, (s,n)=>{ if(s>=n-1) markDone(l.id,true); });
+  document.getElementById("doneBox").onchange=e=>markDone(l.id,e.target.checked);
+}
+function markDone(id,on){
+  let d = store.get("done",[]);
+  d = on? [...new Set([...d,id])] : d.filter(x=>x!==id);
+  store.set("done",d);
+  const box=document.getElementById("doneBox"); if(box) box.checked=on;
+}
+
+function viewGrammar(focus){
+  app.innerHTML = secHead("c5","pencil","Grammaire A2","قواعد المستوى A2") + `
+  <p>Les 10 points de grammaire importants pour l'examen. <span class="ar">أهم 10 نقاط في القواعد للامتحان.</span></p>
+  <div class="flex">${GRAMMAR.map(g=>`<a class="pill" href="#grammaire-${g.id}" style="text-decoration:none">${g.t}</a>`).join("")}</div>
+  ${GRAMMAR.map(g=>`<div class="card" id="g-${g.id}">
+    <h2 style="margin-top:0">${g.t}</h2><div class="ar" style="margin-bottom:8px">${g.ar}</div>
+    ${g.html}
+    <h3>Exemples</h3>${g.ex.map(e=>`<div class="phrase">${sayBtn(e)}<div class="txt">${e}</div></div>`).join("")}
+    <h3>Exercice</h3><div class="quiz" data-gq="${g.id}"></div>
+    <p style="margin-bottom:0"><a class="btn sec small" href="${L_TV5}" target="_blank" rel="noopener">📺 Revoir en vidéo (TV5Monde A2)</a></p>
+  </div>`).join("")}`;
+  app.querySelectorAll("[data-gq]").forEach(el=>{ const g=GRAMMAR.find(x=>x.id===el.dataset.gq); mountQuiz(el,g.q,"g_"+g.id); });
+  if(focus){ const t=document.getElementById("g-"+focus); if(t) setTimeout(()=>t.scrollIntoView({behavior:"smooth",block:"start"}),50); }
+}
+
+function viewPronon(){
+  app.innerHTML = secHead("c6","bubble","Prononciation","النطق") + `
+  <p>Les sons difficiles pour les arabophones. Écoute, puis répète plusieurs fois. <span class="ar">الأصوات الصعبة على الناطقين بالعربية. استمعي ثم كرري عدة مرات.</span></p>
+  <div class="pairs">${PRONON.map(p=>`<div class="pair"><h3 style="margin-top:0">${p.t}</h3><div class="ar" style="margin-bottom:8px">${p.ar}</div>${p.w.map(([w])=>`<div class="w">${sayBtn(w)} ${w}</div>`).join("")}</div>`).join("")}</div>
+  <div class="tip">💡 Astuce : enregistre-toi avec ton téléphone et compare avec la voix du site. <span class="ar">نصيحة: سجلي صوتك بالهاتف وقارنيه بصوت الموقع.</span></div>`;
+}
+
+function viewExam(tab){
+  tab = tab || store.get("examTab","format");
+  const tabs=[["format","Le format"],["co","Écouter"],["ce","Lire"],["pe","Écrire"],["po","Parler"],["liens","🔗 Vrais sujets"]];
+  app.innerHTML = secHead("c2","star","L'examen DELF A2","امتحان DELF A2") + `
+  <div class="tabs">${tabs.map(([k,n])=>`<button data-tab="${k}" class="${k===tab?"on":""}">${n}</button>`).join("")}</div>
+  <div id="examBody"></div>`;
+  app.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{store.set("examTab",b.dataset.tab);viewExam(b.dataset.tab);});
+  const body = document.getElementById("examBody");
+  if(tab==="format") examFormat(body);
+  if(tab==="co") examCO(body);
+  if(tab==="ce") examCE(body);
+  if(tab==="pe") examPE(body);
+  if(tab==="po") examPO(body);
+  if(EXAM_LINKS[tab]) body.insertAdjacentHTML("afterbegin", linkRow(EXAM_LINKS[tab]));
+  if(tab==="liens") body.innerHTML=linksHTML("🔗 Vrais sujets et documents");
+}
+
+function examFormat(body){
+  body.innerHTML = `<div class="card">
+   <p style="margin-top:0">L'examen a <b>4 parties</b>. Chaque partie est notée sur <b>25 points</b>. Total : <b>100 points</b>.</p>
+   <p class="ar">الامتحان فيه 4 أجزاء، كل جزء على 25 نقطة، المجموع 100 نقطة.</p>
+   <table>
+    <tr><th>Partie</th><th>Ce qu'on fait</th><th>Durée</th><th>Points</th></tr>
+    <tr><td>🎧 Compréhension orale</td><td>Écouter des documents courts (annonces, messages, dialogues) et répondre aux questions. On entend chaque document 2 fois.<div class="ar">الاستماع إلى تسجيلات قصيرة والإجابة. كل تسجيل يُسمع مرتين.</div></td><td>≈ 25 min</td><td>/25</td></tr>
+    <tr><td>📖 Compréhension écrite</td><td>Lire des documents de la vie quotidienne (affiches, messages, annonces) et répondre.<div class="ar">قراءة وثائق من الحياة اليومية والإجابة.</div></td><td>30 min</td><td>/25</td></tr>
+    <tr><td>✍️ Production écrite</td><td>Écrire 2 textes courts (60 mots minimum chacun) : raconter un événement + écrire un message (inviter, remercier, s'excuser…).<div class="ar">كتابة نصين (60 كلمة على الأقل لكل نص).</div></td><td>45 min</td><td>/25</td></tr>
+    <tr><td>🗣️ Production orale</td><td>3 parties avec l'examinateur : entretien, monologue, jeu de rôle.<div class="ar">3 أجزاء مع الممتحن: أسئلة شخصية، كلام فردي، لعب أدوار.</div></td><td>6–8 min<br>(+10 min de préparation)</td><td>/25</td></tr>
+   </table>
+  </div>
+  <div class="info">✅ <b>Pour réussir :</b> il faut <b>50 points sur 100</b> au total, et <b>au moins 5 sur 25</b> dans chaque partie.<div class="ar">للنجاح: 50 نقطة من 100 على الأقل، و5 من 25 على الأقل في كل جزء.</div></div>
+  <div class="tip">📅 <b>Inscription :</b> on s'inscrit dans un centre d'examen agréé (Alliance française, université, institut…). Les dates et les prix changent selon le centre : il faut s'inscrire plusieurs semaines avant. La liste des centres est sur le site de France Éducation international.<div class="ar">التسجيل يكون في مركز معتمد (الرابطة الفرنسية، الجامعة...). المواعيد والأثمنة تختلف حسب المركز، لذا يجب التسجيل قبل عدة أسابيع.</div></div>
+  <h2>Conseils le jour de l'examen <span class="ar">نصائح يوم الامتحان</span></h2>
+  <div class="card">
+   <div class="phrase"><span>🪪</span><div class="txt">Apporte ta pièce d'identité et ta convocation. <span class="ar">أحضري وثيقة الهوية والاستدعاء.</span></div></div>
+   <div class="phrase"><span>👂</span><div class="txt">À l'écoute, lis les questions <b>avant</b> d'écouter. <span class="ar">اقرئي الأسئلة قبل الاستماع.</span></div></div>
+   <div class="phrase"><span>✍️</span><div class="txt">À l'écrit, compte tes mots et relis : accords, accents, majuscules. <span class="ar">عدّي الكلمات وراجعي الأخطاء.</span></div></div>
+   <div class="phrase"><span>🗣️</span><div class="txt">À l'oral, si tu ne comprends pas, demande : « Pouvez-vous répéter, s'il vous plaît ? » ${sayBtn("Pouvez-vous répéter, s'il vous plaît ?")} <span class="ar">إذا لم تفهمي، اطلبي الإعادة. هذا مسموح!</span></div></div>
+   <div class="phrase"><span>😊</span><div class="txt">On peut faire des fautes et réussir ! L'important, c'est de se faire comprendre. <span class="ar">يمكن النجاح مع بعض الأخطاء، المهم أن يُفهم كلامك.</span></div></div>
+  </div>`;
+}
+
+function examCO(body){
+  body.innerHTML = `<div class="info">🎧 Comme à l'examen : lis les questions, écoute <b>2 fois</b>, puis réponds. Essaie de ne pas lire le texte avant !<div class="ar">كما في الامتحان: اقرئي الأسئلة، استمعي مرتين، ثم أجيبي. لا تقرئي النص قبل الإجابة!</div></div>
+  ${CO.map((c,k)=>`<div class="card"><span class="pill">${c.type}</span><h3 style="margin-top:6px">${k+1}. ${c.t}</h3>
+   <div class="flex"><button class="btn terra small" data-say="${esc(c.text)}">🔊 Écouter</button><button class="btn sec small" data-stop>⏹ Stop</button><button class="btn sec small" data-show="${k}">👁 Voir le texte</button></div>
+   <div class="textbox hidden" id="cotext-${k}">${c.text}</div>
+   <div class="quiz" data-co="${k}" style="margin-top:12px"></div></div>`).join("")}`;
+  body.insertAdjacentHTML('beforeend', linksHTML());
+  body.querySelectorAll("[data-co]").forEach(el=>mountQuiz(el, CO[+el.dataset.co].q, "co"+el.dataset.co));
+  body.querySelectorAll("[data-show]").forEach(b=>b.onclick=()=>document.getElementById("cotext-"+b.dataset.show).classList.toggle("hidden"));
+  body.querySelectorAll("[data-stop]").forEach(b=>b.onclick=stopSpeak);
+}
+
+function examCE(body){
+  body.innerHTML = `<div class="info">📖 Lis le document une première fois rapidement, puis lis les questions et cherche les réponses dans le texte.<div class="ar">اقرئي الوثيقة بسرعة أولا، ثم اقرئي الأسئلة وابحثي عن الأجوبة في النص.</div></div>
+  ${CE.map((c,k)=>`<div class="card"><h3 style="margin-top:0">${k+1}. ${c.t}</h3><div class="textbox">${c.text}</div><div class="quiz" data-ce="${k}"></div></div>`).join("")}`;
+  body.querySelectorAll("[data-ce]").forEach(el=>mountQuiz(el, CE[+el.dataset.ce].q, "ce"+el.dataset.ce));
+}
+
+function examPE(body){
+  body.innerHTML = `<div class="info">✍️ Écris ton texte, puis compare avec le modèle. À l'examen tu as <b>45 minutes pour les 2 textes</b>.<div class="ar">اكتبي نصك ثم قارنيه بالنموذج. في الامتحان لديك 45 دقيقة للنصين.</div>
+   <div class="flex" style="margin-top:8px"><button class="btn small" id="tStart">⏱ Lancer 45 min</button><span class="timer" id="tView"></span></div></div>
+  <div class="card"><h3 style="margin-top:0">✅ Liste de contrôle avant de finir</h3>
+   <div>☐ J'ai écrit au moins 60 mots. <span class="ar">كتبت 60 كلمة على الأقل.</span></div>
+   <div>☐ J'ai commencé par « Bonjour / Salut / Cher… » et fini par « Bises / À bientôt » + mon prénom. <span class="ar">بدأت بالتحية وختمت بالتوديع واسمي.</span></div>
+   <div>☐ J'ai répondu à <b>toutes</b> les questions du sujet. <span class="ar">أجبت عن كل ما يطلبه الموضوع.</span></div>
+   <div>☐ J'ai utilisé le passé composé (et l'imparfait pour décrire). <span class="ar">استعملت الماضي.</span></div>
+   <div>☐ J'ai utilisé des mots de liaison : d'abord, ensuite, parce que, mais, alors. <span class="ar">استعملت أدوات الربط.</span></div>
+  </div>
+  ${PE.map((p,k)=>`<div class="card"><h3 style="margin-top:0">${p.t}</h3><p>${p.sujet}</p><div class="ar">${p.ar}</div>
+   <textarea data-pe="${k}" placeholder="Écris ton texte ici…">${esc(store.get("pe"+k,""))}</textarea>
+   <div class="flex" style="justify-content:space-between;margin-top:6px"><span class="wc" id="wc-${k}"></span><button class="btn sec small" data-model="${k}">👁 Voir un modèle</button></div>
+   <div class="textbox hidden" id="model-${k}"><b>Exemple de réponse :</b><br>${p.model}</div></div>`).join("")}`;
+  body.querySelectorAll("[data-pe]").forEach(t=>{
+    const k=t.dataset.pe; const up=()=>{ const n=(t.value.trim().match(/[^\s'’]+/g)||[]).length; const w=document.getElementById("wc-"+k); w.textContent=`${n} mot${n>1?"s":""} / 60 minimum`; w.className="wc "+(n>=60?"ok":"ko"); store.set("pe"+k,t.value); };
+    t.oninput=up; up();
+  });
+  body.querySelectorAll("[data-model]").forEach(b=>b.onclick=()=>document.getElementById("model-"+b.dataset.model).classList.toggle("hidden"));
+  document.getElementById("tStart").onclick=startTimer;
+  renderTimer();
+}
+let timerEnd=null, timerH=null;
+function startTimer(){ timerEnd=Date.now()+45*60000; clearInterval(timerH); timerH=setInterval(renderTimer,1000); renderTimer(); }
+function renderTimer(){
+  const v=document.getElementById("tView"); if(!v||!timerEnd) return;
+  const s=Math.max(0,Math.round((timerEnd-Date.now())/1000));
+  v.textContent = s>0? `${Math.floor(s/60)}:${String(s%60).padStart(2,"0")}` : "Temps terminé ! ⏰";
+  if(s===0) clearInterval(timerH);
+}
+
+function examPO(body){
+  const block = (part)=>`<div class="card"><h3 style="margin-top:0">${part.t}</h3><div class="ar" style="margin-bottom:10px">${part.ar}</div>
+   ${part.qs.map(([q,a],k)=>`<div class="phrase">${sayBtn(q)}<div class="txt"><b>${q}</b>
+     <div><button class="btn sec small" style="margin-top:6px" data-ans>💬 Exemple de réponse</button></div>
+     <div class="textbox hidden">${a} ${sayBtn(a)}</div></div></div>`).join("")}</div>`;
+  body.innerHTML = `<div class="info">🗣️ Écoute la question, réponds <b>à voix haute</b>, puis regarde l'exemple. Fais ça tous les jours !<div class="ar">استمعي للسؤال، أجيبي بصوت عال، ثم انظري إلى المثال. افعلي ذلك كل يوم!</div></div>
+   ${block(PO.entretien)}${block(PO.monologue)}${block(PO.interaction)}
+   <div class="tip">💡 Phrases pour gagner du temps : « Alors… », « Euh, je pense que… », « Pour moi… », « Je ne connais pas le mot, mais… » ${sayBtn("Alors… Je pense que… Pour moi… Je ne connais pas le mot, mais…")}<div class="ar">جمل تساعدك على التفكير أثناء الكلام.</div></div>`;
+  body.querySelectorAll("[data-ans]").forEach(b=>b.onclick=()=>b.parentElement.nextElementSibling.classList.toggle("hidden"));
+}
+
+/* =========================================================
+   DESSINS (SVG)
+   ========================================================= */
+const ART = {
+ eiffel:`<svg viewBox="0 0 100 140"><path d="M50 5 L56 40 L62 40 L70 85 L80 85 L92 135 L72 135 Q50 100 28 135 L8 135 L20 85 L30 85 L38 40 L44 40 Z" fill="#8a6a4a"/><rect x="26" y="82" width="48" height="6" fill="#5a4330"/><rect x="36" y="38" width="28" height="5" fill="#5a4330"/><path d="M50 50 L44 80 M50 50 L56 80 M40 95 L60 120 M60 95 L40 120" stroke="#5a4330" stroke-width="2"/><circle cx="50" cy="5" r="4" fill="#c4572f"/></svg>`,
+ croissant:`<svg viewBox="0 0 120 80"><path d="M10 62 Q18 14 60 12 Q102 14 110 62 Q96 50 86 56 Q76 34 60 34 Q44 34 34 56 Q24 50 10 62Z" fill="#eab060" stroke="#b5762a" stroke-width="3"/><path d="M34 56 Q44 28 60 28 M86 56 Q76 28 60 28 M60 12 L60 34" stroke="#b5762a" stroke-width="3" fill="none"/></svg>`,
+ lantern:`<svg viewBox="0 0 80 140"><line x1="40" y1="0" x2="40" y2="14" stroke="#7a5c3e" stroke-width="3"/><path d="M28 14 h24 l6 14 h-36z" fill="#d9a321"/><path d="M22 28 h36 l10 50 l-10 34 h-36 l-10 -34z" fill="#0f6e6e"/><path d="M30 34 h20 l6 44 l-6 26 h-20 l-6 -26z" fill="#ffd56b"/><path d="M40 34 v70 M24 78 h32" stroke="#0f6e6e" stroke-width="3"/><circle cx="33" cy="56" r="3" fill="#c4572f"/><circle cx="47" cy="56" r="3" fill="#c4572f"/><circle cx="33" cy="92" r="3" fill="#c4572f"/><circle cx="47" cy="92" r="3" fill="#c4572f"/><path d="M26 112 h28 l-6 12 h-16z" fill="#d9a321"/><circle cx="40" cy="131" r="5" fill="#c4572f"/></svg>`,
+ tea:`<svg viewBox="0 0 90 120"><path d="M20 40 h50 l-6 70 h-38z" fill="#eef7f3" stroke="#0f6e6e" stroke-width="3"/><path d="M23 62 h44 l-4 46 h-36z" fill="#c98a2b" opacity=".85"/><path d="M28 70 l6 6 l6 -6 l6 6 l6 -6 l6 6 l6 -6" stroke="#d9a321" stroke-width="2" fill="none"/><path d="M45 42 q-12 -14 0 -30 q12 16 0 30" fill="#2e8b57"/><path d="M45 42 q14 -10 22 -24 q-18 2 -22 24" fill="#3aa36a"/><path d="M28 30 q5 -8 0 -16 M60 28 q5 -8 0 -16" stroke="#bbb" stroke-width="2" fill="none"/></svg>`,
+ book:`<svg viewBox="0 0 120 90"><path d="M60 18 Q35 6 8 12 V80 Q35 74 60 86 Z" fill="#fbe9e2" stroke="#c4572f" stroke-width="3"/><path d="M60 18 Q85 6 112 12 V80 Q85 74 60 86 Z" fill="#e3f1ef" stroke="#0f6e6e" stroke-width="3"/><path d="M18 28 h30 M18 40 h30 M18 52 h24 M72 28 h30 M72 40 h30 M72 52 h24" stroke="#aaa" stroke-width="2"/></svg>`,
+ heart:`<svg viewBox="0 0 100 90"><path d="M50 85 C10 55 0 30 18 14 C32 2 46 10 50 22 C54 10 68 2 82 14 C100 30 90 55 50 85Z" fill="#e0607e"/><circle cx="30" cy="28" r="6" fill="#fff" opacity=".5"/></svg>`,
+ sun:`<svg viewBox="0 0 100 100"><g stroke="#f0b429" stroke-width="6" stroke-linecap="round"><line x1="50" y1="4" x2="50" y2="18"/><line x1="50" y1="82" x2="50" y2="96"/><line x1="4" y1="50" x2="18" y2="50"/><line x1="82" y1="50" x2="96" y2="50"/><line x1="17" y1="17" x2="27" y2="27"/><line x1="73" y1="73" x2="83" y2="83"/><line x1="17" y1="83" x2="27" y2="73"/><line x1="73" y1="27" x2="83" y2="17"/></g><circle cx="50" cy="50" r="22" fill="#ffd34d"/><circle cx="42" cy="46" r="3" fill="#7a4b00"/><circle cx="58" cy="46" r="3" fill="#7a4b00"/><path d="M41 56 q9 8 18 0" stroke="#7a4b00" stroke-width="3" fill="none"/></svg>`,
+ pencil:`<svg viewBox="0 0 120 40"><rect x="12" y="10" width="78" height="20" fill="#ffd34d"/><rect x="12" y="10" width="78" height="6" fill="#ffe27a"/><rect x="2" y="10" width="14" height="20" rx="3" fill="#e0607e"/><path d="M90 10 L115 20 L90 30Z" fill="#f2d2a9"/><path d="M106 16 L115 20 L106 24Z" fill="#333"/></svg>`,
+ bubble:`<svg viewBox="0 0 110 90"><path d="M15 10 h80 a10 10 0 0 1 10 10 v40 a10 10 0 0 1 -10 10 h-50 l-20 16 v-16 h-10 a10 10 0 0 1 -10 -10 v-40 a10 10 0 0 1 10 -10z" fill="#ebe6fb" stroke="#6a4fc4" stroke-width="3"/><text x="55" y="47" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="19" fill="#6a4fc4">Bonjour !</text></svg>`,
+ house:`<svg viewBox="0 0 100 100"><path d="M8 50 L50 12 L92 50" fill="#c4572f"/><rect x="20" y="46" width="60" height="46" fill="#fdf2d6" stroke="#a77a0c" stroke-width="3"/><rect x="42" y="64" width="16" height="28" rx="8" fill="#0f6e6e"/><rect x="26" y="56" width="12" height="12" fill="#e2f0fb" stroke="#2a6fa8" stroke-width="2"/><rect x="62" y="56" width="12" height="12" fill="#e2f0fb" stroke="#2a6fa8" stroke-width="2"/></svg>`,
+ star:`<svg viewBox="0 0 100 100"><polygon fill="#d9a321" points="50,4 61,30 89,22 74,47 96,66 67,69 64,97 50,74 36,97 33,69 4,66 26,47 11,22 39,30"/><circle cx="50" cy="50" r="14" fill="#0f6e6e"/><circle cx="50" cy="50" r="6" fill="#fff"/></svg>`,
+ game:`<svg viewBox="0 0 120 80"><rect x="6" y="14" width="108" height="56" rx="28" fill="#6a4fc4"/><rect x="26" y="36" width="24" height="8" rx="2" fill="#fff"/><rect x="34" y="28" width="8" height="24" rx="2" fill="#fff"/><circle cx="84" cy="32" r="6" fill="#ffd34d"/><circle cx="96" cy="44" r="6" fill="#e0607e"/><circle cx="72" cy="44" r="6" fill="#3aa36a"/><circle cx="84" cy="56" r="6" fill="#5fb3f0"/></svg>`
+};
+function face(bg, hair, type, opts={}){
+  const hairs = {
+    long:`<path d="M20 58 Q18 16 50 14 Q82 16 80 58 L82 90 L18 90Z" fill="${hair}"/>`,
+    short:`<path d="M25 48 Q26 20 50 20 Q74 20 75 48 Q66 33 50 33 Q34 33 25 48Z" fill="${hair}"/>`,
+    spiky:`<path d="M27 46 L30 26 L39 34 L45 20 L52 32 L60 21 L64 34 L73 27 L73 46 Q50 33 27 46Z" fill="${hair}"/>`,
+    curly:`<g fill="${hair}"><circle cx="32" cy="36" r="10"/><circle cx="44" cy="28" r="11"/><circle cx="58" cy="28" r="11"/><circle cx="69" cy="37" r="10"/></g>`
+  };
+  return `<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="${bg}"/>${type==="long"?hairs.long:""}<circle cx="50" cy="54" r="25" fill="#e8b98f"/>${type!=="long"?hairs[type]:`<path d="M27 50 Q30 26 50 26 Q70 26 73 50 Q62 36 50 38 Q38 36 27 50Z" fill="${hair}"/>`}
+  <circle cx="41" cy="54" r="3.2" fill="#2b2b2b"/><circle cx="59" cy="54" r="3.2" fill="#2b2b2b"/>
+  <circle cx="35" cy="63" r="4" fill="#f19a8f" opacity=".6"/><circle cx="65" cy="63" r="4" fill="#f19a8f" opacity=".6"/>
+  <path d="M42 65 q8 ${opts.big?10:7} 16 0" stroke="#8a3b2b" stroke-width="3" fill="${opts.big?"#fff":"none"}" stroke-linecap="round"/>
+  ${opts.glasses?`<circle cx="41" cy="54" r="7" fill="none" stroke="#333" stroke-width="2"/><circle cx="59" cy="54" r="7" fill="none" stroke="#333" stroke-width="2"/><line x1="48" y1="54" x2="52" y2="54" stroke="#333" stroke-width="2"/>`:""}
+  ${opts.flower?`<g transform="translate(70 30)"><circle r="5" fill="#e0607e"/><circle cx="6" r="5" fill="#e0607e"/><circle cx="3" cy="5" r="5" fill="#e0607e"/><circle cx="3" cy="2" r="3" fill="#ffd34d"/></g>`:""}
+  </svg>`;
+}
+const FAMILY = [
+  {n:"Insaf", ar:"إنصاف", svg:()=>face("#fbe3ee","#3b2416","long",{flower:true})},
+  {n:"Nadir", ar:"نادر", svg:()=>face("#e2f0fb","#2b1b10","short",{glasses:true})},
+  {n:"Amir", ar:"أمير", svg:()=>face("#fdf2d6","#3b2416","short",{big:true})},
+  {n:"Ilyas", ar:"إلياس", svg:()=>face("#e3f1ef","#4a2c18","spiky",{big:true})},
+  {n:"Nassim", ar:"نسيم", svg:()=>face("#ebe6fb","#2b1b10","curly",{big:true})}
+];
+function familyHTML(){ return `<div class="family">${FAMILY.map(f=>`<div>${f.svg()}${f.n}<div class="ar">${f.ar}</div></div>`).join("")}</div>`; }
+function secHead(col, art, title, ar){ return `<div class="sechead ${col}">${ART[art]}<div><h1>${title}</h1><div class="ar" style="font-size:1.1rem">${ar}</div></div></div>`; }
+const KIDART = [
+ // ballon rouge : Amir
+ ()=>`<svg viewBox="0 0 120 170"><path d="M60 112 q-8 18 4 30 q10 12 -2 26" stroke="#8a6d4b" stroke-width="2" fill="none"/>
+  <ellipse cx="60" cy="56" rx="46" ry="54" fill="#e2553f"/><ellipse cx="42" cy="34" rx="10" ry="16" fill="#fff" opacity=".35" transform="rotate(-20 42 34)"/>
+  <path d="M52 108 h16 l-8 8z" fill="#c23f2b"/>
+  <text x="60" y="66" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="26" fill="#fff">Amir</text></svg>`,
+ // cerf-volant bleu : Ilyas
+ ()=>`<svg viewBox="0 0 120 170"><path d="M60 4 L112 62 L60 124 L8 62 Z" fill="#2a6fa8"/><path d="M60 4 L60 124 M8 62 L112 62" stroke="#fff" stroke-width="2" opacity=".5"/>
+  <path d="M60 124 q-14 12 0 22 q14 10 0 22" stroke="#8a6d4b" stroke-width="2" fill="none"/>
+  <path d="M52 140 l8 4 l-8 4z M60 156 l8 4 l-8 4z" fill="#ffd34d"/>
+  <rect x="14" y="48" width="92" height="30" rx="8" fill="#fff"/>
+  <text x="60" y="71" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="24" fill="#2a6fa8">Ilyas</text></svg>`,
+ // étoile jaune : Nassim
+ ()=>`<svg viewBox="0 0 120 120"><path d="M60 4 L75 42 L116 44 L84 70 L95 112 L60 88 L25 112 L36 70 L4 44 L45 42 Z" fill="#f2b827" stroke="#d9971a" stroke-width="3" stroke-linejoin="round"/>
+  <text x="60" y="74" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="18" fill="#7a3e10">Nassim</text></svg>`
+];
+function fillDeco(){
+  const L=document.getElementById("decoL"), R=document.getElementById("decoR"); if(!L||!R) return;
+  L.innerHTML = KIDART.map(k=>k()).join("") + ART.heart;
+  R.innerHTML = ART.lantern + ART.tea + ART.sun + ART.star;
+}
+
+/* =========================================================
+   RÉVISION A1
+   ========================================================= */
+const A1 = [
+ {id:"salut", col:"c1", icon:"👋", t:"Saluer et être poli", ar:"التحية والأدب",
+  items:[["Bonjour","صباح الخير / مرحبا"],["Bonsoir","مساء الخير"],["Salut","أهلا (بين الأصدقاء)"],["Au revoir","وداعا"],["À bientôt","إلى اللقاء قريبا"],["Merci beaucoup","شكرا جزيلا"],["De rien","لا شكر على واجب"],["S'il vous plaît","من فضلك (للاحترام)"],["S'il te plaît","من فضلك (للأصدقاء)"],["Pardon / Excusez-moi","عفوا / المعذرة"],["Comment ça va ?","كيف حالك؟"],["Ça va bien, merci.","أنا بخير، شكرا."]],
+  note:"<b>tu</b> = avec la famille, les amis, les enfants. <b>vous</b> = avec les adultes qu'on ne connaît pas, au travail, à l'examen. <span class='ar'>tu للعائلة والأصدقاء، vous للغرباء وفي الامتحان.</span>",
+  q:[{q:"Le soir, on dit…",o:["Bonsoir","Bonjour","Bonne nuit"],a:0},{q:"Au médecin, on dit…",o:["S'il vous plaît","S'il te plaît","Salut"],a:0},{q:"On répond à « Merci » :",o:["De rien","Pardon","Au revoir"],a:0}]},
+ {id:"nombres", col:"c3", icon:"🔢", t:"Les nombres", ar:"الأعداد",
+  items:[["0 zéro","صفر"],["1 un","واحد"],["2 deux","اثنان"],["3 trois","ثلاثة"],["4 quatre","أربعة"],["5 cinq","خمسة"],["6 six","ستة"],["7 sept","سبعة"],["8 huit","ثمانية"],["9 neuf","تسعة"],["10 dix","عشرة"],["11 onze","11"],["12 douze","12"],["13 treize","13"],["14 quatorze","14"],["15 quinze","15"],["16 seize","16"],["17 dix-sept","17"],["20 vingt","20"],["21 vingt et un","21"],["30 trente","30"],["40 quarante","40"],["50 cinquante","50"],["60 soixante","60"],["70 soixante-dix","70 = 60 + 10"],["80 quatre-vingts","80 = 4 × 20"],["90 quatre-vingt-dix","90 = 4 × 20 + 10"],["100 cent","100"]],
+  note:"Attention : 70 = « soixante-dix » (60 + 10), 80 = « quatre-vingts » (4 × 20), 90 = « quatre-vingt-dix ». <span class='ar'>انتبهي: 70 و80 و90 تُحسب بطريقة خاصة في الفرنسية.</span>",
+  q:[{q:"75 se dit…",o:["soixante-quinze","septante-cinq","soixante-cinq"],a:0},{q:"« quatre-vingt-douze » =",o:["92","82","72"],a:0},{q:"« trente-huit » =",o:["38","28","48"],a:0}]},
+ {id:"jours", col:"c5", icon:"📅", t:"Les jours et les mois", ar:"الأيام والشهور",
+  items:[["lundi","الإثنين"],["mardi","الثلاثاء"],["mercredi","الأربعاء"],["jeudi","الخميس"],["vendredi","الجمعة"],["samedi","السبت"],["dimanche","الأحد"],["janvier","يناير"],["février","فبراير"],["mars","مارس"],["avril","أبريل"],["mai","ماي"],["juin","يونيو"],["juillet","يوليوز"],["août","غشت"],["septembre","شتنبر"],["octobre","أكتوبر"],["novembre","نونبر"],["décembre","دجنبر"]],
+  note:"On dit « <b>le</b> lundi » (chaque lundi) et « <b>en</b> mars ». Pas de majuscule ! <span class='ar'>الأيام والشهور تُكتب بحرف صغير.</span>",
+  q:[{q:"Le jour après mercredi, c'est…",o:["jeudi","mardi","vendredi"],a:0},{q:"Mon anniversaire est ___ mai.",o:["en","au","à"],a:0},{q:"Le dernier mois de l'année :",o:["décembre","novembre","janvier"],a:0}]},
+ {id:"heure", col:"c2", icon:"🕒", t:"L'heure", ar:"الساعة",
+  items:[["Quelle heure est-il ?","كم الساعة؟"],["Il est huit heures.","الساعة الثامنة."],["Il est huit heures et quart.","الثامنة والربع."],["Il est huit heures et demie.","الثامنة والنصف."],["Il est neuf heures moins le quart.","التاسعة إلا ربع."],["Il est midi.","الثانية عشرة زوالا."],["Il est minuit.","منتصف الليل."],["Il est quatorze heures.","الثانية بعد الزوال."]],
+  note:"À la gare ou à la radio, on utilise 24 heures : 14 h = deux heures de l'après-midi. <span class='ar'>في المحطة والراديو نستعمل نظام 24 ساعة.</span>",
+  q:[{q:"8 h 30 = huit heures…",o:["et demie","et quart","moins le quart"],a:0},{q:"12 h (le jour) =",o:["midi","minuit","douze heures du soir"],a:0},{q:"8 h 45 =",o:["neuf heures moins le quart","huit heures et quart","huit heures et demie"],a:0}]},
+ {id:"couleurs", col:"c6", icon:"🎨", t:"Les couleurs", ar:"الألوان",
+  items:[["rouge","أحمر"],["bleu / bleue","أزرق"],["vert / verte","أخضر"],["jaune","أصفر"],["noir / noire","أسود"],["blanc / blanche","أبيض"],["gris / grise","رمادي"],["rose","وردي"],["orange","برتقالي"],["marron","بني"],["violet / violette","بنفسجي"]],
+  note:"La couleur se met <b>après</b> le nom et s'accorde : une robe vert<b>e</b>, des chaussures noir<b>es</b>. <span class='ar'>اللون يأتي بعد الاسم ويتطابق معه.</span>",
+  q:[{q:"une voiture ___",o:["blanche","blanc","blancs"],a:0},{q:"Le ciel est ___",o:["bleu","rouge","marron"],a:0},{q:"des pantalons ___",o:["noirs","noire","noir"],a:0}]},
+ {id:"articles", col:"c4", icon:"📝", t:"Les articles", ar:"أدوات التعريف والتنكير",
+  items:[["le livre (masculin)","الكتاب (مذكر)"],["la table (féminin)","الطاولة (مؤنث)"],["l'école (voyelle)","المدرسة"],["les enfants (pluriel)","الأطفال"],["un garçon","ولد"],["une fille","بنت"],["des amis","أصدقاء"]],
+  note:"Le genre n'est pas toujours le même qu'en arabe : <b>la</b> lune (القمر مذكر), <b>le</b> soleil (الشمس مؤنثة). Apprends chaque mot avec son article ! <span class='ar'>جنس الكلمة يختلف أحيانا عن العربية، احفظي الكلمة مع أداتها.</span>",
+  q:[{q:"___ école",o:["l'","le","la"],a:0},{q:"J'ai ___ fils et une fille.",o:["un","une","des"],a:0},{q:"___ enfants jouent.",o:["Les","Le","La"],a:0}]},
+ {id:"possessifs", col:"c1", icon:"👨‍👩‍👦", t:"Mon, ma, mes", ar:"الضمائر الملكية",
+  items:[["mon fils / ma fille / mes enfants","ابني / ابنتي / أطفالي"],["ton frère / ta sœur / tes parents","أخوك / أختك / والداك"],["son mari / sa maison / ses clés","زوجها / بيتها / مفاتيحها"],["notre famille / nos enfants","عائلتنا / أطفالنا"],["votre nom / vos papiers","اسمكم / وثائقكم"],["leur voiture / leurs enfants","سيارتهم / أطفالهم"]],
+  note:"Le possessif s'accorde avec l'<b>objet</b>, pas avec la personne : Insaf parle de <b>son</b> mari (mari = masculin). Devant une voyelle : <b>mon</b> amie. <span class='ar'>الضمير يتبع الشيء المملوك وليس المالك.</span>",
+  q:[{q:"Amir, Ilyas et Nassim sont ___ enfants.",o:["mes","mon","ma"],a:0},{q:"Insaf cherche ___ clés.",o:["ses","sa","son"],a:0},{q:"C'est ___ amie Sophie.",o:["mon","ma","mes"],a:0}]},
+ {id:"verbes-er", col:"c3", icon:"🗣️", t:"Les verbes en -ER (présent)", ar:"أفعال المجموعة الأولى في المضارع",
+  items:[["je parle","أتكلم"],["tu parles","تتكلم"],["il / elle parle","يتكلم / تتكلم"],["nous parlons","نتكلم"],["vous parlez","تتكلمون"],["ils / elles parlent","يتكلمون"]],
+  note:"Même chose pour : habiter, travailler, manger, aimer, regarder, écouter… Attention : « parle, parles, parlent » se prononcent pareil ! <span class='ar'>parle و parles و parlent تُنطق بنفس الطريقة.</span>",
+  q:[{q:"Nous ___ à Lyon. (habiter)",o:["habitons","habitez","habitent"],a:0},{q:"Les garçons ___ la télé. (regarder)",o:["regardent","regardons","regardes"],a:0},{q:"Tu ___ arabe ? (parler)",o:["parles","parle","parlez"],a:0}]},
+ {id:"questions", col:"c5", icon:"❓", t:"Poser des questions", ar:"طرح الأسئلة",
+  items:[["Qui ?","من؟"],["Quoi ? / Qu'est-ce que… ?","ماذا؟"],["Où ?","أين؟"],["Quand ?","متى؟"],["Comment ?","كيف؟"],["Combien ?","كم؟"],["Pourquoi ? — Parce que…","لماذا؟ — لأن..."],["Quel / Quelle ?","أي؟"]],
+  note:"3 façons de poser une question : « Tu viens ? » / « Est-ce que tu viens ? » / « Viens-tu ? ». La 2e est la plus simple pour l'examen. <span class='ar'>أسهل طريقة: Est-ce que + الجملة.</span>",
+  q:[{q:"___ habitez-vous ? — À Lyon.",o:["Où","Quand","Qui"],a:0},{q:"___ coûte le pain ? — 1 euro.",o:["Combien","Comment","Pourquoi"],a:0},{q:"___ tu apprends le français ? — Parce que j'habite en France.",o:["Pourquoi","Où","Quand"],a:0}]}
+];
+
+function viewA1(){
+  app.innerHTML = secHead("c3","book","Révision A1","مراجعة المستوى A1") + `
+  <p>Avant le A2, on vérifie que les bases du A1 sont bien solides. Écoute, répète, puis fais les petits tests. <span class="ar">قبل A2 نتأكد أن أساسيات A1 جيدة. استمعي، كرري، ثم أجيبي.</span></p>
+  <div class="grid">${A1.map(s=>`<a class="tile col ${s.col}" href="#revision-${s.id}"><div class="ico">${s.icon}</div><div class="t">${s.t}</div><div class="ar">${s.ar}</div>${store.get("quiz_a1"+s.id,null)!==null?`<div class="n">Score : ${store.get("quiz_a1"+s.id,0)}/3</div>`:""}</a>`).join("")}
+  <a class="tile col c2" href="#revision-nombres-jeu"><div class="ico">🎧</div><div class="t">Jeu : écoute le nombre</div><div class="ar">لعبة: استمعي واكتبي العدد</div></a>
+  <a class="tile col c4" href="#revision-test"><div class="ico">🏆</div><div class="t">Grand test A1</div><div class="ar">الاختبار الكبير A1</div></a></div>`;
+}
+function viewA1Section(id){
+  if(id==="test") return viewA1Test();
+  if(id==="nombres-jeu") return viewNumberGame();
+  const s=A1.find(x=>x.id===id); if(!s) return viewA1();
+  app.innerHTML = `<a class="back" href="#revision">← Révision A1</a>
+  <div class="sechead ${s.col}"><div style="font-size:3rem">${s.icon}</div><div><h1>${s.t}</h1><div class="ar" style="font-size:1.1rem">${s.ar}</div></div></div>
+  <div class="vocab">${s.items.map(([fr,ar])=>`<div class="vrow">${sayBtn(fr.replace(/^\d+\s/,""))}<div class="txt"><span class="fr">${fr}</span><span class="ar">${ar}</span></div></div>`).join("")}</div>
+  <div class="tip">💡 ${s.note}</div>
+  <h2>Petit test</h2><div class="card quiz" id="quiz"></div>
+  <div class="flex" style="justify-content:center">${(()=>{const k=A1.indexOf(s);return (k>0?`<a class="btn sec" href="#revision-${A1[k-1].id}">← Précédent</a>`:"")+(k<A1.length-1?`<a class="btn" href="#revision-${A1[k+1].id}">Suivant →</a>`:`<a class="btn terra" href="#revision-test">Grand test A1 →</a>`);})()}</div>`;
+  mountQuiz(document.getElementById("quiz"), s.q, "a1"+s.id);
+}
+function viewA1Test(){
+  const all = shuffle(A1.flatMap(s=>s.q)).slice(0,15);
+  app.innerHTML = `<a class="back" href="#revision">← Révision A1</a>${secHead("c4","star","Grand test A1","الاختبار الكبير")}
+  <p>15 questions au hasard sur tout le A1. Si tu as 12 ou plus, tu es prête pour le A2 ! <span class="ar">15 سؤالا. إذا حصلت على 12 أو أكثر فأنت مستعدة للمستوى A2!</span></p><div class="card quiz" id="quiz"></div>`;
+  mountQuiz(document.getElementById("quiz"), all, "a1test");
+}
+function viewNumberGame(){
+  app.innerHTML = `<a class="back" href="#revision">← Révision A1</a>${secHead("c2","sun","Écoute le nombre","استمعي واكتبي العدد")}
+  <div class="card" style="text-align:center"><p>Appuie sur 🔊, écoute le nombre et écris-le en chiffres.</p><p class="ar">اضغطي على 🔊 واكتبي العدد بالأرقام.</p>
+  <button class="btn terra" id="nPlay">🔊 Écouter</button>
+  <div style="margin:14px 0"><input class="inp" id="nIn" inputmode="numeric" placeholder="ex : 75" style="max-width:160px;text-align:center;font-size:1.3rem"></div>
+  <button class="btn" id="nOk">Vérifier</button>
+  <div class="feedback" id="nFb"></div><div class="score" id="nSc"></div></div>`;
+  let n, ok=0, tot=0;
+  const nouveau=()=>{ n=Math.floor(Math.random()*101); if(Math.random()<.5) n=60+Math.floor(Math.random()*40); document.getElementById("nIn").value=""; };
+  nouveau();
+  document.getElementById("nPlay").onclick=()=>speak(String(n));
+  const check=()=>{ const v=parseInt(document.getElementById("nIn").value); if(isNaN(v)) return; tot++; const fb=document.getElementById("nFb");
+    if(v===n){ok++; fb.innerHTML="✅ Bravo ! <span class='ar'>أحسنت!</span>";} else fb.innerHTML=`❌ C'était <b>${n}</b>.`;
+    document.getElementById("nSc").textContent=`${ok} / ${tot}`; nouveau(); setTimeout(()=>speak(String(n)),900); };
+  document.getElementById("nOk").onclick=check;
+  document.getElementById("nIn").onkeydown=e=>{if(e.key==="Enter")check();};
+}
+
+/* =========================================================
+   JEUX INTERACTIFS A2
+   ========================================================= */
+const FILL = [
+ {s:"Hier, nous ___ au parc. (aller)",a:["sommes allés","sommes allées"],h:"passé composé avec être"},
+ {s:"Ce matin, Insaf ___ le bus. (prendre)",a:["a pris"],h:"passé composé"},
+ {s:"Quand j'étais petite, j'___ à Casablanca. (habiter)",a:["habitais"],h:"imparfait"},
+ {s:"Demain, il ___ pleuvoir. (aller)",a:["va"],h:"futur proche"},
+ {s:"Amir ___ tous les gâteaux ! (manger)",a:["a mangé"],h:"passé composé"},
+ {s:"Mardi soir, Insaf ___ sa série turque. (regarder)",a:["regarde"],h:"présent"},
+ {s:"Hier, Derin ___ un café salé à Mehmet. (préparer)",a:["a préparé"],h:"passé composé"},
+ {s:"Ce soir, je ___ regarder « Café salé ». (aller)",a:["vais"],h:"futur proche"},
+ {s:"Les garçons ___ en retard. (arriver)",a:["sont arrivés"],h:"passé composé avec être"},
+ {s:"Il ___ beau quand nous sommes partis. (faire)",a:["faisait"],h:"imparfait"},
+ {s:"Ce soir, nous ___ dîner chez des amis.",a:["allons"],h:"futur proche"},
+ {s:"Je bois ___ thé à la menthe.",a:["du"],h:"partitif"},
+ {s:"Il n'y a pas ___ lait dans le frigo.",a:["de"],h:"négation"},
+ {s:"J'habite ___ France, mais je suis née ___ Maroc.",a:["en au","en / au","en, au"],h:"pays (2 mots)"},
+ {s:"Le train est ___ rapide que le bus.",a:["plus"],h:"comparatif"},
+ {s:"Tu vois le bus ? — Oui, je ___ vois.",a:["le"],h:"pronom COD"},
+ {s:"Nassim s'est ___ à 7 heures. (lever)",a:["levé"],h:"verbe pronominal"},
+ {s:"Insaf s'est ___ au parc. (promener)",a:["promenée"],h:"accord avec être"},
+ {s:"J'ai mal ___ tête.",a:["à la"],h:"avoir mal à…"},
+ {s:"Je n'ai ___ compris. (0 chose)",a:["rien"],h:"négation"},
+ {s:"Nous ___ fatigués hier soir. (être, imparfait)",a:["étions"],h:"imparfait"},
+ {s:"Vous ___ venir samedi ? (pouvoir)",a:["pouvez"],h:"présent"},
+ {s:"Mes enfants ___ au foot le mercredi. (jouer)",a:["jouent"],h:"présent"}
+];
+const ORDER = [
+ "Je suis allée au marché samedi matin.",
+ "Nous avons trois garçons très gentils.",
+ "Le mardi soir, je regarde ma série préférée.",
+ "Il faisait froid et il neigeait.",
+ "Demain je vais passer un examen.",
+ "Est-ce que tu es libre ce soir ?",
+ "Je voudrais un kilo de tomates.",
+ "Le bus passe à huit heures et demie.",
+ "Je n'ai pas compris la question.",
+ "Mon mari travaille du lundi au vendredi.",
+ "Les garçons ont mangé tous les gâteaux.",
+ "La poste est en face de la pharmacie.",
+ "Au Maroc il fait plus chaud qu'en France.",
+ "Pouvez-vous répéter s'il vous plaît ?",
+ "J'apprends le français depuis un an."
+];
+const DICTEE = [
+ "Bonjour, je m'appelle Insaf.","J'ai trois garçons.","Il fait beau aujourd'hui.","Je vais au marché.","Nous habitons à Lyon.","Où est la gare ?","J'ai mal à la tête.","Le train part à dix heures.","Je voudrais un café.","Elle est partie au Maroc.","Les enfants sont à l'école.","C'est combien ?","Ma série préférée est turque.","Le café est trop salé !"
+];
+const MATCH_QA = [
+ [["Quelle est ta série préférée ?","Café salé, une série turque."],["Elle passe quel jour ?","Le mardi soir."],["C'est quel genre de série ?","Une comédie familiale."],["Qui sont les amoureux ?","Derin et Mehmet."],["Pourquoi le café est salé ?","C'est une tradition turque."]],
+ [["Comment tu t'appelles ?","Je m'appelle Insaf."],["Tu as quel âge ?","J'ai trente ans."],["Tu habites où ?","À Lyon."],["Tu as des enfants ?","Oui, trois garçons."],["Tu viens d'où ?","Du Maroc."]],
+ [["Ça coûte combien ?","Cinq euros."],["Quelle heure est-il ?","Il est midi."],["Quel temps fait-il ?","Il pleut."],["Tu es libre samedi ?","Désolée, je travaille."],["Où est la poste ?","À gauche, après le feu."]],
+ [["Merci beaucoup !","De rien."],["Qu'est-ce qui ne va pas ?","J'ai mal au ventre."],["Vous avez réservé ?","Oui, au nom d'Ali."],["Tu as passé un bon week-end ?","Oui, super !"],["On se retrouve à quelle heure ?","À 15 heures."]]
+];
+const CONJ = [
+ ["partir","elle","passé composé","est partie"],["manger","nous","passé composé","avons mangé"],["faire","ils","passé composé","ont fait"],["venir","je (Insaf)","passé composé","suis venue"],["voir","tu","passé composé","as vu"],["prendre","vous","passé composé","avez pris"],
+ ["être","je","imparfait","étais"],["avoir","nous","imparfait","avions"],["faire","il","imparfait","faisait"],["habiter","ils","imparfait","habitaient"],["aller","tu","imparfait","allais"],
+ ["partir","je","futur proche","vais partir"],["manger","nous","futur proche","allons manger"],["pleuvoir","il","futur proche","va pleuvoir"],["visiter","vous","futur proche","allez visiter"],
+ ["aller","nous","présent","allons"],["faire","vous","présent","faites"],["prendre","ils","présent","prennent"],["vouloir","je","présent","veux"],["pouvoir","tu","présent","peux"]
+];
+const GAMES = [
+ {id:"ordre", col:"c1", icon:"🧩", t:"Remets les mots dans l'ordre", ar:"رتبي الكلمات"},
+ {id:"trous", col:"c2", icon:"✏️", t:"Complète la phrase", ar:"أكملي الجملة"},
+ {id:"conjugue", col:"c3", icon:"🔁", t:"Conjugue le verbe", ar:"صرّفي الفعل"},
+ {id:"dictee", col:"c4", icon:"🎧", t:"La dictée", ar:"الإملاء"},
+ {id:"associe", col:"c5", icon:"🔗", t:"Associe question et réponse", ar:"اربطي السؤال بالجواب"},
+ {id:"mots", col:"c6", icon:"🔤", t:"Associe français et arabe", ar:"اربطي الفرنسية بالعربية"},
+ {id:"cartes", col:"c1", icon:"🃏", t:"Cartes mémoire", ar:"بطاقات الحفظ"}
+];
+function norm(s){ return s.toLowerCase().replace(/[’`]/g,"'").replace(/[.,!?;:«»"]/g," ").replace(/\s+/g," ").trim(); }
+function noAcc(s){ return s.normalize("NFD").replace(/[̀-ͯ]/g,""); }
+function stars(ok,tot){ const p=ok/tot; return p===1?"⭐⭐⭐":p>=.7?"⭐⭐":p>=.4?"⭐":"💪"; }
+function endScreen(el, ok, tot, key, again){
+  store.set("game_"+key, Math.max(store.get("game_"+key,0), ok));
+  el.innerHTML = `<div class="stars">${stars(ok,tot)}</div><div class="score">${ok} / ${tot}</div><p style="text-align:center">${ok===tot?"Parfait ! Bravo Insaf ! 🎉":ok>=tot*.7?"Très bien ! 👏":"Continue, tu progresses ! 💪"}</p><div style="text-align:center"><button class="btn" id="again">Rejouer</button> <a class="btn sec" href="#jeux">Autres jeux</a></div>`;
+  document.getElementById("again").onclick=again;
+}
+function viewGames(){
+  app.innerHTML = secHead("c4","game","Jeux A2","ألعاب وتمارين A2") + `
+  <p>Des jeux pour s'entraîner en s'amusant. Les questions changent à chaque partie ! <span class="ar">ألعاب للتدرب بمتعة. الأسئلة تتغير في كل مرة!</span></p>
+  <div class="grid">${GAMES.map(g=>`<a class="tile col ${g.col}" href="#jeux-${g.id}"><div class="ico">${g.icon}</div><div class="t">${g.t}</div><div class="ar">${g.ar}</div>${store.get("game_"+g.id,null)!==null?`<div class="n">Record : ${store.get("game_"+g.id,0)}</div>`:""}</a>`).join("")}</div>`;
+}
+function viewGame(id){
+  const g=GAMES.find(x=>x.id===id); if(!g) return viewGames();
+  app.innerHTML = `<a class="back" href="#jeux">← Tous les jeux</a><div class="sechead ${g.col}"><div style="font-size:3rem">${g.icon}</div><div><h1>${g.t}</h1><div class="ar" style="font-size:1.1rem">${g.ar}</div></div></div><div class="card" id="game"></div>`;
+  const el=document.getElementById("game");
+  ({ordre:gOrder,trous:gFill,conjugue:gConj,dictee:gDictee,associe:gMatchQA,mots:gMatchWords,cartes:gCards})[id](el);
+}
+function gOrder(el){
+  const items=shuffle(ORDER).slice(0,6); let i=0, ok=0;
+  const play=()=>{
+    if(i>=items.length) return endScreen(el,ok,items.length,"ordre",()=>gOrder(el));
+    const target=items[i]; const words=target.split(" "); const pool=shuffle(words.map((w,k)=>({w,k}))); let built=[];
+    el.innerHTML=`<div class="qhead"><span>Phrase ${i+1} / ${items.length}</span><span>Score : ${ok}</span></div>
+     <p>Touche les mots dans le bon ordre. <span class="ar">اضغطي على الكلمات بالترتيب الصحيح.</span></p>
+     <div class="answerline" id="line"></div><div class="gameopts" id="pool"></div>
+     <div class="flex"><button class="btn sec small" id="undo">↩ Effacer</button><button class="btn" id="chk">Vérifier</button></div><div class="feedback" id="fb"></div>`;
+    const draw=()=>{
+      document.getElementById("line").innerHTML=built.map(b=>`<span class="chip sel">${b.w}</span>`).join("");
+      document.getElementById("pool").innerHTML=pool.map((p,k)=>`<button class="chip ${built.includes(p)?"used":""}" data-k="${k}" ${built.includes(p)?"disabled":""}>${p.w}</button>`).join("");
+      document.querySelectorAll("#pool [data-k]").forEach(b=>b.onclick=()=>{built.push(pool[+b.dataset.k]);draw();});
+    };
+    draw();
+    document.getElementById("undo").onclick=()=>{built.pop();draw();};
+    document.getElementById("chk").onclick=()=>{
+      const good = built.map(b=>b.w).join(" ")===target;
+      if(good) ok++;
+      try{ trackAnswer(themeOf("ordre"), target, target, built.map(b=>b.w).join(" "), good); }catch(e){}
+      document.getElementById("fb").innerHTML=(good?"✅ Bravo ! ":"❌ La bonne phrase : ")+`<b>${target}</b> ${sayBtn(target)}<div style="margin-top:8px"><button class="btn small" id="nx">Suivant →</button></div>`;
+      document.getElementById("chk").disabled=true; document.getElementById("nx").onclick=()=>{i++;play();};
+      speak(target);
+    };
+  };
+  play();
+}
+function typeGame(el, items, key, render){
+  let i=0, ok=0;
+  const play=()=>{
+    if(i>=items.length) return endScreen(el,ok,items.length,key,()=>typeGame(el,shuffle(items),key,render));
+    const it=render(items[i]);
+    el.innerHTML=`<div class="qhead"><span>${i+1} / ${items.length}</span><span>Score : ${ok}</span></div>${it.html}
+     <div style="margin:12px 0"><input class="inp" id="in" autocomplete="off" autocapitalize="off" placeholder="Écris ta réponse…"></div>
+     <div class="flex"><button class="btn" id="chk">Vérifier</button>${it.extra||""}</div><div class="feedback" id="fb"></div>`;
+    if(it.after) it.after();
+    const inp=document.getElementById("in"); inp.focus();
+    const check=()=>{
+      const v=norm(inp.value); if(!v) return;
+      const answers=it.answers.map(norm);
+      let res = answers.includes(v) ? "ok" : answers.map(noAcc).includes(noAcc(v)) ? "acc" : "ko";
+      if(res!=="ko") ok++;
+      try{ trackAnswer(themeOf(key), it.qtext||clean(it.html), it.answers[0], inp.value, res!=="ko"); }catch(e){}
+      document.getElementById("fb").innerHTML = (res==="ok"?"✅ Bravo !":res==="acc"?"✅ C'est presque parfait : attention aux accents ! <span class='ar'>انتبهي للعلامات (é, è...).</span><br>":"❌ La bonne réponse : ") + (res!=="ok"?` <b>${it.answers[0]}</b>`:"") + (it.full?`<div style="margin-top:6px">${it.full} ${sayBtn(it.full)}</div>`:"") + `<div style="margin-top:8px"><button class="btn small" id="nx">Suivant →</button></div>`;
+      document.getElementById("chk").disabled=true; inp.disabled=true;
+      document.getElementById("nx").onclick=()=>{i++;play();}; document.getElementById("nx").focus();
+    };
+    document.getElementById("chk").onclick=check;
+    inp.onkeydown=e=>{if(e.key==="Enter")check();};
+  };
+  play();
+}
+function gFill(el){ typeGame(el, shuffle(FILL).slice(0,8), "trous", f=>({qtext:f.s, html:`<p class="q" style="font-size:1.15rem">${f.s.replace("___","<span style='color:var(--terra)'>_____</span>")}</p><span class="pill">${f.h}</span>`, answers:f.a})); }
+function gConj(el){ typeGame(el, shuffle(CONJ).slice(0,8), "conjugue", c=>{ const p=c[1].replace(/ \(.*\)/,""); const full=(p==="je"&&/^[aeéiouyh]/i.test(c[3]))?"j'"+c[3]:p+" "+c[3]; return {qtext:`${c[0].toUpperCase()} → ${c[1]} (${c[2]})`, html:`<p class="q" style="font-size:1.15rem">${c[0].toUpperCase()} → <span style="color:var(--terra)">${c[1]}</span></p><span class="pill">${c[2]}</span>`, answers:[c[3]], full}; }); }
+function gDictee(el){ typeGame(el, shuffle(DICTEE).slice(0,6), "dictee", d=>({qtext:d, html:`<p>Écoute et écris la phrase. <span class="ar">استمعي واكتبي الجملة.</span></p><button class="btn terra" data-say="${esc(d)}">🔊 Écouter</button>`, answers:[d], after:()=>setTimeout(()=>speak(d),300)})); }
+function matchGame(el, pairs, key, again){
+  const left=shuffle(pairs.map((p,k)=>({t:p[0],k}))), right=shuffle(pairs.map((p,k)=>({t:p[1],k})));
+  let sel=null, found=0, errors=0;
+  el.innerHTML=`<p>Touche un élément à gauche, puis sa réponse à droite. <span class="ar">اضغطي على عنصر في اليسار ثم على جوابه في اليمين.</span></p><div class="match"><div class="opts" id="L"></div><div class="opts" id="R"></div></div><div class="feedback" id="fb"></div>`;
+  const L=document.getElementById("L"), R=document.getElementById("R");
+  L.innerHTML=left.map(x=>`<button class="chip" data-k="${x.k}">${x.t}</button>`).join("");
+  R.innerHTML=right.map(x=>`<button class="chip" data-k="${x.k}">${x.t}</button>`).join("");
+  L.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{ L.querySelectorAll(".chip").forEach(c=>c.classList.remove("sel")); b.classList.add("sel"); sel=b; if(!/[؀-ۿ]/.test(b.textContent)) speak(b.textContent); });
+  R.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{
+    if(!sel) return;
+    if(sel.dataset.k===b.dataset.k){ sel.classList.remove("sel"); sel.classList.add("good"); b.classList.add("good"); sel.disabled=b.disabled=true; sel=null; found++;
+      if(found===pairs.length){ const okc=Math.max(0,pairs.length-errors); setTimeout(()=>endScreen(el,okc,pairs.length,key,again),700); } }
+    else { errors++; b.classList.add("bad"); setTimeout(()=>b.classList.remove("bad"),500); }
+  });
+}
+function gMatchQA(el){ matchGame(el, MATCH_QA[Math.floor(Math.random()*MATCH_QA.length)], "associe", ()=>gMatchQA(el)); }
+function gMatchWords(el){ const all=LESSONS.flatMap(l=>l.v); matchGame(el, shuffle(all).slice(0,6), "mots", ()=>gMatchWords(el)); }
+function gCards(el){
+  el.innerHTML=`<p>Choisis une leçon : <span class="ar">اختاري درسا:</span></p><div class="gameopts">${LESSONS.map(l=>`<button class="chip" data-l="${l.id}">${l.icon} ${l.id}</button>`).join("")}<button class="chip" data-l="0">🌍 Tout</button></div><div id="cardZone"></div>`;
+  el.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>{ el.querySelectorAll("[data-l]").forEach(c=>c.classList.remove("sel")); b.classList.add("sel"); const id=+b.dataset.l; startCards(id? LESSONS.find(l=>l.id===id).v : shuffle(LESSONS.flatMap(l=>l.v)).slice(0,15)); });
+  function startCards(list){
+    let deck=shuffle(list), known=0, total=deck.length;
+    const z=document.getElementById("cardZone");
+    const show=()=>{
+      if(!deck.length){ z.innerHTML=`<div class="stars">🎉</div><p style="text-align:center;font-weight:800">Tu connais les ${total} mots ! <span class="ar">أنت تعرفين كل الكلمات!</span></p>`; store.set("game_cartes", Math.max(store.get("game_cartes",0), total)); return; }
+      const [fr,ar]=deck[0];
+      z.innerHTML=`<p style="text-align:center;color:var(--muted);font-weight:700">Reste : ${deck.length} · Sus : ${known}</p>
+       <div class="flash" id="fc"><div class="inner"><div class="face front">${fr}<div style="font-size:.85rem;font-weight:600;opacity:.8;margin-top:8px">Touche pour retourner</div></div><div class="face back"><span class="ar">${ar}</span><div style="font-size:1rem;margin-top:8px">${fr}</div></div></div></div>
+       <div class="flex" style="justify-content:center"><button class="btn sec" data-say="${esc(fr)}">🔊</button><button class="btn terra" id="again">🔁 Encore</button><button class="btn" id="know">✅ Je sais</button></div>`;
+      document.getElementById("fc").onclick=()=>document.getElementById("fc").classList.toggle("flip");
+      document.getElementById("know").onclick=()=>{deck.shift();known++;show();};
+      document.getElementById("again").onclick=()=>{deck.push(deck.shift());show();};
+    };
+    show();
+  }
+}
+
+/* =========================================================
+   HISTOIRES DRÔLES DE LA FAMILLE
+   ========================================================= */
+const STORIES = [
+ {id:1, col:"c5", em:"👟🧊", t:"La chaussure dans le frigo", ar:"صباح الإثنين ضاع حذاء نسيم… ووجدته إنصاف في الثلاجة بجانب الزبدة!",
+  lines:["Lundi matin, c'était la panique à la maison. Insaf a crié : « Les garçons, on part dans cinq minutes ! »","Amir était prêt. Ilyas cherchait son cartable. Et Nassim ? Il cherchait sa chaussure droite.","Tout le monde a cherché : sous le lit, dans le salon, derrière le canapé… Rien !","Alors Insaf a ouvert le frigo pour prendre le lait… et elle a trouvé la chaussure à côté du beurre !","Nassim a dit : « Ah oui ! Hier soir, j'avais faim, et j'avais ma chaussure dans la main… »","Finalement, tout le monde est arrivé à l'école en retard. Mais la chaussure était bien fraîche !"],
+  q:[{q:"Quel jour se passe l'histoire ?",o:["lundi","samedi","mercredi"],a:0},{q:"Qu'est-ce que Nassim cherchait ?",o:["sa chaussure","son cartable","son manteau"],a:0},{q:"Où était la chaussure ?",o:["dans le frigo","sous le lit","dans le salon"],a:0},{q:"Ils sont arrivés à l'école…",o:["en retard","en avance","à l'heure"],a:0}],
+  talk:"Et toi ? Raconte un matin difficile à la maison."},
+ {id:2, col:"c3", em:"🍪🕵️", t:"Les cornes de gazelle disparues", ar:"حضّرت إنصاف كعب الغزال للضيوف… واختفى! والأولاد عندهم سكر على أنوفهم.",
+  lines:["Samedi, Insaf a préparé des cornes de gazelle pour les invités. Elle les a mises sur une belle assiette, dans la cuisine.","Puis elle est allée se changer.","Quand elle est revenue, l'assiette était presque vide ! Il restait seulement deux gâteaux.","Elle a demandé : « Qui a mangé les gâteaux ? »","Amir a dit : « Pas moi ! » Ilyas a dit : « Pas moi ! » Nassim a dit : « Pas moi ! »","Mais les trois garçons avaient du sucre glace sur le nez…","Insaf a ri : « D'accord, les détectives. Maintenant, vous allez m'aider à en refaire ! »"],
+  q:[{q:"Pour qui Insaf a préparé les gâteaux ?",o:["pour les invités","pour l'école","pour les voisins"],a:0},{q:"Combien de gâteaux restaient ?",o:["deux","aucun","dix"],a:0},{q:"Comment Insaf a compris la vérité ?",o:["Les garçons avaient du sucre sur le nez.","Nadir lui a dit.","Elle a vu une photo."],a:0},{q:"À la fin, les garçons doivent…",o:["aider à refaire des gâteaux","ranger leur chambre","aller au lit"],a:0}],
+  talk:"Quel est ton gâteau marocain préféré ? Explique comment on le prépare."},
+ {id:3, col:"c2", em:"🛒😅", t:"Papa fait les courses", ar:"ذهب نادر للتسوق مع الأولاد… ورجعوا بالحلوى والشيبس، ونسي اللائحة في جيبه!",
+  lines:["Dimanche, Insaf était fatiguée. Nadir a dit : « Repose-toi, je vais faire les courses ! »","Insaf lui a donné une liste : du lait, des œufs, de la farine, des tomates et de la menthe.","Nadir est parti au supermarché avec les trois garçons.","Une heure plus tard, ils sont rentrés avec quatre sacs.","Dans les sacs, il y avait des bonbons, des chips, du chocolat, un ballon de foot… et un paquet de menthe.","Insaf a demandé : « Et le lait ? Et les œufs ? » Nadir a répondu : « Ah… la liste est restée dans ma poche ! »","La prochaine fois, c'est Insaf qui va faire les courses !"],
+  q:[{q:"Pourquoi Nadir fait les courses ?",o:["Insaf est fatiguée.","Insaf travaille.","Le frigo est cassé."],a:0},{q:"Avec qui part Nadir ?",o:["avec les trois garçons","avec Insaf","tout seul"],a:0},{q:"Quel produit de la liste ont-ils acheté ?",o:["la menthe","le lait","les œufs"],a:0},{q:"Où était la liste ?",o:["dans la poche de Nadir","dans le sac","sur la table"],a:0}],
+  talk:"Qu'est-ce que tu achètes quand tu fais les courses ? Fais ta liste à voix haute."},
+ {id:4, col:"c1", em:"🏖️❄️", t:"La plage en janvier", ar:"أراد إلياس الذهاب إلى الشاطئ في يناير… وخرج بلباس السباحة والحرارة ناقص درجتين!",
+  lines:["En janvier, Ilyas a regardé par la fenêtre. Il y avait un beau soleil.","Il a dit : « Maman, il fait beau ! On va à la plage ? »","Insaf a répondu : « Ilyas, nous sommes en hiver ! Il fait très froid dehors. »","Mais Ilyas a mis son maillot de bain, ses lunettes de soleil et son chapeau.","Il est sorti dans le jardin… et trente secondes plus tard, il est rentré en courant : « Brrr ! Il fait moins deux degrés ! »","Amir a rigolé : « Au Maroc, il fait plus chaud, mais ici, c'est la France ! »","L'après-midi, il a commencé à neiger. Alors les garçons ont fait un bonhomme de neige… avec les lunettes de soleil d'Ilyas !"],
+  q:[{q:"En quel mois se passe l'histoire ?",o:["janvier","juillet","avril"],a:0},{q:"Où Ilyas veut aller ?",o:["à la plage","à la piscine","au parc"],a:0},{q:"Quelle température fait-il ?",o:["moins deux degrés","vingt degrés","deux degrés"],a:0},{q:"Qu'est-ce qui s'est passé l'après-midi ?",o:["Il a neigé.","Il a fait chaud.","Ils sont allés à la plage."],a:0}],
+  talk:"Compare le temps au Maroc et en France. Utilise « plus… que » et « moins… que »."},
+ {id:5, col:"c6", em:"🤒🏊", t:"Nassim est malade… ou pas ?", ar:"قال نسيم إنه مريض… وعندما سمع كلمة «مسبح» شُفي في ثانية!",
+  lines:["Mercredi matin, Nassim est resté dans son lit. Il a dit d'une petite voix : « Maman, j'ai mal au ventre… et à la tête… et aux pieds. »","Insaf a touché son front : il n'avait pas de fièvre.","Elle a dit : « Bon, alors tu restes au lit toute la journée. Pas de télé, pas de tablette. Dommage, cet après-midi, papa voulait vous emmener à la piscine… »","Une seconde plus tard, Nassim était debout : « Ah ! Ça va beaucoup mieux ! C'est un miracle ! »","Insaf a souri : « Très bien, alors tu vas aussi à l'école ce matin ! »"],
+  q:[{q:"Où Nassim dit qu'il a mal ?",o:["au ventre, à la tête et aux pieds","seulement à la gorge","aux dents"],a:0},{q:"Est-ce qu'il avait de la fièvre ?",o:["non","oui, beaucoup","un peu"],a:0},{q:"Pourquoi Nassim se lève très vite ?",o:["Il entend le mot « piscine ».","Il a faim.","Il veut regarder la télé."],a:0},{q:"Finalement, ce matin, Nassim va…",o:["à l'école","chez le médecin","à la piscine"],a:0}],
+  talk:"Tu es chez le médecin. Explique où tu as mal et depuis quand."},
+ {id:6, col:"c4", em:"📝🏆", t:"L'examen de maman", ar:"الأولاد نظموا امتحان DELF لأمهم… وأعطوها 100 من 25!",
+  lines:["Un soir, les trois garçons ont décidé d'aider leur maman pour le DELF.","Amir était l'examinateur. Il a mis les lunettes de papa et il a pris une voix très sérieuse :","« Bonjour madame. Comment vous appelez-vous ? » Insaf a répondu : « Je m'appelle Insaf. »","Ilyas a posé la deuxième question : « Combien d'enfants avez-vous, et qui est le plus gentil ? »","Insaf a dit : « J'ai trois garçons. Le plus gentil… c'est celui qui range sa chambre ! »","Nassim a demandé : « Qu'est-ce qu'on mange ce soir ? » « Ce n'est pas une question d'examen ! » a dit Amir.","À la fin, les garçons ont donné la note : cent sur vingt-cinq ! « Bravo maman, tu as le A2… et même le Z2 ! »"],
+  q:[{q:"Qui joue l'examinateur ?",o:["Amir","Ilyas","Nadir"],a:0},{q:"Selon Insaf, qui est le plus gentil ?",o:["celui qui range sa chambre","le plus grand","le plus petit"],a:0},{q:"Quelle question pose Nassim ?",o:["Qu'est-ce qu'on mange ce soir ?","Quel âge avez-vous ?","Où habitez-vous ?"],a:0},{q:"Quelle note donnent les garçons ?",o:["100 sur 25","25 sur 25","50 sur 100"],a:0}],
+  talk:"Présente ta famille comme à l'examen : les prénoms, ce que chacun aime faire."},
+ {id:7, col:"c6", em:"☕📺", t:"Le café salé du mardi soir", ar:"كل ثلاثاء تشاهد إنصاف مسلسل «القهوة المالحة»… والأولاد يريدون تجربة القهوة المالحة!",
+  lines:["Le mardi soir, à vingt heures, c'est sacré : Insaf regarde sa série turque préférée, « Café salé ».","Dans la série, Derin et Mehmet sont amoureux, mais leurs deux familles ne sont pas d'accord. Il y a beaucoup de disputes… et beaucoup de rires !","Ce soir-là, Nadir a demandé : « Pourquoi le café est salé ? »","Insaf a expliqué : « En Turquie, quand un garçon vient demander une fille en mariage, elle lui prépare un café avec du sel. S'il le boit sans rien dire, c'est un bon mari ! »","Amir a dit : « Papa, tu veux essayer ? » Ilyas a déjà mis trois cuillères de sel dans la tasse.","Nadir a bu une gorgée… Il a fait une grimace terrible, mais il a souri : « Délicieux ! »","Nassim a rigolé : « Bravo papa, tu es un bon mari… mais la prochaine fois, prends du thé à la menthe ! »"],
+  q:[{q:"Quel jour Insaf regarde sa série ?",o:["le mardi","le samedi","le lundi"],a:0},{q:"Qui sont les amoureux de la série ?",o:["Derin et Mehmet","Amir et Sophie","Nadir et Insaf"],a:0},{q:"Combien de cuillères de sel Ilyas met dans la tasse ?",o:["trois","une","cinq"],a:0},{q:"Que conseille Nassim à papa ?",o:["de prendre du thé à la menthe","de boire de l'eau","de manger un gâteau"],a:0}],
+  talk:"Parle de ta série préférée : comment elle s'appelle, de quoi elle parle, quel jour tu la regardes et pourquoi tu l'aimes."}
+];
+function viewStories(){
+  app.innerHTML = secHead("c6","heart","Les histoires de la famille","قصص العائلة المضحكة") + familyHTML() + `
+  <p>Des petites histoires drôles avec Insaf, Nadir, Amir, Ilyas et Nassim. Écoute, lis, puis réponds aux questions. <span class="ar">قصص قصيرة مضحكة عن العائلة. استمعي، اقرئي، ثم أجيبي عن الأسئلة.</span></p>
+  <div class="grid">${STORIES.map(s=>`<a class="tile col ${s.col}" href="#histoire-${s.id}"><div class="ico">${s.em}</div><div class="n">Histoire ${s.id}</div><div class="t">${s.t}</div>${store.get("quiz_h"+s.id,null)!==null?`<div class="n">Score : ${store.get("quiz_h"+s.id,0)}/4</div>`:""}</a>`).join("")}</div>`;
+}
+function viewStory(id){
+  const s=STORIES.find(x=>x.id===id); if(!s) return viewStories();
+  const all=s.lines.join(" ");
+  app.innerHTML = `<a class="back" href="#histoires">← Toutes les histoires</a>
+  <div class="story ${s.col}"><div class="sh"><span class="em">${s.em}</span><div><h2>${s.t}</h2></div></div>
+  <div class="sb"><div class="flex" style="margin-bottom:10px"><button class="btn terra small" data-say="${esc(all)}">🔊 Écouter l'histoire</button><button class="btn sec small" id="stop">⏹ Stop</button><button class="btn sec small" id="hideTxt">🙈 Cacher le texte</button></div>
+  <div id="stxt">${s.lines.map(l=>`<p class="l">${sayBtn(l)}<span>${l}</span></p>`).join("")}</div>
+  <div class="info" style="margin-top:14px">🇲🇦 <b>Résumé en arabe :</b> <span class="ar">${s.ar}</span></div></div></div>
+  <h2>Questions</h2><div class="card quiz" id="quiz"></div>
+  <div class="tip">🗣️ <b>À toi de parler !</b> ${s.talk} <span class="ar">الآن دورك: تكلمي بصوت عال لمدة دقيقة.</span></div>
+  <div class="flex" style="justify-content:center">${id>1?`<a class="btn sec" href="#histoire-${id-1}">← Histoire ${id-1}</a>`:""}${id<STORIES.length?`<a class="btn" href="#histoire-${id+1}">Histoire ${id+1} →</a>`:""}</div>`;
+  document.getElementById("stop").onclick=stopSpeak;
+  document.getElementById("hideTxt").onclick=e=>{const t=document.getElementById("stxt");t.classList.toggle("hidden");e.target.textContent=t.classList.contains("hidden")?"👁 Montrer le texte":"🙈 Cacher le texte";};
+  mountQuiz(document.getElementById("quiz"), s.q, "h"+s.id);
+}
+
+/* =========================================================
+   CODE DE SAUVEGARDE
+   ========================================================= */
+function exportCode(){
+  const data={};
+  try{ for(let k=0;k<localStorage.length;k++){ const key=localStorage.key(k); if(key.startsWith("fa2_")) data[key]=localStorage.getItem(key); } }catch(e){}
+  return "FA2-"+btoa(unescape(encodeURIComponent(JSON.stringify(data))));
+}
+function importCode(code){
+  try{
+    const data=JSON.parse(decodeURIComponent(escape(atob(code.trim().replace(/^FA2-/,"")))));
+    Object.keys(data).forEach(k=>{ if(k.startsWith("fa2_")) localStorage.setItem(k,data[k]); });
+    return true;
+  }catch(e){ return false; }
+}
+function saveCardHTML(){
+  return `<h2>Sauvegarde <span class="ar">حفظ التقدم</span></h2>
+  <div class="card c5" style="background:var(--c)">
+   <p style="margin-top:0">Pour retrouver ta progression sur un autre appareil (téléphone ↔ ordinateur) : <span class="ar">لاسترجاع تقدمك في جهاز آخر:</span></p>
+   <p><b>1.</b> Sur l'ancien appareil, appuie sur « Créer mon code » et copie-le (envoie-le-toi par WhatsApp par exemple).<br><b>2.</b> Sur le nouvel appareil, colle le code ici et appuie sur « Récupérer ».</p>
+   <p class="ar">1. في الجهاز القديم: اضغطي «Créer mon code» وانسخيه (أرسليه لنفسك عبر واتساب). 2. في الجهاز الجديد: الصقي الرمز واضغطي «Récupérer».</p>
+   <textarea class="savebox" id="saveBox" placeholder="Le code apparaît ici, ou colle ton code ici…"></textarea>
+   <div class="flex" style="margin-top:8px"><button class="btn" id="mkCode">📤 Créer mon code</button><button class="btn sec" id="cpCode">📋 Copier</button><button class="btn terra" id="rdCode">📥 Récupérer</button></div>
+   <div class="feedback" id="saveFb"></div>
+  </div>`;
+}
+function bindSaveCard(){
+  const box=document.getElementById("saveBox"), fb=document.getElementById("saveFb"); if(!box) return;
+  document.getElementById("mkCode").onclick=()=>{ box.value=exportCode(); fb.textContent="✅ Code créé. Copie-le et garde-le."; };
+  document.getElementById("cpCode").onclick=()=>{ if(!box.value) box.value=exportCode(); box.select(); try{ navigator.clipboard.writeText(box.value).then(()=>fb.textContent="✅ Copié !",()=>fb.textContent="Sélectionne le texte et copie-le."); }catch(e){ fb.textContent="Sélectionne le texte et copie-le."; } };
+  document.getElementById("rdCode").onclick=()=>{ if(importCode(box.value)){ fb.textContent="✅ Progression récupérée !"; setTimeout(route,800);} else fb.textContent="❌ Ce code ne marche pas. Vérifie qu'il est complet."; };
+}
+
+/* =========================================================
+   CONNEXION GOOGLE + SUIVI (Firebase)
+   Pour activer : remplir FIREBASE_CONFIG avec les infos de ton projet Firebase.
+   ========================================================= */
+const FIREBASE_CONFIG = {
+  apiKey: "AIzaSyCtX6OyKmodcN3Vk4rgIGk7LcRKr2n4o-8",
+  authDomain: "delf-a2-insaf.firebaseapp.com",
+  projectId: "delf-a2-insaf",
+  storageBucket: "delf-a2-insaf.firebasestorage.app",
+  messagingSenderId: "130875675194",
+  appId: "1:130875675194:web:131891b2ff5bdda22bdb03"
+};
+const PARENT_EMAILS = ["nadirz01@gmail.com"];
+const DAILY_GOAL = 4;      /* exercices par jour */
+const EX_PER_TEST = 5;     /* un test tous les 5 exercices */
+const TEST_SIZE = 10, TEST_PASS = 7;
+const EX_SIZE = 5;
+
+/* ---------- Données de suivi (dans l'appareil + dans le compte) ---------- */
+function today(){ const d=new Date(); return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); }
+function trackData(){ const d=store.get("track",null)||{}; d.log=d.log||[]; d.ex=d.ex||[]; d.tests=d.tests||[]; d.daily=d.daily||{}; d.cursor=d.cursor||0; d.sinceTest=d.sinceTest||0; return d; }
+function trackSave(d){ d.updated=Date.now(); store.set("track",d); cloudPushSoon(); }
+function clean(s){ return String(s==null?"":s).replace(/<[^>]+>/g,"").replace(/\s+/g," ").trim(); }
+function trackAnswer(theme, q, good, given, ok){
+  const d=trackData();
+  d.log.push({t:Date.now(), th:theme, q:clean(q).slice(0,160), g:clean(good).slice(0,120), r:clean(given).slice(0,120), ok:ok?1:0});
+  if(d.log.length>1500) d.log=d.log.slice(-1500);
+  trackSave(d);
+}
+function themeOf(key){
+  key=String(key||"");
+  let m;
+  if((m=key.match(/^l(\d+)$/))){ const l=LESSONS.find(x=>x.id==m[1]); return l?`Leçon ${l.id} – ${l.t}`:"Leçons"; }
+  if((m=key.match(/^g_(.+)$/))){ const g=GRAMMAR.find(x=>x.id===m[1]); return g?`Grammaire – ${g.t}`:"Grammaire"; }
+  if(key==="a1test") return "Révision A1 – Grand test";
+  if((m=key.match(/^a1(.+)$/))){ const s=A1.find(x=>x.id===m[1]); return s?`Révision A1 – ${s.t}`:"Révision A1"; }
+  if((m=key.match(/^co(\d+)$/))) return "Examen – Écouter : "+(CO[m[1]]?CO[m[1]].t:"");
+  if((m=key.match(/^ce(\d+)$/))) return "Examen – Lire : "+(CE[m[1]]?CE[m[1]].t:"");
+  if(key==="trous") return "Jeu – Compléter la phrase";
+  if(key==="conjugue") return "Jeu – Conjugaison";
+  if(key==="dictee") return "Jeu – Dictée";
+  if(key==="ordre") return "Jeu – Mots dans l'ordre";
+  return key;
+}
+
+/* ---------- Banque d'exercices du programme ---------- */
+function qcm(th, q){ return {kind:"qcm", th, q:q.q, o:q.o, a:q.a}; }
+function unitsList(){
+  const U=[];
+  const a1=[]; for(let k=0;k<A1.length;k+=2) a1.push(A1.slice(k,k+2));
+  a1.forEach(group=>U.push({title:"Révision A1 : "+group.map(s=>s.t).join(" + "), items:()=>group.flatMap(s=>s.q.map(q=>qcm("Révision A1 – "+s.t,q)))}));
+  LESSONS.forEach((l,k)=>{
+    const g=GRAMMAR.find(x=>x.id===l.g);
+    U.push({title:`Leçon ${l.id} : ${l.t}`, items:()=>[...l.q.map(q=>qcm(`Leçon ${l.id} – ${l.t}`,q)), ...(g?g.q.map(q=>qcm(`Grammaire – ${g.t}`,q)):[])]});
+    if(k%3===2){
+      const kind=[["conj","Conjugaison"],["fill","Phrases à compléter"],["dictee","Dictée"],["fill","Phrases à compléter"]][Math.floor(k/3)];
+      U.push({title:kind[1], items:()=>typeItems(kind[0])});
+    }
+  });
+  return U;
+}
+function typeItems(kind){
+  if(kind==="conj") return CONJ.map(c=>{ const p=c[1].replace(/ \(.*\)/,""); return {kind:"type", th:"Conjugaison – "+c[2], q:`${c[0].toUpperCase()} → ${c[1]} (${c[2]})`, answers:[c[3]]}; });
+  if(kind==="fill") return FILL.map(f=>({kind:"type", th:"Phrases à compléter – "+f.h, q:f.s, answers:f.a}));
+  return DICTEE.map(d=>({kind:"type", th:"Dictée", q:"Écoute et écris la phrase.", say:d, answers:[d]}));
+}
+function allItems(){ return unitsList().flatMap(u=>u.items()).concat(typeItems("conj"),typeItems("fill"),typeItems("dictee")); }
+function themeStats(log){
+  const S={};
+  log.forEach(e=>{ const s=S[e.th]||(S[e.th]={th:e.th,n:0,ok:0,last:0}); s.n++; s.ok+=e.ok; s.last=Math.max(s.last,e.t); });
+  return Object.values(S).map(s=>({...s,pct:Math.round(s.ok/s.n*100)}));
+}
+function weakThemes(d){ return themeStats(d.log.slice(-400)).filter(s=>s.n>=3 && s.pct<70).sort((a,b)=>a.pct-b.pct); }
+function nextUnit(d){
+  const U=unitsList();
+  const weak=weakThemes(d);
+  if(weak.length && d.ex.length%3===2){
+    const names=weak.slice(0,3).map(w=>w.th);
+    const pool=allItems().filter(it=>names.includes(it.th));
+    if(pool.length>=3) return {title:"Révision de ce qui bloque", review:true, items:()=>pool};
+  }
+  return U[d.cursor % U.length];
+}
+function pick(items, n){ let p=shuffle(items); while(p.length<n && items.length) p=p.concat(shuffle(items)); return p.slice(0,n); }
+
+/* ---------- Lecteur d'exercice (QCM + réponse à écrire) ---------- */
+function runSeries(el, items, onEnd){
+  let i=0, ok=0; const res=[];
+  const step=()=>{
+    if(i>=items.length) return onEnd(ok, items.length, res);
+    const it=items[i];
+    const head=`<div class="qhead"><span>Question ${i+1} / ${items.length}</span><span>Score : ${ok}</span></div><span class="pill">${esc(it.th)}</span>`;
+    const next=`<div style="margin-top:8px"><button class="btn small" id="nx">Suivant →</button></div>`;
+    if(it.kind==="qcm"){
+      const correct=it.o[it.a], opts=shuffle(it.o);
+      el.innerHTML=`${head}<div class="q">${it.q}</div><div class="opts">${opts.map(o=>`<button class="opt">${o}</button>`).join("")}</div><div class="feedback" id="fb"></div>`;
+      el.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{
+        const good=b.textContent===correct; if(good) ok++;
+        el.querySelectorAll(".opt").forEach(x=>{x.disabled=true; if(x.textContent===correct) x.classList.add("good");});
+        if(!good) b.classList.add("bad");
+        trackAnswer(it.th, it.q, correct, b.textContent, good); res.push(good);
+        document.getElementById("fb").innerHTML=(good?"✅ Bonne réponse ! <span class='ar'>إجابة صحيحة!</span>":`❌ La bonne réponse : <b>${correct}</b>`)+next;
+        document.getElementById("nx").onclick=()=>{i++;step();};
+      });
+    } else {
+      el.innerHTML=`${head}<p class="q" style="font-size:1.1rem">${esc(it.q).replace("___","<span style='color:var(--terra)'>_____</span>")}</p>
+        ${it.say?`<button class="btn terra small" data-say="${esc(it.say)}">🔊 Écouter</button>`:""}
+        <div style="margin:12px 0"><input class="inp" id="in" autocomplete="off" autocapitalize="off" placeholder="Écris ta réponse…"></div>
+        <button class="btn" id="chk">Vérifier</button><div class="feedback" id="fb"></div>`;
+      if(it.say) setTimeout(()=>speak(it.say),300);
+      const inp=document.getElementById("in"); inp.focus();
+      const check=()=>{
+        const v=norm(inp.value); if(!v) return;
+        const ans=it.answers.map(norm);
+        const r= ans.includes(v)?"ok": ans.map(noAcc).includes(noAcc(v))?"acc":"ko";
+        if(r!=="ko") ok++;
+        trackAnswer(it.th, it.say||it.q, it.answers[0], inp.value, r!=="ko"); res.push(r!=="ko");
+        document.getElementById("fb").innerHTML=(r==="ok"?"✅ Bravo !":r==="acc"?"✅ Presque parfait : attention aux accents ! ":"❌ La bonne réponse : ")+(r!=="ok"?` <b>${esc(it.answers[0])}</b>`:"")+next;
+        document.getElementById("chk").disabled=true; inp.disabled=true;
+        document.getElementById("nx").onclick=()=>{i++;step();}; document.getElementById("nx").focus();
+      };
+      document.getElementById("chk").onclick=check;
+      inp.onkeydown=e=>{ if(e.key==="Enter") check(); };
+    }
+  };
+  step();
+}
+
+/* ---------- Vue : Mon programme du jour ---------- */
+function streak(daily){ let n=0; const d=new Date(); for(;;){ const k=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); if((daily[k]||0)>0){n++; d.setDate(d.getDate()-1);} else { if(n===0 && k===today()){ d.setDate(d.getDate()-1); const k2=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); if((daily[k2]||0)>0) continue; } break; } } return n; }
+function viewProgram(){
+  const d=trackData(); const n=d.daily[today()]||0; const testDue=d.sinceTest>=EX_PER_TEST;
+  const u=nextUnit(d);
+  const pct=Math.min(100,Math.round(n/DAILY_GOAL*100));
+  app.innerHTML = secHead("c1","star","Mon programme du jour","برنامجي اليومي") + `
+  <div class="card hero">
+    <h2 style="color:#fff;margin-top:0">${n>=DAILY_GOAL?"🎉 Objectif du jour atteint !":"Aujourd'hui : "+n+" / "+DAILY_GOAL+" exercices"}</h2>
+    <div class="ar">${n>=DAILY_GOAL?"أحسنتِ! أنهيتِ تمارين اليوم.":"تمارين اليوم: "+n+" من "+DAILY_GOAL}</div>
+    <div class="progress"><div style="width:${pct}%"></div></div>
+    <p>🔥 ${streak(d.daily)} jour(s) de suite · 📝 ${d.ex.length} exercice(s) au total · 🏆 ${d.tests.filter(t=>t.pass).length} test(s) réussi(s)</p>
+    <p style="font-weight:800">${testDue?"⭐ C'est l'heure du test ! (10 questions sur tes 5 derniers exercices)":`Prochain test dans ${EX_PER_TEST-d.sinceTest} exercice(s).`}</p>
+    <div class="flex">${testDue?`<button class="btn terra" id="go">🏆 Faire le test</button>`:`<button class="btn terra" id="go">▶ Exercice ${d.ex.length+1} : ${esc(u.title)}</button>`}<a class="btn sec" href="#suivi">📊 Mon suivi</a></div>
+  </div>
+  <div class="card" id="run" style="display:none"></div>
+  ${loginHint()}
+  ${linksHTML("🔗 En plus : de vrais documents d'examen")}
+  <h2>Mes derniers exercices <span class="ar">آخر تماريني</span></h2>
+  <div class="card">${d.ex.length? `<table><tr><th>Date</th><th>Exercice</th><th>Score</th></tr>${d.ex.slice(-8).reverse().map(e=>`<tr><td>${fmtDate(e.t)}</td><td>${esc(e.title)}</td><td>${e.score} / ${e.total} ${e.score/e.total>=.8?"✅":e.score/e.total>=.6?"🙂":"💪"}</td></tr>`).join("")}</table>`:"Pas encore d'exercice. Commence ton premier exercice ! <span class='ar'>ابدئي أول تمرين!</span>"}</div>`;
+  document.getElementById("go").onclick=()=>{
+    const run=document.getElementById("run"); run.style.display="block"; document.getElementById("go").disabled=true;
+    run.scrollIntoView({behavior:"smooth",block:"start"});
+    if(testDue) startTest(run); else startExercise(run, u);
+  };
+}
+function startExercise(el, u){
+  const items=pick(u.items(), EX_SIZE);
+  runSeries(el, items, (ok,tot)=>{
+    const d=trackData();
+    d.ex.push({t:Date.now(), title:u.title, score:ok, total:tot, themes:[...new Set(items.map(x=>x.th))]});
+    if(d.ex.length>500) d.ex=d.ex.slice(-500);
+    if(!u.review) d.cursor++;
+    d.sinceTest++; d.daily[today()]=(d.daily[today()]||0)+1;
+    trackSave(d);
+    const testDue=d.sinceTest>=EX_PER_TEST;
+    el.innerHTML=`<div class="stars">${stars(ok,tot)}</div><div class="score">${ok} / ${tot}</div>
+      <p style="text-align:center">${ok===tot?"Parfait ! Bravo Insaf ! 🎉":ok>=tot*.6?"Très bien ! 👏":"Ce n'est pas grave, on va revoir ça. 💪"}</p>
+      ${ok<tot? linkRow(linksForTheme(items.find((x,k)=>true).th)) : ""}
+      <div style="text-align:center">${testDue?`<button class="btn terra" id="nextb">🏆 Faire le test maintenant</button>`:`<button class="btn" id="nextb">▶ Exercice suivant</button>`} <a class="btn sec" href="#accueil">Pause</a></div>`;
+    document.getElementById("nextb").onclick=()=>viewProgram();
+  });
+}
+function startTest(el){
+  const d=trackData();
+  const recent=d.ex.slice(-EX_PER_TEST); const themes=[...new Set(recent.flatMap(e=>e.themes||[]))];
+  let pool=allItems().filter(it=>themes.includes(it.th)); if(pool.length<TEST_SIZE) pool=pool.concat(allItems());
+  const items=pick(pool, TEST_SIZE);
+  el.innerHTML=`<div class="info">🏆 <b>Test</b> : ${TEST_SIZE} questions. Pour réussir : ${TEST_PASS} bonnes réponses ou plus. <span class="ar">اختبار: ${TEST_SIZE} أسئلة. للنجاح: ${TEST_PASS} إجابات صحيحة أو أكثر.</span></div><div id="trun"></div>`;
+  runSeries(document.getElementById("trun"), items, (ok,tot)=>{
+    const d=trackData(); const pass=ok>=TEST_PASS;
+    d.tests.push({t:Date.now(), score:ok, total:tot, pass, themes});
+    d.sinceTest=0; trackSave(d);
+    el.innerHTML=`<div class="stars">${pass?"🏆":"💪"}</div><div class="score">${ok} / ${tot}</div>
+      <p style="text-align:center;font-weight:800">${pass?"Test réussi ! Bravo ! 🎉":"Test pas encore réussi. Les exercices suivants vont revoir ce qui est difficile."}</p>
+      <p class="ar" style="text-align:center">${pass?"نجحتِ في الاختبار! مبروك!":"لم تنجحي هذه المرة. التمارين القادمة ستراجع الصعوبات."}</p>
+      ${linkRow([["📝","S'entraîner avec un vrai sujet officiel A2",OFF_SUJETS],["💡","Conseils officiels pour chaque épreuve",OFF_CONSEILS]])}
+      <div style="text-align:center"><button class="btn" id="nextb">▶ Continuer</button></div>`;
+    document.getElementById("nextb").onclick=()=>viewProgram();
+  });
+}
+function fmtDate(t){ const d=new Date(t); return d.toLocaleDateString("fr-FR",{day:"2-digit",month:"2-digit"})+" "+d.toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"}); }
+
+/* ---------- Tableau de suivi (pour Insaf et pour Nadir) ---------- */
+function dashboardHTML(d, mode){
+  d={log:[],ex:[],tests:[],daily:{},...d};
+  const stats=themeStats(d.log).filter(s=>s.n>=2);
+  const weak=stats.filter(s=>s.pct<70).sort((a,b)=>a.pct-b.pct);
+  const strong=stats.filter(s=>s.pct>=80 && s.n>=4).sort((a,b)=>b.pct-a.pct);
+  const days=[]; for(let k=13;k>=0;k--){ const x=new Date(); x.setDate(x.getDate()-k); const key=x.getFullYear()+"-"+String(x.getMonth()+1).padStart(2,"0")+"-"+String(x.getDate()).padStart(2,"0"); days.push([x,d.daily[key]||0]); }
+  const max=Math.max(DAILY_GOAL,...days.map(x=>x[1]));
+  const lastT=Math.max(0,...d.log.map(e=>e.t),...d.ex.map(e=>e.t));
+  const mistakes={}; d.log.filter(e=>!e.ok).slice(-300).forEach(e=>{ const k=e.q+"|"+e.g; const m=mistakes[k]||(mistakes[k]={...e,n:0}); m.n++; m.r=e.r; m.t=e.t; });
+  const topM=Object.values(mistakes).sort((a,b)=>b.n-a.n||b.t-a.t).slice(0,12);
+  const total=d.log.length, okAll=d.log.filter(e=>e.ok).length;
+  const T={
+   tiles:`<div class="grid">
+    <div class="tile"><div class="ico">🕒</div><div class="t">Dernière activité</div><div class="n">${lastT?fmtDate(lastT):"jamais"}</div></div>
+    <div class="tile"><div class="ico">🔥</div><div class="t">${streak(d.daily)} jour(s) de suite</div><div class="n">Aujourd'hui : ${d.daily[today()]||0} / ${DAILY_GOAL} exercices</div></div>
+    <div class="tile"><div class="ico">📝</div><div class="t">${d.ex.length} exercice(s)</div><div class="n">${total} réponses · ${total?Math.round(okAll/total*100):0} % de bonnes</div></div>
+    <div class="tile"><div class="ico">🏆</div><div class="t">Tests : ${d.tests.filter(t=>t.pass).length} réussi(s)</div><div class="n">${d.tests.filter(t=>!t.pass).length} raté(s)</div></div>
+   </div>`,
+   days:`<h2>Les 14 derniers jours</h2>
+   <div class="card"><div style="display:flex;align-items:flex-end;gap:6px;height:120px">${days.map(([x,v])=>`<div style="flex:1;text-align:center;font-size:.75rem;color:var(--muted)"><div style="height:${Math.round(v/max*90)}px;background:${v>=DAILY_GOAL?"var(--ok)":v?"var(--gold)":"#eee"};border-radius:6px 6px 0 0;min-height:4px" title="${v} exercice(s)"></div>${v||""}<br>${x.getDate()}</div>`).join("")}</div>
+   <p class="n" style="color:var(--muted);margin:6px 0 0">Vert = objectif du jour atteint (${DAILY_GOAL} exercices).</p></div>`,
+   tests:`<h2>🏆 Les tests</h2>
+   <div class="card">${d.tests.length?`<table><tr><th>Date</th><th>Score</th><th>Résultat</th></tr>${d.tests.slice().reverse().map(t=>`<tr><td>${fmtDate(t.t)}</td><td>${t.score} / ${t.total}</td><td>${t.pass?"✅ Réussi":"❌ Pas réussi"}</td></tr>`).join("")}</table>`:"Pas encore de test (un test tous les "+EX_PER_TEST+" exercices)."}</div>`,
+   exercises:`<h2>📝 Les exercices</h2>
+   <div class="card">${d.ex.length?`<table><tr><th>Date</th><th>Exercice</th><th>Score</th></tr>${d.ex.slice(-15).reverse().map(e=>`<tr><td>${fmtDate(e.t)}</td><td>${esc(e.title)}</td><td>${e.score} / ${e.total} ${e.score/e.total>=.8?"✅":e.score/e.total>=.6?"🙂":"💪"}</td></tr>`).join("")}</table>`:"Pas encore d'exercice."}</div>`,
+   weak:`<h2>❌ Ce qui bloque <span class="ar">ما يصعب</span></h2>
+   <div class="card">${weak.length?`<table><tr><th>Thème</th><th>Réussite</th><th>Réponses</th></tr>${weak.map(s=>`<tr><td>${esc(s.th)}</td><td><b style="color:var(--ko)">${s.pct} %</b></td><td>${s.n}</td></tr>`).join("")}</table>`:"Rien de bloquant pour l'instant 👍"}</div>`,
+   weakShort:`<h2>🔁 À revoir <span class="ar">للمراجعة</span></h2>
+   <div class="card">${weak.length?`<p style="margin-top:0">Ces thèmes sont encore difficiles. Ton programme va les revoir avec toi. <span class="ar">هذه المواضيع ما زالت صعبة، وسيراجعها برنامجك معك.</span></p>${weak.slice(0,5).map(s=>`<span class="pill">${esc(s.th)}</span>`).join(" ")}`:"Rien à revoir pour l'instant, bravo ! 👍"}</div>`,
+   strong:`<h2>✅ Ce qui est réussi <span class="ar">ما تتقنه</span></h2>
+   <div class="card">${strong.length?`<table><tr><th>Thème</th><th>Réussite</th><th>Réponses</th></tr>${strong.map(s=>`<tr><td>${esc(s.th)}</td><td><b style="color:var(--ok)">${s.pct} %</b></td><td>${s.n}</td></tr>`).join("")}</table>`:"Pas encore assez de réponses."}</div>`,
+   mistakes:`<h2>Les erreurs fréquentes</h2>
+   <div class="card">${topM.length?`<table><tr><th>Question</th><th>Sa réponse</th><th>Bonne réponse</th><th>Fois</th></tr>${topM.map(m=>`<tr><td>${esc(m.q)}<div class="n" style="color:var(--muted);font-size:.8rem">${esc(m.th)}</div></td><td style="color:var(--ko)">${esc(m.r)}</td><td style="color:var(--ok)">${esc(m.g)}</td><td>${m.n}</td></tr>`).join("")}</table>`:"Aucune erreur enregistrée."}</div>`,
+   all:`<h2>Tous les thèmes</h2>
+   <div class="card">${stats.length?`<table><tr><th>Thème</th><th>Réussite</th><th>Réponses</th></tr>${stats.sort((a,b)=>a.th.localeCompare(b.th)).map(s=>`<tr><td>${esc(s.th)}</td><td>${s.pct} %</td><td>${s.n}</td></tr>`).join("")}</table>`:"—"}</div>`
+  };
+  if(mode==="parent") return T.weak+T.mistakes+T.tests+T.tiles+T.days+T.strong+T.all;
+  return T.tiles+T.exercises+T.tests+T.days+T.weakShort;
+}
+async function viewSuivi(){
+  if(loginState.user && loginState.isParent){
+    app.innerHTML = secHead("c5","book","Suivi d'Insaf : ce qui bloque","متابعة التقدم")+`<div class="card" id="plist">Chargement…</div>`;
+    try{
+      const snap=await loginState.db.collection("eleves").get();
+      const list=snap.docs.map(x=>x.data()).sort((a,b)=>(b.updated||0)-(a.updated||0));
+      const box=document.getElementById("plist"); if(!box) return;
+      if(!list.length){ box.innerHTML="Personne ne s'est encore connecté. Demande à Insaf de se connecter avec son compte Gmail sur le site."; return; }
+      box.outerHTML = list.map(s=>`<div class="card"><h2 style="margin-top:0">👩 ${esc(s.name||s.email)}</h2><p class="n" style="color:var(--muted)">${esc(s.email)} · mis à jour ${s.updated?fmtDate(s.updated):"—"}</p>${dashboardHTML(s.track||{}, "parent")}</div>`).join("");
+    }catch(e){ const box=document.getElementById("plist"); if(box) box.innerHTML="❌ Impossible de lire le suivi : "+esc(e.message||e); }
+    return;
+  }
+  app.innerHTML = secHead("c5","book","Mes exercices et mes tests","تماريني واختباراتي") + loginHint() + `<div class="flex" style="margin:8px 0"><a class="btn terra" href="#programme">⭐ Continuer mon programme</a></div>` + dashboardHTML(trackData(),"eleve");
+}
+
+/* ---------- Connexion Google (Firebase) ---------- */
+const loginState={ready:false, user:null, isParent:false, db:null};
+let pushTimer=null;
+function loginHint(){
+  if(!FIREBASE_CONFIG) return `<div class="info">🔒 La connexion avec Gmail n'est pas encore activée : pour l'instant, la progression est gardée dans cet appareil.</div>`;
+  if(loginState.user) return "";
+  return `<div class="info">🔐 Connecte-toi avec ton compte Gmail pour garder ta progression partout et la partager avec Nadir. <span class="ar">سجلي الدخول بحساب Gmail لحفظ تقدمك.</span><div style="margin-top:8px"><button class="btn" onclick="login()">G Se connecter avec Google</button></div></div>`;
+}
+function loadScript(src){ return new Promise((ok,ko)=>{ const s=document.createElement("script"); s.src=src; s.onload=ok; s.onerror=ko; document.head.appendChild(s); }); }
+async function initLogin(){
+  const btn=document.getElementById("loginBtn"); if(!btn) return;
+  if(!FIREBASE_CONFIG){ btn.style.display="none"; return; }
+  try{
+    const v="10.12.2", base=`https://www.gstatic.com/firebasejs/${v}/`;
+    await loadScript(base+"firebase-app-compat.js");
+    await Promise.all([loadScript(base+"firebase-auth-compat.js"), loadScript(base+"firebase-firestore-compat.js")]);
+    firebase.initializeApp(FIREBASE_CONFIG);
+    loginState.db=firebase.firestore(); loginState.ready=true;
+    firebase.auth().getRedirectResult().catch(()=>{});
+    firebase.auth().onAuthStateChanged(async u=>{
+      loginState.user=u||null; loginState.isParent=!!(u && PARENT_EMAILS.includes((u.email||"").toLowerCase()));
+      drawLoginBtn();
+      if(u && !loginState.isParent) await cloudPull();
+      route();
+    });
+  }catch(e){ btn.textContent="Connexion indisponible"; }
+}
+function drawLoginBtn(){
+  const btn=document.getElementById("loginBtn"); if(!btn) return;
+  const u=loginState.user;
+  btn.textContent = u? "👤 "+(u.displayName||u.email).split(" ")[0]+" · Quitter" : "👤 Se connecter";
+  btn.onclick = u? ()=>{ if(confirm("Se déconnecter ?")) firebase.auth().signOut(); } : login;
+}
+function login(){
+  if(!loginState.ready){ showToast("Connexion pas encore prête, réessaie dans 2 secondes."); return; }
+  const p=new firebase.auth.GoogleAuthProvider(); p.setCustomParameters({prompt:"select_account"});
+  firebase.auth().signInWithPopup(p).catch(e=>{ if(/popup/i.test(e.code||"")) firebase.auth().signInWithRedirect(p); else showToast("Connexion impossible : "+(e.message||e)); });
+}
+function progressSnapshot(){ const o={}; try{ for(let k=0;k<localStorage.length;k++){ const key=localStorage.key(k); if(key.startsWith("fa2_") && key!=="fa2_track" && key!=="fa2_voice" && key!=="fa2_rate") o[key]=localStorage.getItem(key); } }catch(e){} return o; }
+function mergeTrack(a,b){
+  const u=(x,y)=>{ const m=new Map(); [...(x||[]),...(y||[])].forEach(e=>m.set(e.t+"|"+(e.q||e.title||""),e)); return [...m.values()].sort((p,q)=>p.t-q.t); };
+  const daily={...(a.daily||{})}; Object.entries(b.daily||{}).forEach(([k,v])=>daily[k]=Math.max(daily[k]||0,v));
+  return {log:u(a.log,b.log).slice(-1500), ex:u(a.ex,b.ex).slice(-500), tests:u(a.tests,b.tests), daily,
+    cursor:Math.max(a.cursor||0,b.cursor||0), sinceTest:(a.updated||0)>(b.updated||0)?(a.sinceTest||0):(b.sinceTest||0), updated:Math.max(a.updated||0,b.updated||0)};
+}
+async function cloudPull(){
+  const u=loginState.user; if(!u) return;
+  try{
+    const doc=await loginState.db.collection("eleves").doc(u.uid).get();
+    if(doc.exists){
+      const c=doc.data();
+      store.set("track", mergeTrack(trackData(), c.track||{}));
+      const prog=c.progress||{};
+      Object.entries(prog).forEach(([k,v])=>{ const cur=localStorage.getItem(k);
+        if(cur===null) localStorage.setItem(k,v);
+        else if(k==="fa2_done"||k==="fa2_weeks"){ try{ localStorage.setItem(k, JSON.stringify([...new Set([...JSON.parse(cur),...JSON.parse(v)])])); }catch(e){} }
+        else if(/^fa2_(quiz|game)_/.test(k)){ localStorage.setItem(k, String(Math.max(+cur||0,+v||0))); }
+      });
+    }
+    await cloudPush();
+  }catch(e){ showToast("Synchronisation impossible pour l'instant."); }
+}
+function cloudPushSoon(){ if(!loginState.user || loginState.isParent) return; clearTimeout(pushTimer); pushTimer=setTimeout(cloudPush,2500); }
+async function cloudPush(){
+  const u=loginState.user; if(!u || loginState.isParent) return;
+  const t=trackData();
+  try{
+    await loginState.db.collection("eleves").doc(u.uid).set({
+      email:u.email||"", name:u.displayName||"", updated:Date.now(),
+      track:{log:t.log.slice(-700), ex:t.ex.slice(-300), tests:t.tests, daily:t.daily, cursor:t.cursor, sinceTest:t.sinceTest, updated:t.updated||Date.now()},
+      progress:progressSnapshot()
+    });
+  }catch(e){}
+}
+
+/* =========================================================
+   ROUTEUR
+   ========================================================= */
+function route(){
+  stopSpeak();
+  const h = (location.hash||"#accueil").slice(1);
+  let v = h.split("-")[0];
+  document.querySelectorAll("#nav a").forEach(a=>a.classList.toggle("active", a.dataset.v===(v==="lecon"?"lecons":v==="histoire"?"histoires":v)));
+  if(v==="revision") (h.length>8? viewA1Section(h.slice(9)) : viewA1());
+  else if(v==="jeux") (h.length>4? viewGame(h.slice(5)) : viewGames());
+  else if(v==="histoires") viewStories();
+  else if(v==="histoire") viewStory(parseInt(h.split("-")[1]));
+  else if(v==="lecons") viewLessons();
+  else if(v==="lecon") viewLesson(parseInt(h.split("-")[1]));
+  else if(v==="grammaire") viewGrammar(h.slice(10)||null);
+  else if(v==="prononciation") viewPronon();
+  else if(v==="examen") viewExam();
+  else if(v==="programme") (loginState.isParent? viewSuivi() : viewProgram());
+  else if(v==="suivi") viewSuivi();
+  else if(loginState.isParent) viewSuivi();
+  else viewHome();
+  if(!(v==="grammaire" && h.length>10)) window.scrollTo(0,0);
+}
+window.addEventListener("hashchange", route);
+
+/* Boutons globaux */
+document.addEventListener("click", e=>{
+  const b = e.target.closest("[data-say]");
+  if(b){ speak(b.dataset.say); }
+});
+const arT = document.getElementById("arToggle");
+function setAr(on){ document.body.classList.toggle("hide-ar",!on); arT.textContent = on? "ع Arabe : oui" : "ع Arabe : non"; store.set("ar",on); }
+arT.onclick=()=>setAr(document.body.classList.contains("hide-ar"));
+setAr(store.get("ar",true));
+const rate=document.getElementById("rate"); rate.value=store.get("rate",0.8); rate.oninput=()=>store.set("rate",rate.value);
+const vsel=document.getElementById("voiceSel"); vsel.onchange=()=>{ store.set("voice",vsel.value); pickVoice(); speak("Bonjour Insaf, je suis ta nouvelle voix."); };
+
+fillDeco();
+route();
+initLogin();
+</script>
+</body>
+</html>
