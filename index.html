@@ -174,6 +174,9 @@ button,input,textarea,select{color:var(--ink)}
 .say{color:var(--terra)}
 .say:hover{color:#fff}
 
+/* ---- télécommande (télé) ---- */
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.opt:focus,.chip:focus{outline:4px solid #d9a321!important;outline-offset:3px}
+body.tv{font-size:19px}
 /* ---- bandeau compact ---- */
 .top{max-width:1240px;padding:5px 12px 4px;gap:4px 10px;flex-wrap:wrap}
 .logo{font-size:1rem;gap:6px}
@@ -1550,8 +1553,11 @@ async function viewSuivi(){
 
 /* ---------- Connexion Google (Firebase) ---------- */
 const loginState={ready:false, user:null, isParent:false, db:null};
+const IS_TV = /[?&]tv=1/.test(location.search) || /; wv\)/.test(navigator.userAgent);
+if(IS_TV) document.body.classList.add("tv");
 let pushTimer=null;
 function loginHint(){
+  if(IS_TV) return `<div class="info">📺 Sur la télé, la progression est gardée dans la télé. Pour que Nadir voie ton suivi, fais aussi tes exercices sur le téléphone ou l'ordinateur avec ton Gmail.</div>`;
   if(!FIREBASE_CONFIG) return `<div class="info">🔒 La connexion avec Gmail n'est pas encore activée : pour l'instant, la progression est gardée dans cet appareil.</div>`;
   if(loginState.user) return "";
   return `<div class="info">🔐 Connecte-toi avec ton compte Gmail pour garder ta progression partout et la partager avec Nadir. <span class="ar">سجلي الدخول بحساب Gmail لحفظ تقدمك.</span><div style="margin-top:8px"><button class="btn" onclick="login()">G Se connecter avec Google</button></div></div>`;
@@ -1559,7 +1565,7 @@ function loginHint(){
 function loadScript(src){ return new Promise((ok,ko)=>{ const s=document.createElement("script"); s.src=src; s.onload=ok; s.onerror=ko; document.head.appendChild(s); }); }
 async function initLogin(){
   const btn=document.getElementById("loginBtn"); if(!btn) return;
-  if(!FIREBASE_CONFIG){ btn.style.display="none"; return; }
+  if(!FIREBASE_CONFIG || IS_TV){ btn.style.display="none"; return; }
   try{
     const v="10.12.2", base=`https://www.gstatic.com/firebasejs/${v}/`;
     await loadScript(base+"firebase-app-compat.js");
