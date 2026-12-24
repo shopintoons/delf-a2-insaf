@@ -111,12 +111,12 @@ header{background:linear-gradient(90deg,#0f6e6e,#13807c 50%,#c4572f)}
 nav{overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none}
 nav::-webkit-scrollbar{display:none}
 nav a{white-space:nowrap}
-.deco{position:fixed;top:90px;width:120px;pointer-events:none;z-index:0;display:none}
+.deco{position:fixed;top:70px;width:120px;pointer-events:none;z-index:0;display:none}
 .deco-l{left:12px}.deco-r{right:12px}
 .deco-l svg:first-child{margin-top:16px}
 .deco svg{width:100%;display:block;margin-bottom:26px;filter:drop-shadow(0 4px 6px rgba(0,0,0,.08))}
 @media (min-width:1260px){.deco{display:block}}
-@media (min-width:760px){nav{flex-wrap:wrap;overflow:visible}}
+
 main{position:relative;z-index:1}
 .c1{--c:#e3f1ef;--d:#0f6e6e}.c2{--c:#fbe9e2;--d:#c4572f}.c3{--c:#fdf2d6;--d:#a77a0c}.c4{--c:#ebe6fb;--d:#6a4fc4}.c5{--c:#e2f0fb;--d:#2a6fa8}.c6{--c:#fbe3ee;--d:#b83f78}
 .tile.col{background:var(--c);border-color:transparent}
@@ -173,6 +173,18 @@ button,input,textarea,select{color:var(--ink)}
 .chip.good{color:var(--ok)}
 .say{color:var(--terra)}
 .say:hover{color:#fff}
+
+/* ---- bandeau compact ---- */
+.top{max-width:1240px;padding:5px 12px 4px;gap:4px 10px;flex-wrap:wrap}
+.logo{font-size:1rem;gap:6px}
+.logo .star{width:22px;height:22px}
+.tools{gap:5px;flex:none;margin-left:auto}
+nav{order:3;flex-basis:100%;flex-wrap:nowrap!important;overflow-x:auto!important;gap:2px}
+nav a{padding:3px 10px;font-size:.85rem}
+.toggle{padding:3px 9px;font-size:.78rem}
+.voicesel{max-width:125px;padding:3px 6px;font-size:.75rem}
+.speedbar input{width:60px}
+@media (max-width:520px){ .speedbar{display:none} .voicesel{max-width:95px} .logo{font-size:.9rem} }
 </style>
 </head>
 <body>
